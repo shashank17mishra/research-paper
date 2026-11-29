@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[28 November 2026 Report](reports/2026/11/28/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[29 November 2026 Report](reports/2026/11/29/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/11/28/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/11/29/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/11/28/infographic.png)](reports/2026/11/28/infographic.png)
+[![Daily Infographic](reports/2026/11/29/infographic.png)](reports/2026/11/29/infographic.png)
 
 ---
 
@@ -26,7 +26,7 @@
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
 | **Artificial Intelligence (AI)** | `4` |
-| **Machine Learning (ML)** | `10` |
+| **Machine Learning (ML)** | `4` |
 | **Robotics** | `1` |
 | **IoT & Edge AI** | `0` |
 
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Enhancing Maritime Domain Awareness using Latent Space Representations** | `Machine Learning` | `0.56` | [arXiv](https://arxiv.org/abs/2611.34899v1) |
-| 2 | **Diverse Alternative Reasoning Traces for Hard Math Problems** | `Artificial Intelligence` | `0.56` | [arXiv](https://arxiv.org/abs/2611.34928v1) |
-| 3 | **What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Obje...** | `Robotics` | `0.56` | [arXiv](https://arxiv.org/abs/2611.34894v1) |
-| 4 | **Routeability Before Routing: Routeability Audit Protocol (RAP) and Route...** | `Natural Language Processing` | `0.58` | [arXiv](https://arxiv.org/abs/2611.34825v1) |
-| 5 | **Provably Efficient Offline Discounted Reinforcement Learning under Recur...** | `Machine Learning` | `0.58` | [arXiv](https://arxiv.org/abs/2611.34840v1) |
+| 1 | **A Mesh for Every Moment** | `Computer Vision` | `0.53` | [arXiv](https://arxiv.org/abs/2611.34939v1) |
+| 2 | **Proverbs As A Window On Collective Prescriptions** | `Artificial Intelligence` | `0.53` | [arXiv](https://arxiv.org/abs/2611.34832v1) |
+| 3 | **WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expa...** | `Computer Vision` | `0.55` | [arXiv](https://arxiv.org/abs/2611.34810v1) |
+| 4 | **Beyond Feature Fusion: Sensor-Grounded Semantic-Spiking Learning for Rob...** | `Computer Vision` | `0.55` | [arXiv](https://arxiv.org/abs/2611.34828v1) |
+| 5 | **TIDE-Flow: Fine-Grained Temporal Evidence and Structured Displacement Ma...** | `Computer Vision` | `0.55` | [arXiv](https://arxiv.org/abs/2611.34854v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `498`
-- **Total Operational Runs**: `62 days`
+- **Total Papers Analyzed**: `508`
+- **Total Operational Runs**: `63 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 

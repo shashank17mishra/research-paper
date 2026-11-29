@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T08:43:26.000995",
-  "total_entries": 498,
+  "updated_at": "2026-11-29T08:23:59.434714",
+  "total_entries": 508,
   "months": [
     "2026-11",
     "2026-10"
@@ -21182,6 +21182,413 @@
         "limitations": "These results reveal both the potential and current limitations of Geospatial Foundation Models (GeoFMs) when applied to fine-grained MDA understanding in real-world scenarios."
       },
       "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2611.34887",
+      "raw_id": "http://arxiv.org/abs/2611.34887v1",
+      "title": "Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits",
+      "authors": [
+        "Cristiano Landi",
+        "Alessio Cascione",
+        "Riccardo Guidotti"
+      ],
+      "published_date": "2026-11-25T18:45:35Z",
+      "updated_date": "2026-11-25T18:45:35Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "Decision trees are among the most well-known interpretable models in Machine Learning. Over the years, a wide variety of strategies have been proposed to define split conditions within the greedy learning framework, aiming to guide instance routing and enhance predictive performance. These strategies range from axis-parallel and oblique splits based on feature values to proximity-based splits using exemplar instances and more complex hybrid approaches. However, no single method has emerged as universally superior. In this work, we present two key contributions to the construction of greedy decision trees. First, we propose a hybrid tree architecture that integrates both feature-based and case-based splits, allowing for heterogeneous splits throughout the tree. Second, we introduce a novel type of split that leverages a selective case-based approach: when a split is needed, our method searches for the most informative subset of features to define the split, effectively balancing the specificity of case-based methods with the simplicity of feature-based ones. Experiments on a diverse set of tabular datasets show that our method outperforms standard decision trees and achieves performance on par with ensemble methods, while producing shallow trees that retain or even improve predictive accuracy.",
+      "url": "https://arxiv.org/abs/2611.34887v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.34887v1",
+      "relevance_score": 0.552,
+      "processed_date": "2026-11-29",
+      "summary": "However, no single method has emerged as universally superior. In this work, we present two key contributions to the construction of greedy decision trees. Second, we introduce a novel type of split that leverages a selective case-based approach: when a split is needed, our method searches for the most informative subset of features to define the split, effectively balancing the specificity of case-based methods with the simplicity of feature-based ones. Experiments on a diverse set of tabular datasets show that our method outperforms standard decision trees and achieves performance on par with ensemble methods, while producing shallow trees that retain or even improve predictive accuracy.",
+      "key_concepts": [
+        "Case-based Splits",
+        "Decision Trees",
+        "Aiming Guide",
+        "Approaches Single",
+        "Axis-parallel Oblique",
+        "Case-based Methods"
+      ],
+      "insights": {
+        "problem": "However, no single method has emerged as universally superior.",
+        "approach": "In this work, we present two key contributions to the construction of greedy decision trees.",
+        "key_innovation": "Second, we introduce a novel type of split that leverages a selective case-based approach: when a split is needed, our method searches for the most informative subset of features to define the split, effectively balancing the specificity of case-based methods with the simplicity of feature-based ones.",
+        "results": "Experiments on a diverse set of tabular datasets show that our method outperforms standard decision trees and achieves performance on par with ensemble methods, while producing shallow trees that retain or even improve predictive accuracy.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2611.34848",
+      "raw_id": "http://arxiv.org/abs/2611.34848v1",
+      "title": "Put the World Back: Timestamps Matter in Time Series Reasoning",
+      "authors": [
+        "Tingrui Huang",
+        "Yuanyuan Deng",
+        "Qingren Yao",
+        "Joaquin Vanschoren",
+        "Mykola Pechenizkiy",
+        "Songgaojun Deng"
+      ],
+      "published_date": "2026-11-25T18:23:07Z",
+      "updated_date": "2026-11-25T18:23:07Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Large language models (LLMs) are increasingly applied to time series reasoning. However, current evaluations often give models events in chronological order and already matched to the time series. This makes it unclear whether models use timestamps to connect events with observations or simply take shortcuts. To expose this ambiguity, we reformulate time series reasoning from a world-to-series projection perspective, viewing timestamps as explicit indices that connect numerical observations and external events to shared world states. We identify three structures that timestamps can make explicit: temporal causal structure, time semantics, and event-series alignment. Building on this perspective, we develop a diagnostic protocol that distinguishes timestamp-grounded reasoning from correlational shortcuts, a distinction that accuracy-based benchmarks cannot make. Controlled interventions on 310 questions from two tasks show that high accuracy can persist when timestamps are replaced by relative offsets or removed, while breaking event-series alignment induces systematic failures. When context is pre-aligned, models barely need timestamps. When order is missing, they use dates to recall world knowledge. Without dates, they rely on correlational shortcuts and rarely notice incorrect timestamps. These findings show that high accuracy on pre-aligned, ordered inputs does not establish that a model uses timestamps to synchronize observations with the world. We release our code, model outputs, and trajectory labels at https://github.com/tingrui-huang/timestamps-matter.",
+      "url": "https://arxiv.org/abs/2611.34848v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.34848v1",
+      "relevance_score": 0.552,
+      "processed_date": "2026-11-29",
+      "summary": "However, current evaluations often give models events in chronological order and already matched to the time series. However, current evaluations often give models events in chronological order and already matched to the time series. This makes it unclear whether models use timestamps to connect events with observations or simply take shortcuts. We release our code, model outputs, and trajectory labels at https://github.com/tingrui-huang/timestamps-matter. Large language models (LLMs) are increasingly applied to time series reasoning. To expose this ambiguity, we reformulate time series reasoning from a world-to-series projection perspective, viewing timestamps as explicit indices that connect numerical observations and external events to shared world states.",
+      "key_concepts": [
+        "Series Reasoning",
+        "Time Series",
+        "Barely Need",
+        "Correlational Shortcuts",
+        "Event-series Alignment",
+        "Timestamps Make Explicit"
+      ],
+      "insights": {
+        "problem": "However, current evaluations often give models events in chronological order and already matched to the time series.",
+        "approach": "However, current evaluations often give models events in chronological order and already matched to the time series.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Series Reasoning, Time Series.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2611.34826",
+      "raw_id": "http://arxiv.org/abs/2611.34826v1",
+      "title": "Gradient TD(λ) for Non-Linear Function Approximation",
+      "authors": [
+        "Sujeet Lahane"
+      ],
+      "published_date": "2026-11-25T18:08:06Z",
+      "updated_date": "2026-11-25T18:08:06Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Temporal difference (TD) learning is central to reinforcement learning. Many methods use semi-gradient TD, which may diverge, or develop algorithms with mean-squared Bellman or TD-error objectives that are difficult to analyze. Gradient TD algorithms overcome these challenges by using projection of the value function and present convergent off-policy algorithms. However, the algorithm for λ-return was limited to linear function approximation. Here, we extend the same to non-linear function approximation, which is desirable since many strong modern function approximators are complex and non-linear. Recent works have derived similar algorithms with a generalized projected Bellman error objective. Alternatively, we continue working with the projected Bellman error.",
+      "url": "https://arxiv.org/abs/2611.34826v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.34826v1",
+      "relevance_score": 0.552,
+      "processed_date": "2026-11-29",
+      "summary": "Many methods use semi-gradient TD, which may diverge, or develop algorithms with mean-squared Bellman or TD-error objectives that are difficult to analyze. Here, we extend the same to non-linear function approximation, which is desirable since many strong modern function approximators are complex and non-linear. Gradient TD algorithms overcome these challenges by using projection of the value function and present convergent off-policy algorithms. Alternatively, we continue working with the projected Bellman error. Temporal difference (TD) learning is central to reinforcement learning. However, the algorithm for λ-return was limited to linear function approximation. Recent works have derived similar algorithms with a generalized projected Bellman error objective.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Function Approximation",
+        "Algorithm Return",
+        "Algorithms Algorithm",
+        "Algorithms Generalized",
+        "Algorithms Mean-squared"
+      ],
+      "insights": {
+        "problem": "Many methods use semi-gradient TD, which may diverge, or develop algorithms with mean-squared Bellman or TD-error objectives that are difficult to analyze.",
+        "approach": "Here, we extend the same to non-linear function approximation, which is desirable since many strong modern function approximators are complex and non-linear.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Function Approximation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2611.34811",
+      "raw_id": "http://arxiv.org/abs/2611.34811v1",
+      "title": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction",
+      "authors": [
+        "Boxuan Dong",
+        "Yupeng Qian",
+        "Ying Wu",
+        "Heshuai Li",
+        "Junhao Tan",
+        "Zhenxiong Tan",
+        "Weijia Wu",
+        "Weihao Yu"
+      ],
+      "published_date": "2026-11-25T17:59:24Z",
+      "updated_date": "2026-11-25T17:59:24Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "abstract": "World-action models jointly predict future observations and actions, yet visual corruption can disrupt the resulting policies. We introduce HOG-WAM, which adds future Histograms of Oriented Gradients (HOG) as structural supervision derived directly from demonstration images. An auxiliary HOG diffusion transformer (DiT) module reads RGB features through asymmetric attention, allowing its objective to shape the visual representation used for control. The module is used only during training and removed at inference, preserving FastWAM's RGB-to-action architecture. We evaluate four controlled observation corruptions through a visual-corruption extension of RoboTwin, termed RoboTwin-Plus; HOG-WAM achieves the highest success among the compared policies under all four. Mixed-noise success increases from 78.86% to 82.86% relative to FastWAM, with comparable performance on clean scenes. On LIBERO Plus, overall success increases from 74.49% to 75.26%, with the largest gain under sensor noise, from 74.14% to 78.89%. Across four Franka tasks, average success increases from 40% to 59% under clean observations and from 17% to 24% under noisy observations. A representation ablation favors combining RGB observations with auxiliary HOG prediction over replacing RGB with HOG. These findings support future-gradient prediction as complementary supervision for visually robust control, with larger absolute gains on physical tasks than in simulation. Code is available at https://github.com/iPPLab/HOG-WAM.",
+      "url": "https://arxiv.org/abs/2611.34811v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.34811v1",
+      "relevance_score": 0.552,
+      "processed_date": "2026-11-29",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates world-action models jointly predict future observations and actions, yet visual corruption can disrupt the resulting policies. We introduce HOG-WAM, which adds future Histograms of Oriented Gradients (HOG) as structural supervision derived directly from demonstration images. An auxiliary HOG diffusion transformer (DiT) module reads RGB features through asymmetric attention, allowing its objective to shape the visual representation used for control. Code is available at https://github.com/iPPLab/HOG-WAM. World-action models jointly predict future observations and actions, yet visual corruption can disrupt the resulting policies. The module is used only during training and removed at inference, preserving FastWAM's RGB-to-action architecture.",
+      "key_concepts": [
+        "Ablation Favors",
+        "Absolute Gains",
+        "Achieves Highest",
+        "Actions Visual",
+        "Asymmetric Attention",
+        "Auxiliary Hog"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We introduce HOG-WAM, which adds future Histograms of Oriented Gradients (HOG) as structural supervision derived directly from demonstration images.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Ablation Favors, Absolute Gains.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2611.34931",
+      "raw_id": "http://arxiv.org/abs/2611.34931v1",
+      "title": "DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation",
+      "authors": [
+        "Agelos Kratimenos",
+        "Yile Hua",
+        "Kostas Daniilidis"
+      ],
+      "published_date": "2026-11-25T18:59:14Z",
+      "updated_date": "2026-11-25T18:59:14Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "A single casual video leaves a moving scene under-determined: a point seen once from each place can slide toward or away from the camera and still match every frame. We constrain the reconstruction with the structure of the motion itself. Building on DynMF, we model a scene's motion as a handful of SE(3) trajectories, each rigid, and let every point follow one of them alone, never a blend. DynMF2 computes this factorization directly from 3D point trajectories, with no rendering, by Expectation-Maximization (EM). Its M-step fits, in closed form, every rigid motion to the points assigned to it, and its E-step reassigns every point to the motion that explains it with the least error. The background is simply one more motion, the camera's, so no masks are needed. Three tools then revise the factorization: requery adds trajectories where the rendering shows parts the tracker missed, merge joins motions that move together, and split separates those that do not. Thus the number of motions follows the scene. Without masks, DynMF2 clearly outperforms the mask-based baselines in view synthesis on iPhone and NVIDIA and in 3D tracking on iPhone. It recovers what masks leave out, from thin parts and details to small movers far in the background. Its motions segment the moving parts of MOVi-F and iTACO scenes competitively, although DynMF2 is never trained to segment. What moves in a scene is not decided in advance: it emerges from the rigid motions themselves.",
+      "url": "https://arxiv.org/abs/2611.34931v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.34931v1",
+      "relevance_score": 0.545,
+      "processed_date": "2026-11-29",
+      "summary": "Its motions segment the moving parts of MOVi-F and iTACO scenes competitively, although DynMF2 is never trained to segment. We constrain the reconstruction with the structure of the motion itself. Without masks, DynMF2 clearly outperforms the mask-based baselines in view synthesis on iPhone and NVIDIA and in 3D tracking on iPhone. What moves in a scene is not decided in advance: it emerges from the rigid motions themselves. A single casual video leaves a moving scene under-determined: a point seen once from each place can slide toward or away from the camera and still match every frame. Building on DynMF, we model a scene's motion as a handful of SE(3) trajectories, each rigid, and let every point follow one of them alone, never a blend.",
+      "key_concepts": [
+        "Adds Trajectories",
+        "Advance Emerges",
+        "Assigned E-step",
+        "Away Camera",
+        "Background Motions",
+        "Background Simply"
+      ],
+      "insights": {
+        "problem": "Its motions segment the moving parts of MOVi-F and iTACO scenes competitively, although DynMF2 is never trained to segment.",
+        "approach": "We constrain the reconstruction with the structure of the motion itself.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Adds Trajectories, Advance Emerges.",
+        "results": "Without masks, DynMF2 clearly outperforms the mask-based baselines in view synthesis on iPhone and NVIDIA and in 3D tracking on iPhone.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Computer Vision"
+    },
+    {
+      "arxiv_id": "2611.34854",
+      "raw_id": "http://arxiv.org/abs/2611.34854v1",
+      "title": "TIDE-Flow: Fine-Grained Temporal Evidence and Structured Displacement Matching for Spike Optical Flow",
+      "authors": [
+        "Hanwen Liang",
+        "Wenxuan Liu",
+        "Wenxin Huang",
+        "Jingling Yuan",
+        "Zhaofei Yu",
+        "Xian Zhong",
+        "Tiejun Huang"
+      ],
+      "published_date": "2026-11-25T18:26:42Z",
+      "updated_date": "2026-11-25T18:26:42Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Spike cameras capture high-speed motion through an integrate-and-fire mechanism, providing fine-grained temporal observations without exposure blur. However, their binary streams encode accumulated illumination rather than instantaneous intensity, making reliable motion estimation challenging. Existing spike-based methods exploit temporal aggregation to construct motion representations, but this process may weaken fine-grained firing patterns. Meanwhile, correlation-based estimators often rely on learned matching features without explicitly characterizing the spatial distribution and ambiguity of candidate displacements. To address these challenges, we propose TIDE-Flow, a spike-based optical flow estimation framework that jointly exploits Temporal Integration Evidence (TIE) and Displacement Evidence Encoding (DEE). TIE combines raw spike patterns, multi-scale firing statistics, temporal moments, and boundary-aware interval cues, preserving complementary temporal information before spatial feature compression. DEE further integrates structured candidate-grid features with explicit displacement statistics to characterize matching geometry and competing correspondences. Both components are incorporated into a difference-correlation recurrent refinement framework, enabling effective temporal motion modeling and correspondence estimation. Extensive experiments demonstrate the effectiveness of TIDE-Flow, with controlled ablations validating the contributions of temporal and displacement evidence modeling.",
+      "url": "https://arxiv.org/abs/2611.34854v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.34854v1",
+      "relevance_score": 0.545,
+      "processed_date": "2026-11-29",
+      "summary": "However, their binary streams encode accumulated illumination rather than instantaneous intensity, making reliable motion estimation challenging. To address these challenges, we propose TIDE-Flow, a spike-based optical flow estimation framework that jointly exploits Temporal Integration Evidence (TIE) and Displacement Evidence Encoding (DEE). Extensive experiments demonstrate the effectiveness of TIDE-Flow, with controlled ablations validating the contributions of temporal and displacement evidence modeling. Spike cameras capture high-speed motion through an integrate-and-fire mechanism, providing fine-grained temporal observations without exposure blur. Existing spike-based methods exploit temporal aggregation to construct motion representations, but this process may weaken fine-grained firing patterns. Meanwhile, correlation-based estimators often rely on learned matching features without explicitly characterizing the spatial distribution and ambiguity of candidate displacements.",
+      "key_concepts": [
+        "Ablations Validating",
+        "Accumulated Illumination",
+        "Address Challenges",
+        "Aggregation Construct",
+        "Ambiguity Candidate",
+        "Binary Streams"
+      ],
+      "insights": {
+        "problem": "However, their binary streams encode accumulated illumination rather than instantaneous intensity, making reliable motion estimation challenging.",
+        "approach": "To address these challenges, we propose TIDE-Flow, a spike-based optical flow estimation framework that jointly exploits Temporal Integration Evidence (TIE) and Displacement Evidence Encoding (DEE).",
+        "key_innovation": "Formulates an integrated mechanism leveraging Ablations Validating, Accumulated Illumination.",
+        "results": "Extensive experiments demonstrate the effectiveness of TIDE-Flow, with controlled ablations validating the contributions of temporal and displacement evidence modeling.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Computer Vision"
+    },
+    {
+      "arxiv_id": "2611.34828",
+      "raw_id": "http://arxiv.org/abs/2611.34828v1",
+      "title": "Beyond Feature Fusion: Sensor-Grounded Semantic-Spiking Learning for Robust Object Detection",
+      "authors": [
+        "Hanwen Liang",
+        "Wenxuan Liu",
+        "Wenxin Huang",
+        "Jingling Yuan",
+        "Zhaofei Yu",
+        "Xian Zhong",
+        "Tiejun Huang"
+      ],
+      "published_date": "2026-11-25T18:10:24Z",
+      "updated_date": "2026-11-25T18:10:24Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Underexposure weakens object details, and overexposure obscures boundaries. Spike cameras encode light into high-frequency binary streams. Long-window spike counts give stable appearance cues, while short observations reveal changes in firing rates from sparse measurements. We propose SPIRE, a sensor-grounded semantic-spiking framework for illumination-robust object detection from a single spike stream. SPIRE builds an appearance view from the full packet through detection-oriented illumination adaptation and constructs a sequence of cumulative views from progressively longer prefixes. Each prefix supplies a rate map, an edge map, and a rate difference that tracks changes as spikes accumulate. At selected scales, ANN features and spike-derived initialization jointly set the initial membrane potentials and firing thresholds, allowing semantic cues to shape the responses during temporal encoding. Local spike-count contrasts supervise both branches during training. The residual between measured and ANN-predicted contrasts combines with the spiking features to produce a bounded correction to the fused feature pyramid. On simulated VOC and COCO, SPIRE-D outperforms the strongest baseline by 4.00-5.50 AP50 points across the four under- and overexposure settings. On real PKU-Vidar-DVS recordings, it achieves 67.07 AP50 and 40.10 AP75. SPIRE-D also uses 50.4% fewer MACs than SPFD.",
+      "url": "https://arxiv.org/abs/2611.34828v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.34828v1",
+      "relevance_score": 0.545,
+      "processed_date": "2026-11-29",
+      "summary": "Addressing critical demands in Computer Vision, this research investigates underexposure weakens object details, and overexposure obscures boundaries. We propose SPIRE, a sensor-grounded semantic-spiking framework for illumination-robust object detection from a single spike stream. On simulated VOC and COCO, SPIRE-D outperforms the strongest baseline by 4.00-5.50 AP50 points across the four under- and overexposure settings. SPIRE-D also uses 50.4% fewer MACs than SPFD. Underexposure weakens object details, and overexposure obscures boundaries. Spike cameras encode light into high-frequency binary streams. Long-window spike counts give stable appearance cues, while short observations reveal changes in firing rates from sparse measurements. SPIRE builds an appearance view from the full packet through detection-oriented illumination adaptation and constructs a sequence of cumulative views from progressively longer prefixes.",
+      "key_concepts": [
+        "Accumulate Selected",
+        "Achieves Spire-d",
+        "Adaptation Constructs",
+        "Ann Features",
+        "Ann-predicted Contrasts",
+        "Appearance Cues"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Computer Vision and existing computational workflows.",
+        "approach": "We propose SPIRE, a sensor-grounded semantic-spiking framework for illumination-robust object detection from a single spike stream.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Accumulate Selected, Achieves Spire-d.",
+        "results": "On simulated VOC and COCO, SPIRE-D outperforms the strongest baseline by 4.00-5.50 AP50 points across the four under- and overexposure settings.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Computer Vision"
+    },
+    {
+      "arxiv_id": "2611.34810",
+      "raw_id": "http://arxiv.org/abs/2611.34810v1",
+      "title": "WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion",
+      "authors": [
+        "Yuyang Yin",
+        "Chenjie Cao",
+        "Xuhui Zuo",
+        "Yuning Gong",
+        "Pengfei Wang",
+        "Junta Wu",
+        "Zhenwei Wang",
+        "Yao Zhao",
+        "Tengfei Wang",
+        "Yunchao Wei",
+        "Chunchao Guo"
+      ],
+      "published_date": "2026-11-25T17:58:06Z",
+      "updated_date": "2026-11-25T17:58:06Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Constructing complete 3D worlds from a single panorama is challenging because large portions of the scene remain unobserved. Existing panoramic-video methods expand spatial coverage through dense sequential generation, but neighboring frames contain substantial redundancy, long trajectories accumulate errors, and independently generated directions may be inconsistent. We present WorldExpand, which formulates single-panorama world expansion as the generation of sparse, complementary, and high-resolution panoramic observations. This representation concentrates the generation budget on informative scene regions and preserves the fine-grained details required for 3D construction. WorldExpand addresses two key challenges: where to observe and how to synthesize. Our Coverage-Guided View Selection identifies informative target locations using scene-adaptive quadrants and warp-based coverage scores, while our Joint Panoramic Diffusion uses Gaussian-splatting-based geometric warps to jointly synthesize four pose-grounded and cross-view-consistent panoramas. A diagnostic-guided global--local attention schedule retains global attention only in sensitive layers, reducing the training and inference costs of high-resolution joint generation. The resulting posed panoramas can be directly fed into an existing reconstruction pipeline to build an explicit 3D representation. Experiments show that WorldExpand recovers content behind occluders and around distant corners, improves both novel-view synthesis and downstream 3D reconstruction metrics across various datasets, and generalizes robustly to diverse in-the-wild scenes. WorldExpand runs significantly faster than the state-of-the-art panoramic-video method while producing higher-resolution observations with stronger cross-view consistency.",
+      "url": "https://arxiv.org/abs/2611.34810v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.34810v1",
+      "relevance_score": 0.545,
+      "processed_date": "2026-11-29",
+      "summary": "Addressing critical demands in Computer Vision, this research investigates constructing complete 3d worlds from a single panorama is challenging because large portions of the scene remain unobserved. We present WorldExpand, which formulates single-panorama world expansion as the generation of sparse, complementary, and high-resolution panoramic observations. Experiments show that WorldExpand recovers content behind occluders and around distant corners, improves both novel-view synthesis and downstream 3D reconstruction metrics across various datasets, and generalizes robustly to diverse in-the-wild scenes. WorldExpand runs significantly faster than the state-of-the-art panoramic-video method while producing higher-resolution observations with stronger cross-view consistency. Constructing complete 3D worlds from a single panorama is challenging because large portions of the scene remain unobserved.",
+      "key_concepts": [
+        "Accumulate Errors",
+        "Addresses Key",
+        "Attention Schedule",
+        "Attention Sensitive",
+        "Budget Informative",
+        "Build Explicit"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Computer Vision and existing computational workflows.",
+        "approach": "We present WorldExpand, which formulates single-panorama world expansion as the generation of sparse, complementary, and high-resolution panoramic observations.",
+        "key_innovation": "Experiments show that WorldExpand recovers content behind occluders and around distant corners, improves both novel-view synthesis and downstream 3D reconstruction metrics across various datasets, and generalizes robustly to diverse in-the-wild scenes.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Computer Vision"
+    },
+    {
+      "arxiv_id": "2611.34832",
+      "raw_id": "http://arxiv.org/abs/2611.34832v1",
+      "title": "Proverbs As A Window On Collective Prescriptions",
+      "authors": [
+        "Tomás Lejarraga",
+        "Dirk U. Wulff",
+        "Ralph Hertwig"
+      ],
+      "published_date": "2026-11-25T18:12:23Z",
+      "updated_date": "2026-11-25T18:12:23Z",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "abstract": "Proverbs, as repositories of traditional wisdom, have informed human reasoning for millennia. Yet the collective prescriptions they encode have remained largely unquantified. We introduce a computational framework to analyze nearly 50,000 English-language proverbs. Using large language models, validated against human judgments, we map the topical landscape of proverbs, assess their prescriptive power, and quantify their recommendations on key dimensions of human judgment and behavior. We find that most proverbs are prescriptive, offering guidance in domains under individual control, such as preparation and prudent action, whereas proverbs about uncontrollable circumstances, such as fate and mortality, tend to describe rather than prescribe. When prescriptive proverbs take a consistent stance, they favor caution over risk, long-term over short-term outcomes, honesty over deception, and kindness over malice, and show a moderate tendency toward suspicion over trust. On dimensions involving genuine trade-offs, especially autonomy versus compliance, proverbs provide contradicting advice rather than a single recommendation. This analysis provides a quantitative map of the collective prescriptions in a culture's proverbial wisdom, revealing a core of prudent, honest, and forward-looking guidance alongside varied advice where circumstances dictate the best course of action.",
+      "url": "https://arxiv.org/abs/2611.34832v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.34832v1",
+      "relevance_score": 0.532,
+      "processed_date": "2026-11-29",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates proverbs, as repositories of traditional wisdom, have informed human reasoning for millennia. We introduce a computational framework to analyze nearly 50,000 English-language proverbs. This analysis provides a quantitative map of the collective prescriptions in a culture's proverbial wisdom, revealing a core of prudent, honest, and forward-looking guidance alongside varied advice where circumstances dictate the best course of action. Proverbs, as repositories of traditional wisdom, have informed human reasoning for millennia. Yet the collective prescriptions they encode have remained largely unquantified. Using large language models, validated against human judgments, we map the topical landscape of proverbs, assess their prescriptive power, and quantify their recommendations on key dimensions of human judgment and behavior.",
+      "key_concepts": [
+        "Collective Prescriptions",
+        "Action Proverbs",
+        "Advice Circumstances",
+        "Advice Single",
+        "Alongside Varied",
+        "Analyze Nearly"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "We introduce a computational framework to analyze nearly 50,000 English-language proverbs.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Collective Prescriptions, Action Proverbs.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2611.34939",
+      "raw_id": "http://arxiv.org/abs/2611.34939v1",
+      "title": "A Mesh for Every Moment",
+      "authors": [
+        "Roy Or-El",
+        "Jeong Joon Park",
+        "Ira Kemelmacher-Shlizerman"
+      ],
+      "published_date": "2026-11-25T18:59:45Z",
+      "updated_date": "2026-11-25T18:59:45Z",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "abstract": "We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame. Existing dynamic Gaussian splatting methods either model appearance alone or target isolated objects segmented by foreground masks, and all of them recover meshes by TSDF fusion or Poisson reconstruction, whose fixed grids limit the detail they can capture. At the core of MEMO is a per-Gaussian motion model inspired by Gaussian processes, which represents each Gaussian's position and rotation over time as a combination of temporal Gaussian kernels. The model keeps every Gaussian a valid surface element throughout the sequence and carries an implicit representation of the dynamic geometry, so a mesh can be derived at any time from a field defined by the Gaussians. Although common in real captures, large and fast motion poses a challenge that dynamic Gaussian splatting methods usually overlook. To account for it, we design a track-based initialization scheme that fits each Gaussian's initial trajectory to point tracks in closed form. We evaluate MEMO on Blender-Moments, a new benchmark of nine animated scenes with ground-truth meshes at every frame, and on two real-world datasets. MEMO reconstructs the most accurate geometry among state-of-the-art methods, and remains competitive in novel-view synthesis and training time. Project page: https://memo-4d.github.io",
+      "url": "https://arxiv.org/abs/2611.34939v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.34939v1",
+      "relevance_score": 0.525,
+      "processed_date": "2026-11-29",
+      "summary": "Although common in real captures, large and fast motion poses a challenge that dynamic Gaussian splatting methods usually overlook. We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame. MEMO reconstructs the most accurate geometry among state-of-the-art methods, and remains competitive in novel-view synthesis and training time. At the core of MEMO is a per-Gaussian motion model inspired by Gaussian processes, which represents each Gaussian's position and rotation over time as a combination of temporal Gaussian kernels. Project page: https://memo-4d.github.io",
+      "key_concepts": [
+        "Gaussian Splatting",
+        "Account Design",
+        "Accurate Geometry",
+        "Animated Scenes",
+        "Cameras Extracts",
+        "Captured Multiple"
+      ],
+      "insights": {
+        "problem": "Although common in real captures, large and fast motion poses a challenge that dynamic Gaussian splatting methods usually overlook.",
+        "approach": "We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame.",
+        "key_innovation": "MEMO reconstructs the most accurate geometry among state-of-the-art methods, and remains competitive in novel-view synthesis and training time.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Computer Vision"
     }
   ]
 }
