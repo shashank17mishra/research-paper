@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T08:23:59.434714",
-  "total_entries": 508,
+  "updated_at": "2026-11-30T09:33:19.910542",
+  "total_entries": 518,
   "months": [
     "2026-11",
     "2026-10"
@@ -21589,6 +21589,454 @@
         "limitations": "Not specified in the available abstract."
       },
       "primary_topic": "Computer Vision"
+    },
+    {
+      "arxiv_id": "2611.37799",
+      "raw_id": "http://arxiv.org/abs/2611.37799v1",
+      "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
+      "authors": [
+        "Haihong Hao",
+        "Hui Zhu",
+        "Tingda Zhuang",
+        "Wenwen Luo",
+        "Chen Liang",
+        "Lei Chen",
+        "Mingfei Han",
+        "Xiaojun Chang",
+        "Zhihui Li"
+      ],
+      "published_date": "2026-11-27T17:32:59Z",
+      "updated_date": "2026-11-27T17:32:59Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key advantage of humanoids: the tight coupling of perception, locomotion, and physical interaction. Realizing this potential requires rethinking the conventional separation between navigation and manipulation. In this work, we revisit whole-body humanoid navigation and present HumiAct, a unified framework that couples a high-level reasoning planner with a shared vision-language-action policy and whole-body controller for coordinated planning, locomotion, and manipulation. We establish a training and evaluation ecosystem spanning heterogeneous datasets and physics-based simulation with paired-route protocols. Paired runs on the same routes reveal a vision dependence dilemma. Camera feedback helps the humanoid stay on course, yet changing image appearance alone degrades performance due to reliance on scene-specific cues. We introduce latent action guidance to distill action-conditioned motion priors from cross-embodiment navigation and manipulation trajectories into the shared policy, reducing appearance sensitivity without inference overhead. Built on GR00T, HumiAct's single shared policy outperforms fine-tuned baselines and separately trained specialists on direct navigation, planner-guided navigation, manipulation, and tasks that combine navigation with physical interaction. We further validate the system on a real humanoid across navigation and interaction tasks. Together, HumiAct and its data-to-robot ecosystem advance humanoid navigation toward unified whole-body intelligence.",
+      "url": "https://arxiv.org/abs/2611.37799v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37799v1",
+      "relevance_score": 0.812,
+      "processed_date": "2026-11-30",
+      "summary": "Addressing critical demands in Robotics, this research investigates humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. In this work, we revisit whole-body humanoid navigation and present HumiAct, a unified framework that couples a high-level reasoning planner with a shared vision-language-action policy and whole-body controller for coordinated planning, locomotion, and manipulation. Built on GR00T, HumiAct's single shared policy outperforms fine-tuned baselines and separately trained specialists on direct navigation, planner-guided navigation, manipulation, and tasks that combine navigation with physical interaction. Together, HumiAct and its data-to-robot ecosystem advance humanoid navigation toward unified whole-body intelligence.",
+      "key_concepts": [
+        "Manipulation",
+        "Embodied Intelligence",
+        "Appearance Sensitivity Inference",
+        "Baselines Separately",
+        "Built Humiact",
+        "Humanoid Navigation"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "In this work, we revisit whole-body humanoid navigation and present HumiAct, a unified framework that couples a high-level reasoning planner with a shared vision-language-action policy and whole-body controller for coordinated planning, locomotion, and manipulation.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Embodied Intelligence.",
+        "results": "Built on GR00T, HumiAct's single shared policy outperforms fine-tuned baselines and separately trained specialists on direct navigation, planner-guided navigation, manipulation, and tasks that combine navigation with physical interaction.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "We introduce latent action guidance to distill action-conditioned motion priors from cross-embodiment navigation and manipulation trajectories into the shared policy, reducing appearance sensitivity without inference overhead."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2611.37948",
+      "raw_id": "http://arxiv.org/abs/2611.37948v1",
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "authors": [
+        "Yaobo Liang",
+        "Lin Luo",
+        "Chengtang Yao",
+        "Zhenhua Liu",
+        "Xi Chen",
+        "Sicheng Xu",
+        "Xingyuming Liu",
+        "Qingwen Yang",
+        "Huizhi Liang",
+        "Lingyu Kong",
+        "Zili Lin",
+        "Huanshuo Dong",
+        "Zhiyan Zhang",
+        "Qixiu Li",
+        "ZhiYuan Feng",
+        "Yuchen Lin",
+        "Yizhong Zhang",
+        "Hao Chen",
+        "Lijun Sun",
+        "Chenren Xu",
+        "Ziqing GU",
+        "Xin Jin",
+        "Baining Guo",
+        "Jiaolong Yang"
+      ],
+      "published_date": "2026-11-27T18:59:03Z",
+      "updated_date": "2026-11-27T18:59:03Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Our model combines a vision-language model with an action transformer and contains only 2.4B total parameters. We curate heterogeneous robot demonstrations and unify their actions in camera space through robust calibration. To extend supervision, we introduce ImageAct, which uses scene geometry to convert still images into robot motion targets. Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks. Comprehensive analysis demonstrates the effectiveness of ImageAct and identifies key training and inference choices that contribute to strong VLA performance. These results demonstrate that simple VLA architectures can achieve strong generalist manipulation capabilities through scalable supervision and effective pretraining.",
+      "url": "https://arxiv.org/abs/2611.37948v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37948v1",
+      "relevance_score": 0.788,
+      "processed_date": "2026-11-30",
+      "summary": "Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks. These results demonstrate that simple VLA architectures can achieve strong generalist manipulation capabilities through scalable supervision and effective pretraining. Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks.",
+      "key_concepts": [
+        "Manipulation",
+        "Achieve Strong",
+        "Achieves Strong",
+        "Action Transformer",
+        "Architectures Achieve",
+        "Broad Range"
+      ],
+      "insights": {
+        "problem": "Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks.",
+        "approach": "We present CogACT2, a deliberately simple VLA model for generalist robot manipulation.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Achieve Strong.",
+        "results": "Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2611.37941",
+      "raw_id": "http://arxiv.org/abs/2611.37941v1",
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "authors": [
+        "Xiaoshen Han",
+        "Jiahang Cao",
+        "Xinghang Li",
+        "Tao Kong",
+        "Hang Lai",
+        "Weinan Zhang"
+      ],
+      "published_date": "2026-11-27T18:58:09Z",
+      "updated_date": "2026-11-27T18:58:09Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "abstract": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy's action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent's decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy's reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io",
+      "url": "https://arxiv.org/abs/2611.37941v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37941v1",
+      "relevance_score": 0.762,
+      "processed_date": "2026-11-30",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates everyday manipulation requires both reasoning and dexterity. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. Project page: https://compass-field.github.io Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy's action space.",
+      "key_concepts": [
+        "Manipulation",
+        "Agentic Reasoning",
+        "Action Chunk",
+        "Action Selection",
+        "Action Space",
+        "Actions Vision-language"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Agentic Reasoning.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2611.37888",
+      "raw_id": "http://arxiv.org/abs/2611.37888v1",
+      "title": "Localization Is Sufficient for GPS-Denied Aerial Navigation",
+      "authors": [
+        "Rukai Gao",
+        "Michael Lanier",
+        "Eric Xing",
+        "Nathan Jacobs"
+      ],
+      "published_date": "2026-11-27T18:37:15Z",
+      "updated_date": "2026-11-27T18:37:15Z",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "abstract": "Zero-shot visual place recognition against georeferenced aerial imagery supports accurate GPS-denied UAV position estimation without task-specific training, but existing results rely on prescribed flight paths, inertial odometry, and maps that describe the current scene. We study what happen when the loop is closed: a UAV released at an unknown position must reach a known goal using only sequential observations and a pre-acquired reference map, with no route, no inertial odometry in the localization chain, and no training. We formalize this setting as a continuous POMDP and prove a finite-sample bound showing that the belief concentrates at a rate given by the difference between two divergences, terrain distinctiveness and reference-map staleness, and that the controller enters this rate only by choosing where the margin is sampled. A matching lower bound follows: where the margin is near-uniform over the reachable region, an information-seeking detour can improve concentration by at most a map-determined factor, and where staleness dominates it cannot help at all. Between these lies a regime of sharply varying margin in which a detour can pay, and which our benchmarks do not isolate. Empirically, we find that localization is the binding constraint: a particle filter weighted by off-the-shelf foundation-model descriptors and guided by direct goal-pointing reaches success rates of 0.91 and 0.60 across mild and severe mapchange benchmarks (temporally extended SwissView and post-disaster xBD), outperforming the strongest reinforcement learning baseline (0.76 and 0.36) and a SLAM+A pipeline (0.51 and 0.08). The advantage widens as the map ages: SLAM+A falls from 0.51 to 0.08 under structural change, the belief-space approach from 0.91 to 0.60. As the analysis predicts, four active-localization mechanisms give no improvement on these two benchmarks and often cost efficiency.",
+      "url": "https://arxiv.org/abs/2611.37888v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37888v1",
+      "relevance_score": 0.728,
+      "processed_date": "2026-11-30",
+      "summary": "Addressing critical demands in Robotics, this research investigates zero-shot visual place recognition against georeferenced aerial imagery supports accurate gps-denied uav position estimation without task-specific training, but existing results rely on prescribed flight paths, inertial odometry, and maps that describe the current scene. We study what happen when the loop is closed: a UAV released at an unknown position must reach a known goal using only sequential observations and a pre-acquired reference map, with no route, no inertial odometry in the localization chain, and no training. We formalize this setting as a continuous POMDP and prove a finite-sample bound showing that the belief concentrates at a rate given by the difference between two divergences, terrain distinctiveness and reference-map staleness, and that the controller enters this rate only by choosing where the margin is sampled. As the analysis predicts, four active-localization mechanisms give no improvement on these two benchmarks and often cost efficiency.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Zero-shot",
+        "SLAM",
+        "Inertial Odometry",
+        "UAV Position",
+        "UAV Released"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "We study what happen when the loop is closed: a UAV released at an unknown position must reach a known goal using only sequential observations and a pre-acquired reference map, with no route, no inertial odometry in the localization chain, and no training.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Zero-shot.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Empirically, we find that localization is the binding constraint: a particle filter weighted by off-the-shelf foundation-model descriptors and guided by direct goal-pointing reaches success rates of 0.91 and 0.60 across mild and severe mapchange benchmarks (temporally extended SwissView and post-disaster xBD), outperforming the strongest reinforcement learning baseline (0.76 and 0.36) and a SLAM+A pipeline (0.51 and 0.08)."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2611.37906",
+      "raw_id": "http://arxiv.org/abs/2611.37906v1",
+      "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+      "authors": [
+        "Qian Yang",
+        "Pengcheng Qiu",
+        "Qiaoyu Zheng",
+        "Kai Wang",
+        "Shanhua Tang",
+        "Yue Qiu",
+        "Weidi Xie",
+        "Ya Zhang",
+        "Chaoyi Wu"
+      ],
+      "published_date": "2026-11-27T18:48:28Z",
+      "updated_date": "2026-11-27T18:48:28Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models. It is a multi-agent system with chronological clinical memory that coordinates ICU-specific tools and draws on clinical guidelines to support proactive monitoring and free-text interaction with clinicians. In time-gated replay evaluation with 317.5 patient-days (7,742 hourly decision points) from MIMIC-IV, eICU-CRD and NWICU, ICUGuardian achieved the highest F1 for intervention anticipation and deterioration detection among rule-based, machine-learning and five single-agent LLM baselines. Compared with the GPT-5.5 single-agent baseline with basic memory support, Qwen3.5-based ICUGuardian increased intervention recall from 54.1% to 78.7% with 43.9% fewer alerts and reduced question-answering hard failures from 16.9% to 7.6%, alongside consistent improvements over the same-backbone Qwen3.5 baseline. In source-blinded manual review, ICU physicians judged 82.6% of alert times appropriate, typically hours before treatment, and in interactive use rated 93.7% of answers usable and 97.6% free of safety concerns. These results support language-model agents with persistent memory as clinician-supervised assistants for ICU monitoring.",
+      "url": "https://arxiv.org/abs/2611.37906v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37906v1",
+      "relevance_score": 0.697,
+      "processed_date": "2026-11-30",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates intensive care unit (icu) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models. It is a multi-agent system with chronological clinical memory that coordinates ICU-specific tools and draws on clinical guidelines to support proactive monitoring and free-text interaction with clinicians. These results support language-model agents with persistent memory as clinician-supervised assistants for ICU monitoring. Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review.",
+      "key_concepts": [
+        "Icu Monitoring",
+        "Achieved Highest",
+        "Adaptability Generating",
+        "Agentic Assistant",
+        "Alert Times",
+        "Alerts Burdening"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Icu Monitoring, Achieved Highest.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2611.37884",
+      "raw_id": "http://arxiv.org/abs/2611.37884v1",
+      "title": "Exploring the Potential of Multi-objective Optimization for Single-task Model Learning",
+      "authors": [
+        "Rasa Khosrowshahli",
+        "Brendan Park",
+        "Aws Al Jumaily",
+        "Tsz Yi Kwok",
+        "Qi Chen Gao",
+        "Maysara Al Jumaily",
+        "Beatrice Ombuki-Berman",
+        "Shahryar Rahnamayan",
+        "Yifeng Li"
+      ],
+      "published_date": "2026-11-27T18:35:51Z",
+      "updated_date": "2026-11-27T18:35:51Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Single-task neural networks are often trained on a weighted sum of several criteria. Generative models balance reconstruction against latent regularization, self-supervised segmentation combines spatial and biological constraints, and reinforcement learning rewards aggregate several properties of one output. Even cross-entropy decomposes into class-conditional risks. The weighted sum of objectives reduces the objective-wise gradients to a single vector, so an update that minimizes the total objectives can maximize at least one of objectives. In this paper, we study when established multi-objective optimization methods that aggregate objective-wise gradients improve on fixed linear scalarization (LS) in single-task learning. We express four applications in a common Jacobian notation and state a first-order condition under which an LS step increases an individual loss. We then compare LS with MGDA and its normalized variants, AMTL, UPGrad, and smooth Tchebycheff scalarization on long-tailed classification with up to 100 class-wise objectives, self-supervised cell segmentation with six losses, variational and vector-quantized autoencoders with two to five objectives, and molecular lead optimization with three rewards. Objective-wise optimization improved selected outcomes such as normalized MGDA reduced VAE reconstruction FID on CelebA from 79.0 to 46.6, and multi-objective reinforcement learning raised the share of molecules meeting all three property criteria from 23.5% to 54.1%. The gains depended strongly on the decomposition, normalization, and aggregation method. Class-balanced decomposition with LS accounted for most classification gains, and UPGrad improved a five-objective VQ-VAE but degraded the three-objective base model. Measured runtime overhead ranged from 2% to 64% over the corresponding scalarized baselines. We derive practical guidance on when this added cost is justified.",
+      "url": "https://arxiv.org/abs/2611.37884v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37884v1",
+      "relevance_score": 0.697,
+      "processed_date": "2026-11-30",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates single-task neural networks are often trained on a weighted sum of several criteria. Generative models balance reconstruction against latent regularization, self-supervised segmentation combines spatial and biological constraints, and reinforcement learning rewards aggregate several properties of one output. We then compare LS with MGDA and its normalized variants, AMTL, UPGrad, and smooth Tchebycheff scalarization on long-tailed classification with up to 100 class-wise objectives, self-supervised cell segmentation with six losses, variational and vector-quantized autoencoders with two to five objectives, and molecular lead optimization with three rewards. We derive practical guidance on when this added cost is justified.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Amtl Upgrad Smooth",
+        "Applications Common",
+        "Autoencoders Objectives",
+        "Balance Reconstruction",
+        "Objective-wise Gradients"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "Generative models balance reconstruction against latent regularization, self-supervised segmentation combines spatial and biological constraints, and reinforcement learning rewards aggregate several properties of one output.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Amtl Upgrad Smooth.",
+        "results": "We then compare LS with MGDA and its normalized variants, AMTL, UPGrad, and smooth Tchebycheff scalarization on long-tailed classification with up to 100 class-wise objectives, self-supervised cell segmentation with six losses, variational and vector-quantized autoencoders with two to five objectives, and molecular lead optimization with three rewards.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Generative models balance reconstruction against latent regularization, self-supervised segmentation combines spatial and biological constraints, and reinforcement learning rewards aggregate several properties of one output."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2611.37830",
+      "raw_id": "http://arxiv.org/abs/2611.37830v1",
+      "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+      "authors": [
+        "Weihang Li",
+        "Junwen Huang",
+        "Muayad Chalabi",
+        "Yuan Feng",
+        "Yuming Li",
+        "Junsheng Ding",
+        "Yuan Tian",
+        "Can Lin",
+        "Slobodan Ilic",
+        "Benjamin Busam"
+      ],
+      "published_date": "2026-11-27T17:53:15Z",
+      "updated_date": "2026-11-27T17:53:15Z",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "abstract": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\". Following these commands requires tracking the object's motion and determining how much remains to reach the target, quantities that current VLAs typically leave implicit. We present Metric-VLA, which closes the loop directly between 3D object pose and action. A goal reasoner combines visual grounding with geometric composition to translate the instruction into a 3D object goal pose. Two continuous pose tokens provide the action expert with the current pose of the commanded object and its remaining residual to the goal. After each action chunk, a CAD-free tracker fuses visual tracks with gripper kinematics to update the object pose and goal residual. The consequence of acting becomes the next condition for planning. We evaluate metric instructions, spatial relations, and their compositions using the achieved object pose. For this, we introduce LIBERO-Pose and ROP to benchmark simulated and real robot actions. On LIBERO-Pose, Metric-VLA outperforms the strongest of seven learned baselines, raising overall success from 17.4% to 71.3%; on ROP, it improves over π_{0.5} from 24.0% to 72.7%. Project page: https://colin-de.github.io/Metric-VLA/",
+      "url": "https://arxiv.org/abs/2611.37830v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37830v1",
+      "relevance_score": 0.691,
+      "processed_date": "2026-11-30",
+      "summary": "Addressing critical demands in Robotics, this research investigates vision-language-action (vla) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\". We present Metric-VLA, which closes the loop directly between 3D object pose and action. On LIBERO-Pose, Metric-VLA outperforms the strongest of seven learned baselines, raising overall success from 17.4% to 71.3%; on ROP, it improves over π_{0.5} from 24.0% to 72.7%. Project page: https://colin-de.github.io/Metric-VLA/ Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\".",
+      "key_concepts": [
+        "Manipulation",
+        "Object Pose",
+        "Achieved Object",
+        "Acting Condition",
+        "Action Chunk",
+        "Action Expert"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "We present Metric-VLA, which closes the loop directly between 3D object pose and action.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Object Pose.",
+        "results": "On LIBERO-Pose, Metric-VLA outperforms the strongest of seven learned baselines, raising overall success from 17.4% to 71.3%; on ROP, it improves over π_{0.5} from 24.0% to 72.7%.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2611.37831",
+      "raw_id": "http://arxiv.org/abs/2611.37831v1",
+      "title": "Safe Physical Human-Robot Rolling Technique on Realistic Human Models using Reinforcement Learning",
+      "authors": [
+        "Diego Williams",
+        "Elizabeth Peiros",
+        "Michael Owens",
+        "Soofyian Atar",
+        "Yuheng Zhi",
+        "Chris D'Ambrosia",
+        "Ananya Rao",
+        "Michael C. Yip"
+      ],
+      "published_date": "2026-11-27T17:54:47Z",
+      "updated_date": "2026-11-27T17:54:47Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Rolling and maneuvering patients is a critical task required in healthcare and in field medicine. While robots have demonstrated an ability to roll human-shaped objects, there has not yet been a work to define safe policies for realistic interactions. In this work, we developed a policy for safely rolling patients or injured persons with a realistic human model. The model includes mass, all major body joints, scalability, mass distribution, and inertia properties defined through biomechanics literature. Our policy properly constrains the desired motion of the human during the roll to protect the spinal column, the lumbar-thoracic region, which is the focal point for safety in these types of maneuvers. Our model also considers the safety of any joints known to be injured and penalizes motion of injured joints in the policy development. The developed policies with these safety considerations were deployed on 5 real human models and were able to execute safe successful rolling maneuvers 70.2% of the time. With injury awareness, the policies were able to reduce the motion of the injured joint by a maximum of 31%.",
+      "url": "https://arxiv.org/abs/2611.37831v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37831v1",
+      "relevance_score": 0.687,
+      "processed_date": "2026-11-30",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates rolling and maneuvering patients is a critical task required in healthcare and in field medicine. In this work, we developed a policy for safely rolling patients or injured persons with a realistic human model. With injury awareness, the policies were able to reduce the motion of the injured joint by a maximum of 31%. Rolling and maneuvering patients is a critical task required in healthcare and in field medicine. While robots have demonstrated an ability to roll human-shaped objects, there has not yet been a work to define safe policies for realistic interactions.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Able Execute",
+        "Able Reduce",
+        "Awareness Policies",
+        "Biomechanics Literature",
+        "Body Joints"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "In this work, we developed a policy for safely rolling patients or injured persons with a realistic human model.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Able Execute.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2611.37870",
+      "raw_id": "http://arxiv.org/abs/2611.37870v1",
+      "title": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
+      "authors": [
+        "Abdullah Ali Sivas",
+        "Peter Cho-Ho Lam",
+        "Zirui Zhou",
+        "Yong Zhang"
+      ],
+      "published_date": "2026-11-27T18:24:59Z",
+      "updated_date": "2026-11-27T18:24:59Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "Vision-based robot manipulation increasingly relies on multi-billion parameter models. However, standard imitation learning uses capacity inefficiently. In this work, we show that latent physical grounding improves policy representations. Auxiliary generative decoders ground representations in spatial geometry and dynamics during training. These decoders detach entirely at inference. Trained from scratch on the LIBERO corpus, our 9.9M parameter policy, Parvulus, achieves a 90-92\\% success rate. It operates at >100\\,\\text{Hz} with <10\\,\\text{ms} latency. By matching models over 100\\times larger, Parvulus advances the Pareto frontier of parameter efficiency among language-conditioned policies.",
+      "url": "https://arxiv.org/abs/2611.37870v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37870v1",
+      "relevance_score": 0.682,
+      "processed_date": "2026-11-30",
+      "summary": "However, standard imitation learning uses capacity inefficiently. In this work, we show that latent physical grounding improves policy representations. By matching models over 100\\times larger, Parvulus advances the Pareto frontier of parameter efficiency among language-conditioned policies. Vision-based robot manipulation increasingly relies on multi-billion parameter models. Auxiliary generative decoders ground representations in spatial geometry and dynamics during training. These decoders detach entirely at inference. Trained from scratch on the LIBERO corpus, our 9.9M parameter policy, Parvulus, achieves a 90-92\\% success rate. It operates at >100\\,\\text{Hz} with <10\\,\\text{ms} latency. By grounding evaluation in rigorous testing, this work provides meaningful empirical foundations for subsequent deployments in Robotics.",
+      "key_concepts": [
+        "Imitation Learning",
+        "Manipulation",
+        "Achieves Success",
+        "Advances Pareto",
+        "Auxiliary Generative",
+        "Capacity Inefficiently"
+      ],
+      "insights": {
+        "problem": "However, standard imitation learning uses capacity inefficiently.",
+        "approach": "In this work, we show that latent physical grounding improves policy representations.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Imitation Learning, Manipulation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2611.37955",
+      "raw_id": "http://arxiv.org/abs/2611.37955v1",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "authors": [
+        "Anqi Li",
+        "Yijia Weng",
+        "Yang You",
+        "Yining Hong",
+        "Leonidas Guibas"
+      ],
+      "published_date": "2026-11-27T18:59:52Z",
+      "updated_date": "2026-11-27T18:59:52Z",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "abstract": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observations. To address these challenges, we propose BeliefAct, an LLM-based planning framework that identifies and represents task-relevant beliefs as free-form questions with probability-weighted answers, a representation that generalizes beyond a fixed set. To facilitate belief updates, it pairs each hypothesis with a test action that would settle it and the outcome expected if it holds, and updates hypothesis weights by comparing these predictions against subsequent observations. To systematically test planning under heterogeneous uncertainty, we introduce DUET-Bench, a benchmark built on BEHAVIOR-1K with eight household task families, where the initial configuration, the goal interpretation, or an external process is uncertain. On DUET-Bench, BeliefAct achieves the highest overall success rate of 86.7%, the fewest rounds at 61.4 versus 65.3-71.7 for baselines, and the lowest interaction cost of 169.7 m. Under a tighter 60-round budget, it completes 75.0% of episodes versus 65.0-67.5% for all four baselines. Qualitative analysis finds that on dynamic tasks, round savings emerge after the robot first observes an external change, highlighting the role of evidence-driven belief revision. It also transfers to two-agent Communicative Watch-and-Help, maintaining 100% completion with the fewest steps and shortest travel distance.",
+      "url": "https://arxiv.org/abs/2611.37955v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37955v1",
+      "relevance_score": 0.677,
+      "processed_date": "2026-11-30",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates a robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. To address these challenges, we propose BeliefAct, an LLM-based planning framework that identifies and represents task-relevant beliefs as free-form questions with probability-weighted answers, a representation that generalizes beyond a fixed set. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observations. It also transfers to two-agent Communicative Watch-and-Help, maintaining 100% completion with the fewest steps and shortest travel distance.",
+      "key_concepts": [
+        "Arrangement Preferences Housemate",
+        "Baselines Lowest",
+        "Baselines Qualitative",
+        "Behavior- Household",
+        "Heterogeneous Uncertainty",
+        "Task-relevant Unknowns"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "To address these challenges, we propose BeliefAct, an LLM-based planning framework that identifies and represents task-relevant beliefs as free-form questions with probability-weighted answers, a representation that generalizes beyond a fixed set.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Arrangement Preferences Housemate, Baselines Lowest.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
     }
   ]
 }

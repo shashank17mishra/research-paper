@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[29 November 2026 Report](reports/2026/11/29/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[30 November 2026 Report](reports/2026/11/30/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/11/29/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/11/30/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/11/29/infographic.png)](reports/2026/11/29/infographic.png)
+[![Daily Infographic](reports/2026/11/30/infographic.png)](reports/2026/11/30/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `4` |
-| **Machine Learning (ML)** | `4` |
-| **Robotics** | `1` |
+| **Artificial Intelligence (AI)** | `6` |
+| **Machine Learning (ML)** | `3` |
+| **Robotics** | `8` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **A Mesh for Every Moment** | `Computer Vision` | `0.53` | [arXiv](https://arxiv.org/abs/2611.34939v1) |
-| 2 | **Proverbs As A Window On Collective Prescriptions** | `Artificial Intelligence` | `0.53` | [arXiv](https://arxiv.org/abs/2611.34832v1) |
-| 3 | **WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expa...** | `Computer Vision` | `0.55` | [arXiv](https://arxiv.org/abs/2611.34810v1) |
-| 4 | **Beyond Feature Fusion: Sensor-Grounded Semantic-Spiking Learning for Rob...** | `Computer Vision` | `0.55` | [arXiv](https://arxiv.org/abs/2611.34828v1) |
-| 5 | **TIDE-Flow: Fine-Grained Temporal Evidence and Structured Displacement Ma...** | `Computer Vision` | `0.55` | [arXiv](https://arxiv.org/abs/2611.34854v1) |
+| 1 | **Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncerta...** | `Artificial Intelligence` | `0.68` | [arXiv](https://arxiv.org/abs/2611.37955v1) |
+| 2 | **Parvulus: A 10M-Scale World Action Model for Robot Manipulation** | `Robotics` | `0.68` | [arXiv](https://arxiv.org/abs/2611.37870v1) |
+| 3 | **Safe Physical Human-Robot Rolling Technique on Realistic Human Models us...** | `Machine Learning` | `0.69` | [arXiv](https://arxiv.org/abs/2611.37831v1) |
+| 4 | **Metric-VLA: Closing the Loop Between 3D Object Pose and Action** | `Robotics` | `0.69` | [arXiv](https://arxiv.org/abs/2611.37830v1) |
+| 5 | **Exploring the Potential of Multi-objective Optimization for Single-task ...** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2611.37884v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `508`
-- **Total Operational Runs**: `63 days`
+- **Total Papers Analyzed**: `518`
+- **Total Operational Runs**: `64 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
