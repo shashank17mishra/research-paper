@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[30 November 2026 Report](reports/2026/11/30/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[01 December 2026 Report](reports/2026/12/01/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/11/30/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/01/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/11/30/infographic.png)](reports/2026/11/30/infographic.png)
+[![Daily Infographic](reports/2026/12/01/infographic.png)](reports/2026/12/01/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `6` |
-| **Machine Learning (ML)** | `3` |
-| **Robotics** | `8` |
+| **Artificial Intelligence (AI)** | `5` |
+| **Machine Learning (ML)** | `4` |
+| **Robotics** | `6` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncerta...** | `Artificial Intelligence` | `0.68` | [arXiv](https://arxiv.org/abs/2611.37955v1) |
-| 2 | **Parvulus: A 10M-Scale World Action Model for Robot Manipulation** | `Robotics` | `0.68` | [arXiv](https://arxiv.org/abs/2611.37870v1) |
-| 3 | **Safe Physical Human-Robot Rolling Technique on Realistic Human Models us...** | `Machine Learning` | `0.69` | [arXiv](https://arxiv.org/abs/2611.37831v1) |
-| 4 | **Metric-VLA: Closing the Loop Between 3D Object Pose and Action** | `Robotics` | `0.69` | [arXiv](https://arxiv.org/abs/2611.37830v1) |
-| 5 | **Exploring the Potential of Multi-objective Optimization for Single-task ...** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2611.37884v1) |
+| 1 | **FormalGen: Agentic formalization and verification of physical mechanisms...** | `Artificial Intelligence` | `0.73` | [arXiv](https://arxiv.org/abs/2611.41809v1) |
+| 2 | **Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Graine...** | `Robotics` | `0.73` | [arXiv](https://arxiv.org/abs/2611.41846v1) |
+| 3 | **A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Op...** | `Machine Learning` | `0.74` | [arXiv](https://arxiv.org/abs/2611.41820v1) |
+| 4 | **SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak ...** | `Machine Learning` | `0.76` | [arXiv](https://arxiv.org/abs/2611.41910v1) |
+| 5 | **LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Ali...** | `Robotics` | `0.77` | [arXiv](https://arxiv.org/abs/2611.41903v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `518`
-- **Total Operational Runs**: `64 days`
+- **Total Papers Analyzed**: `528`
+- **Total Operational Runs**: `65 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
