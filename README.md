@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[01 December 2026 Report](reports/2026/12/01/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[02 December 2026 Report](reports/2026/12/02/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/01/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/02/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/01/infographic.png)](reports/2026/12/01/infographic.png)
+[![Daily Infographic](reports/2026/12/02/infographic.png)](reports/2026/12/02/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `5` |
+| **Artificial Intelligence (AI)** | `6` |
 | **Machine Learning (ML)** | `4` |
-| **Robotics** | `6` |
+| **Robotics** | `4` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **FormalGen: Agentic formalization and verification of physical mechanisms...** | `Artificial Intelligence` | `0.73` | [arXiv](https://arxiv.org/abs/2611.41809v1) |
-| 2 | **Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Graine...** | `Robotics` | `0.73` | [arXiv](https://arxiv.org/abs/2611.41846v1) |
-| 3 | **A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Op...** | `Machine Learning` | `0.74` | [arXiv](https://arxiv.org/abs/2611.41820v1) |
-| 4 | **SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak ...** | `Machine Learning` | `0.76` | [arXiv](https://arxiv.org/abs/2611.41910v1) |
-| 5 | **LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Ali...** | `Robotics` | `0.77` | [arXiv](https://arxiv.org/abs/2611.41903v1) |
+| 1 | **PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation** | `Robotics` | `0.66` | [arXiv](https://arxiv.org/abs/2612.02329v1) |
+| 2 | **Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation** | `Robotics` | `0.66` | [arXiv](https://arxiv.org/abs/2612.02433v1) |
+| 3 | **WASD: Writing Agents Steer Dreams** | `Artificial Intelligence` | `0.67` | [arXiv](https://arxiv.org/abs/2612.02446v1) |
+| 4 | **Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement L...** | `Machine Learning` | `0.67` | [arXiv](https://arxiv.org/abs/2612.02448v1) |
+| 5 | **Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards** | `Machine Learning` | `0.71` | [arXiv](https://arxiv.org/abs/2612.02434v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `528`
-- **Total Operational Runs**: `65 days`
+- **Total Papers Analyzed**: `538`
+- **Total Operational Runs**: `66 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
@@ -95,7 +95,8 @@ daily-tech-intelligence/
 ├── archive/
 │   ├── 2026/
 │   │   ├── 10/
-│   │   └── 11/
+│   │   ├── 11/
+│   │   └── 12/
 │   └── index.json
 ├── assets/
 │   └── illustrations/
@@ -122,7 +123,6 @@ daily-tech-intelligence/
 │   └── topics.yaml
 ├── data/
 │   ├── papers.json
-│   └── statistics.json
 ```
 
 ---
