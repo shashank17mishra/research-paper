@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[02 December 2026 Report](reports/2026/12/02/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[04 December 2026 Report](reports/2026/12/04/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/02/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/04/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/02/infographic.png)](reports/2026/12/02/infographic.png)
+[![Daily Infographic](reports/2026/12/04/infographic.png)](reports/2026/12/04/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `6` |
-| **Machine Learning (ML)** | `4` |
-| **Robotics** | `4` |
+| **Artificial Intelligence (AI)** | `3` |
+| **Machine Learning (ML)** | `3` |
+| **Robotics** | `8` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation** | `Robotics` | `0.66` | [arXiv](https://arxiv.org/abs/2612.02329v1) |
-| 2 | **Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation** | `Robotics` | `0.66` | [arXiv](https://arxiv.org/abs/2612.02433v1) |
-| 3 | **WASD: Writing Agents Steer Dreams** | `Artificial Intelligence` | `0.67` | [arXiv](https://arxiv.org/abs/2612.02446v1) |
-| 4 | **Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement L...** | `Machine Learning` | `0.67` | [arXiv](https://arxiv.org/abs/2612.02448v1) |
-| 5 | **Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards** | `Machine Learning` | `0.71` | [arXiv](https://arxiv.org/abs/2612.02434v1) |
+| 1 | **ActiveBench: Benchmarking Indoor Active Reconstruction in a World That D...** | `Artificial Intelligence` | `0.66` | [arXiv](https://arxiv.org/abs/2612.04350v1) |
+| 2 | **AfterMath: Predicting 3D World Motion from Human and Robot Actions** | `Robotics` | `0.68` | [arXiv](https://arxiv.org/abs/2612.04328v1) |
+| 3 | **Praxis-1: From Video Pretraining to Robot Control** | `Robotics` | `0.68` | [arXiv](https://arxiv.org/abs/2612.04352v1) |
+| 4 | **SpatialDarwin: Harness Evolution for Spatial Reasoning** | `Artificial Intelligence` | `0.69` | [arXiv](https://arxiv.org/abs/2612.04338v1) |
+| 5 | **SomaWAM: Learning How the Body Meets the World** | `Robotics` | `0.71` | [arXiv](https://arxiv.org/abs/2612.04358v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `538`
-- **Total Operational Runs**: `66 days`
+- **Total Papers Analyzed**: `548`
+- **Total Operational Runs**: `67 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
