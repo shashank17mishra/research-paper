@@ -23735,5 +23735,444 @@
       "limitations": "Its thinking overhead is 7-98\\times lower than that of the prior methods."
     },
     "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.06199",
+    "raw_id": "http://arxiv.org/abs/2612.06199v1",
+    "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
+    "authors": [
+      "Tianhao Zang",
+      "Pengfei Zhou",
+      "Hanyu Zhou",
+      "Haidong Huang",
+      "Shixuan Chen",
+      "Wei Zhang"
+    ],
+    "published_date": "2026-12-03T18:17:04Z",
+    "updated_date": "2026-12-03T18:17:04Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. We introduce Toccata, a generalist dexterous hand-object tracking policy learned through world-model gradients. Learning through contact needs informative gradients before and during contact; a learned world model provides them by smoothing contact. Toccata realizes this insight with an object-conditioned world model that moves objects only through predicted contact wrenches, plus signed-distance guidance before contact. We further introduce a phase-resolved gradient diagnostic and a randomized-dynamics evaluation on 1,944 trajectories. Experiments show model gradients aligned with the simulator in every contact phase, higher success than PPO with up to 28x less compute, 72x faster fine-tuning, and the potential for zero-shot generalization, which improves with more data. Finally, swapping these gradients for PPO on the same world model loses 19 percentage points.",
+    "url": "https://arxiv.org/abs/2612.06199v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06199v1",
+    "relevance_score": 0.768,
+    "processed_date": "2026-12-05",
+    "summary": "Learning robot dexterity from human hand-object interaction remains a central challenge. We introduce Toccata, a generalist dexterous hand-object tracking policy learned through world-model gradients. Finally, swapping these gradients for PPO on the same world model loses 19 percentage points. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. Learning through contact needs informative gradients before and during contact; a learned world model provides them by smoothing contact. Toccata realizes this insight with an object-conditioned world model that moves objects only through predicted contact wrenches, plus signed-distance guidance before contact.",
+    "key_concepts": [
+      "World Model",
+      "Reinforcement Learning",
+      "Zero-shot",
+      "Aligned Simulator",
+      "Central Challenge",
+      "Challenge Physics-based"
+    ],
+    "insights": {
+      "problem": "Learning robot dexterity from human hand-object interaction remains a central challenge.",
+      "approach": "We introduce Toccata, a generalist dexterous hand-object tracking policy learned through world-model gradients.",
+      "key_innovation": "Formulates an integrated mechanism leveraging World Model, Reinforcement Learning.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.06297",
+    "raw_id": "http://arxiv.org/abs/2612.06297v1",
+    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "authors": [
+      "Mingfei Chen",
+      "Amrita Mazumdar",
+      "Elie Aljalbout",
+      "Alperen Degirmenci",
+      "Shengze Wang",
+      "Claudia D'Arpino",
+      "Christian Jacobsen",
+      "Yashraj Narang",
+      "Eli Shlizerman",
+      "Shalini De Mello",
+      "Koki Nagano"
+    ],
+    "published_date": "2026-12-03T18:57:03Z",
+    "updated_date": "2026-12-03T18:57:03Z",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.HC"
+    ],
+    "abstract": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, the first multimodal framework for learning this task. Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots. RoboLINE addresses these challenges by grounding 3D entity-aware visual perception with spatial audio to forecast gaze toward active speakers as timed Look controls, decoupling speaker orientation from navigation, and adapting learned human motion into safe humanoid actions via real-to-sim reinforcement learning and retargeting. Across unseen and zero-shot scenes, RoboLINE achieves state-of-the-art collision-free arrival, path efficiency, and timely orientation toward active speakers, streaming 10 FPS perception with <100 ms gaze forecasting and 0.45 s per 2 s action chunk on a single GPU.",
+    "url": "https://arxiv.org/abs/2612.06297v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06297v1",
+    "relevance_score": 0.758,
+    "processed_date": "2026-12-05",
+    "summary": "Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots. We present RoboLINE, the first multimodal framework for learning this task. Across unseen and zero-shot scenes, RoboLINE achieves state-of-the-art collision-free arrival, path efficiency, and timely orientation toward active speakers, streaming 10 FPS perception with <100 ms gaze forecasting and 0.45 s per 2 s action chunk on a single GPU.",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Zero-shot",
+      "Active Speakers",
+      "Speaker Orientation",
+      "Speakers Natural",
+      "Speakers Streaming"
+    ],
+    "insights": {
+      "problem": "Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots.",
+      "approach": "We present RoboLINE, the first multimodal framework for learning this task.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Zero-shot.",
+      "results": "Across unseen and zero-shot scenes, RoboLINE achieves state-of-the-art collision-free arrival, path efficiency, and timely orientation toward active speakers, streaming 10 FPS perception with <100 ms gaze forecasting and 0.45 s per 2 s action chunk on a single GPU.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.06301",
+    "raw_id": "http://arxiv.org/abs/2612.06301v1",
+    "title": "Agentic Policies: A Tutorial",
+    "authors": [
+      "Benjamin A. Christie",
+      "Simon Stepputtis",
+      "Dylan P. Losey"
+    ],
+    "published_date": "2026-12-03T18:58:38Z",
+    "updated_date": "2026-12-03T18:58:38Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "General-purpose policies are a goal of modern robotics. One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models. But robot data is scarcer and more expensive than language and vision data. Agentic policies take a different route: they pair an off-the-shelf language or vision-language model with a harness that the designer builds to connect the model to the robot. The model is never trained on the robot or task. Instead, it uses its common-sense reasoning in a closed loop: it decides what to sense or how to move, observes the result, and decides again. This tutorial guides designers who want to build their own agentic policies. We first formalize an agentic policy and the loop it runs. We then identify what the designer must provide: the model, and a harness made of the tools, the prompt, and the runtime. Each component comes with step-by-step code for a minimal implementation on a simulated Push-T task, listed in the manuscript and provided online in interactive form, so readers can build and test their own agentic policy. We then outline three central challenges for more complex agentic policies: (1) grounding the model in the physical world, (2) learning over time without retraining the model, and (3) improving the safety of these black-box systems. For each challenge we show where the agentic policy falls short, extend our Push-T code, and lay out the design decisions and the tensions that remain unresolved. We conclude with next steps for designers, including an interactive website where they can apply agentic policies to simulated robot arms. The accompanying website is available at https://agenticpolicies.org.",
+    "url": "https://arxiv.org/abs/2612.06301v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06301v1",
+    "relevance_score": 0.746,
+    "processed_date": "2026-12-05",
+    "summary": "For each challenge we show where the agentic policy falls short, extend our Push-T code, and lay out the design decisions and the tensions that remain unresolved. One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models. But robot data is scarcer and more expensive than language and vision data. The accompanying website is available at https://agenticpolicies.org. General-purpose policies are a goal of modern robotics. Agentic policies take a different route: they pair an off-the-shelf language or vision-language model with a harness that the designer builds to connect the model to the robot.",
+    "key_concepts": [
+      "Agentic Policies",
+      "Agentic Policy",
+      "Sense Observes",
+      "Short Extend",
+      "Step-by-step Code",
+      "Steps Designers"
+    ],
+    "insights": {
+      "problem": "For each challenge we show where the agentic policy falls short, extend our Push-T code, and lay out the design decisions and the tensions that remain unresolved.",
+      "approach": "One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Agentic Policies, Agentic Policy.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.06252",
+    "raw_id": "http://arxiv.org/abs/2612.06252v1",
+    "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+    "authors": [
+      "Xinyue Zhu",
+      "Shuangyu Xie",
+      "Kaiyuan Chen",
+      "Uksang Yoo",
+      "Yuke Zhu",
+      "Linxi Fan",
+      "Spencer Huang",
+      "Ken Goldberg"
+    ],
+    "published_date": "2026-12-03T18:43:37Z",
+    "updated_date": "2026-12-03T18:43:37Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and π_{0.5}, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+    "url": "https://arxiv.org/abs/2612.06252v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06252v1",
+    "relevance_score": 0.746,
+    "processed_date": "2026-12-05",
+    "summary": "However, these policies can perform poorly and substantially underperform the privileged code that generated their data. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and π_{0.5}, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+    "key_concepts": [
+      "Imitation Learning",
+      "Zero-shot",
+      "Address Gap Introduce",
+      "Agentic Robotics",
+      "Ambiguous Strategies",
+      "Autonomously Discover"
+    ],
+    "insights": {
+      "problem": "However, these policies can perform poorly and substantially underperform the privileged code that generated their data.",
+      "approach": "To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success.",
+      "key_innovation": "To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.06223",
+    "raw_id": "http://arxiv.org/abs/2612.06223v1",
+    "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+    "authors": [
+      "Andy Zeyi Liu",
+      "Haoran Sun",
+      "Yagiz Devre",
+      "Lukas Kuhn",
+      "Michael Li",
+      "Lucas Maes",
+      "Lucas Baker",
+      "Randall Balestriero",
+      "John Sous"
+    ],
+    "published_date": "2026-12-03T18:29:31Z",
+    "updated_date": "2026-12-03T18:29:31Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CV",
+      "stat.ML"
+    ],
+    "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
+    "url": "https://arxiv.org/abs/2612.06223v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06223v1",
+    "relevance_score": 0.736,
+    "processed_date": "2026-12-05",
+    "summary": "However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
+    "key_concepts": [
+      "Scaling Laws",
+      "Representation Learning",
+      "Manipulation",
+      "Test Loss"
+    ],
+    "insights": {
+      "problem": "However, until now, there has been no systematic study of how JEPA pretraining scales.",
+      "approach": "In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data.",
+      "key_innovation": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics.",
+      "results": "Not specified in the available abstract.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.06306",
+    "raw_id": "http://arxiv.org/abs/2612.06306v1",
+    "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+    "authors": [
+      "Zuhao Liu",
+      "Tolga Birdal"
+    ],
+    "published_date": "2026-12-03T18:59:04Z",
+    "updated_date": "2026-12-03T18:59:04Z",
+    "categories": [
+      "cs.RO",
+      "cs.CV",
+      "stat.ML"
+    ],
+    "abstract": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through embodiment-specific embeddings, object-aware grasp pooling, and negative sampling, we learn a shared conditional field, which is formulated as an energy-based model, that connects distance-field gradients to the Riemannian score, yielding a score direction supervision alongside distance regression. Our novel stochastic tempered geodesic projection unifies denoising and sampling. To zero-shot generalize to unseen hands, we train only a lightweight adapter using kinematic correspondences, requiring no target-hand interaction data. Over six training embodiments and one unseen hand, we demonstrate improved denoising and manipulation performance across pose denoising, pose generation, dexterous grasping, RL-based imitation learning, and model predictive control.",
+    "url": "https://arxiv.org/abs/2612.06306v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06306v1",
+    "relevance_score": 0.727,
+    "processed_date": "2026-12-05",
+    "summary": "Addressing critical demands in Robotics, this research investigates learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. Our novel stochastic tempered geodesic projection unifies denoising and sampling. We represent revolute joints on a product of circles via our TorusHand. Over six training embodiments and one unseen hand, we demonstrate improved denoising and manipulation performance across pose denoising, pose generation, dexterous grasping, RL-based imitation learning, and model predictive control. Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. Through embodiment-specific embeddings, object-aware grasp pooling, and negative sampling, we learn a shared conditional field, which is formulated as an energy-based model, that connects distance-field gradients to the Riemannian score, yielding a score direction supervision alongside distance regression.",
+    "key_concepts": [
+      "Imitation Learning",
+      "Zero-shot",
+      "Dexterous Manipulation",
+      "Manipulation",
+      "Alongside Distance",
+      "Circles Torushand"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+      "approach": "We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field.",
+      "key_innovation": "Our novel stochastic tempered geodesic projection unifies denoising and sampling.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.06289",
+    "raw_id": "http://arxiv.org/abs/2612.06289v1",
+    "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+    "authors": [
+      "Aditya Dutt",
+      "Rong Xue",
+      "Benjamin J Kolligs",
+      "Junjie Ye",
+      "Yuliang Guo"
+    ],
+    "published_date": "2026-12-03T18:55:48Z",
+    "updated_date": "2026-12-03T18:55:48Z",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "abstract": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing how cross-task gradients interact during post-training reveals two properties. First, transfer flips sign across action-denoising noise levels: tasks that aid coarse motion at high noise can interfere with fine control at low noise. Second, transfer differs across vision, language, and action modules: tasks cooperating in one module can clash in another, while larger modules mask these local clashes in the whole-model gradient. Guided by these findings, we present SuGA (Surgical Gradient Alignment), an online post-training framework with zero inference overhead. On the forward pass, a constrained controller jointly schedules task probabilities and per-task noise distributions without degrading individual tasks. On the backward pass, module-wise gradient gating and task-routed LoRA damp conflicting trunk updates and isolate task-specific adaptations only where modules clash. Across π_{0.5}, ABC-DiT, and 5B XR-1, SuGA closes 51%-95% of the simulation specialist gap on conflicting skills and gains up to 12.8 points over joint fine-tuning under visual randomization with zero added parameters. On physical bimanual robots, SuGA raises success from 20.0% to 55.0% on π_{0.5} and from 55.0% to 66.7% on XR-1, where it outperforms single-task specialists on every task.",
+    "url": "https://arxiv.org/abs/2612.06289v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06289v1",
+    "relevance_score": 0.724,
+    "processed_date": "2026-12-05",
+    "summary": "Addressing critical demands in Robotics, this research investigates robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Guided by these findings, we present SuGA (Surgical Gradient Alignment), an online post-training framework with zero inference overhead. Across π_{0.5}, ABC-DiT, and 5B XR-1, SuGA closes 51%-95% of the simulation specialist gap on conflicting skills and gains up to 12.8 points over joint fine-tuning under visual randomization with zero added parameters. On physical bimanual robots, SuGA raises success from 20.0% to 55.0% on π_{0.5} and from 55.0% to 66.7% on XR-1, where it outperforms single-task specialists on every task.",
+    "key_concepts": [
+      "Manipulation",
+      "Abc-dit Xr-",
+      "Action Modules",
+      "Action-denoising Noise",
+      "Adaptations Modules",
+      "Added Parameters"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+      "approach": "Guided by these findings, we present SuGA (Surgical Gradient Alignment), an online post-training framework with zero inference overhead.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Abc-dit Xr-.",
+      "results": "Across π_{0.5}, ABC-DiT, and 5B XR-1, SuGA closes 51%-95% of the simulation specialist gap on conflicting skills and gains up to 12.8 points over joint fine-tuning under visual randomization with zero added parameters.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Guided by these findings, we present SuGA (Surgical Gradient Alignment), an online post-training framework with zero inference overhead."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.06322",
+    "raw_id": "http://arxiv.org/abs/2612.06322v1",
+    "title": "Agentic Geometric Perception",
+    "authors": [
+      "Seokju Cho",
+      "Chan Hee Song",
+      "Abhishek Badki",
+      "Hang Su",
+      "Bowen Wen",
+      "Ryo Hachiuma",
+      "Byung-Kwan Lee",
+      "Siyi Chen",
+      "Valts Blukis",
+      "Chiao-An Yang",
+      "Sifei Liu",
+      "Stan Birchfield",
+      "Jan Kautz",
+      "Seungryong Kim",
+      "Yu-Chiang Frank Wang",
+      "Min-Hung Chen"
+    ],
+    "published_date": "2026-12-03T18:59:57Z",
+    "updated_date": "2026-12-03T18:59:57Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
+    "url": "https://arxiv.org/abs/2612.06322v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06322v1",
+    "relevance_score": 0.71,
+    "processed_date": "2026-12-05",
+    "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
+    "key_concepts": [
+      "Agentic Geometric",
+      "Geometric Perception",
+      "Accuracy Improvements",
+      "Accuracy Programs",
+      "Adapt Strategies",
+      "Advance Limiting"
+    ],
+    "insights": {
+      "problem": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure.",
+      "approach": "We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself.",
+      "key_innovation": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure.",
+      "results": "Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.06315",
+    "raw_id": "http://arxiv.org/abs/2612.06315v1",
+    "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
+    "authors": [
+      "Ziqi Ye",
+      "Zepeng Xin",
+      "Zhen Zou",
+      "Danfeng Li",
+      "Ziyang Gong",
+      "Hongruixuan Chen",
+      "Di Wang",
+      "Xiaoxing Hu",
+      "Dongshuo Yin",
+      "Zhihang Zhong",
+      "Yue Zhou",
+      "Xiangyong Cao",
+      "Xue Yang",
+      "Yansheng Li",
+      "Haifeng Li",
+      "Feng Xu",
+      "Haipeng Wang",
+      "Junchi Yan"
+    ],
+    "published_date": "2026-12-03T18:59:46Z",
+    "updated_date": "2026-12-03T18:59:46Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial context, yet pixel-aligned control at 4096\\times4096 poses substantial spatial-conditioning and attention-memory bottlenecks. We introduce ControlEarth, a framework for direct 4K EO image generation guided by semantic layouts, injecting regional category prompts and structural conditions into a pretrained multimodal flow-matching Transformer. Its Memory-Efficient Regional Hybrid Attention (MERHA) decouples unmasked global visual context from spatially restricted regional text access, fusing both branches exactly via online log-sum-exp partition statistics without materializing dense joint masks. We also construct ControlEarth-4K, a dataset of 161,012 4096\\times4096 EO images paired with dense semantic maps. Against 26 competing methods, ControlEarth achieves the best results on 10 of 12 generation metrics. With fixed real training sets, adding four times as many synthetic images improves all six evaluated downstream tasks under both in-domain and few-shot settings, and improves segmentation across four domain transfer directions. These results establish controllable 4K synthesis as an effective data augmentation resource for Earth observation. Our project homepage is available at https://conquer997.github.io/ControlEarth/.",
+    "url": "https://arxiv.org/abs/2612.06315v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06315v1",
+    "relevance_score": 0.69,
+    "processed_date": "2026-12-05",
+    "summary": "Addressing critical demands in Machine Learning, this research investigates training models to interpret earth observation (eo) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. We introduce ControlEarth, a framework for direct 4K EO image generation guided by semantic layouts, injecting regional category prompts and structural conditions into a pretrained multimodal flow-matching Transformer. Our project homepage is available at https://conquer997.github.io/ControlEarth/. Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial context, yet pixel-aligned control at 4096\\times4096 poses substantial spatial-conditioning and attention-memory bottlenecks.",
+    "key_concepts": [
+      "Earth Observation",
+      "Controllable Synthesis",
+      "Images Paired",
+      "Semantic Layouts",
+      "Supervision Useful Synthetic",
+      "Synthesis Scalable"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+      "approach": "We introduce ControlEarth, a framework for direct 4K EO image generation guided by semantic layouts, injecting regional category prompts and structural conditions into a pretrained multimodal flow-matching Transformer.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Earth Observation, Controllable Synthesis.",
+      "results": "Not specified in the available abstract.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.06304",
+    "raw_id": "http://arxiv.org/abs/2612.06304v1",
+    "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+    "authors": [
+      "Florent Chiaroni",
+      "Ola Ahmad"
+    ],
+    "published_date": "2026-12-03T18:59:00Z",
+    "updated_date": "2026-12-03T18:59:00Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders. We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates category-agnostic instance discrimination into visual foundation models while preserving their semantic capabilities. By jointly optimizing instance discrimination and semantic knowledge distillation, MINDI learns complementary representations within a single backbone. Extensive experiments across six diverse benchmarks (COCO, PASCAL VOC, Cityscapes, ADE20K, LVIS, and iSAID) demonstrate improved instance separability and successful transfer to unseen categories and visual domains, while retaining competitive semantic quality. MINDI-L/16 substantially improves instance ARI over the original DINOv3-L/16 by 20.7 points on LVIS novel, whose vocabulary comprises 1,124 categories, all unseen during MINDI supervision. Crucially, the resulting frozen features support effective instance segmentation through a non-parametric procedure, without a learned downstream decoder or gradient-based adaptation. This direct usability underscores the value of learning instance-discriminative structure within the backbone itself. Code will be made publicly available.",
+    "url": "https://arxiv.org/abs/2612.06304v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06304v1",
+    "relevance_score": 0.68,
+    "processed_date": "2026-12-05",
+    "summary": "We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates category-agnostic instance discrimination into visual foundation models while preserving their semantic capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. MINDI-L/16 substantially improves instance ARI over the original DINOv3-L/16 by 20.7 points on LVIS novel, whose vocabulary comprises 1,124 categories, all unseen during MINDI supervision. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders. Code will be made publicly available. Modern visual foundation models have demonstrated remarkable semantic representation capabilities.",
+    "key_concepts": [
+      "Knowledge Distillation",
+      "Visual Foundation",
+      "Adaptation Direct",
+      "Ari Original",
+      "Backbone Code",
+      "Backbones Commonly"
+    ],
+    "insights": {
+      "problem": "We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates category-agnostic instance discrimination into visual foundation models while preserving their semantic capabilities.",
+      "approach": "Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category.",
+      "key_innovation": "MINDI-L/16 substantially improves instance ARI over the original DINOv3-L/16 by 20.7 points on LVIS novel, whose vocabulary comprises 1,124 categories, all unseen during MINDI supervision.",
+      "results": "Not specified in the available abstract.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
   }
 ]

@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[04 December 2026 Report](reports/2026/12/04/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[05 December 2026 Report](reports/2026/12/05/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/04/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/05/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/04/infographic.png)](reports/2026/12/04/infographic.png)
+[![Daily Infographic](reports/2026/12/05/infographic.png)](reports/2026/12/05/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `3` |
-| **Machine Learning (ML)** | `3` |
-| **Robotics** | `8` |
+| **Artificial Intelligence (AI)** | `6` |
+| **Machine Learning (ML)** | `4` |
+| **Robotics** | `6` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **ActiveBench: Benchmarking Indoor Active Reconstruction in a World That D...** | `Artificial Intelligence` | `0.66` | [arXiv](https://arxiv.org/abs/2612.04350v1) |
-| 2 | **AfterMath: Predicting 3D World Motion from Human and Robot Actions** | `Robotics` | `0.68` | [arXiv](https://arxiv.org/abs/2612.04328v1) |
-| 3 | **Praxis-1: From Video Pretraining to Robot Control** | `Robotics` | `0.68` | [arXiv](https://arxiv.org/abs/2612.04352v1) |
-| 4 | **SpatialDarwin: Harness Evolution for Spatial Reasoning** | `Artificial Intelligence` | `0.69` | [arXiv](https://arxiv.org/abs/2612.04338v1) |
-| 5 | **SomaWAM: Learning How the Body Meets the World** | `Robotics` | `0.71` | [arXiv](https://arxiv.org/abs/2612.04358v1) |
+| 1 | **MINDI: The Missing Instance Dimension in Visual Foundation Models** | `Machine Learning` | `0.68` | [arXiv](https://arxiv.org/abs/2612.06304v1) |
+| 2 | **ControlEarth: Controllable Ultra-High-Resolution Image Generation for Ea...** | `Machine Learning` | `0.69` | [arXiv](https://arxiv.org/abs/2612.06315v1) |
+| 3 | **Agentic Geometric Perception** | `Artificial Intelligence` | `0.71` | [arXiv](https://arxiv.org/abs/2612.06322v1) |
+| 4 | **SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning** | `Robotics` | `0.72` | [arXiv](https://arxiv.org/abs/2612.06289v1) |
+| 5 | **DexNDF: Object-Aware Geometric Dexterous Hand Priors** | `Robotics` | `0.73` | [arXiv](https://arxiv.org/abs/2612.06306v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `548`
-- **Total Operational Runs**: `67 days`
+- **Total Papers Analyzed**: `558`
+- **Total Operational Runs**: `68 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
