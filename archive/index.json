@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T08:52:02.460726",
-  "total_entries": 558,
+  "updated_at": "2026-12-06T08:37:35.880105",
+  "total_entries": 568,
   "months": [
     "2026-12",
     "2026-11",
@@ -24180,6 +24180,418 @@
         "results": "Not specified in the available abstract.",
         "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
         "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.06233",
+      "raw_id": "http://arxiv.org/abs/2612.06233v1",
+      "title": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+      "authors": [
+        "Can Gümeli",
+        "Weihang Li",
+        "Luca Collorone",
+        "Benjamin Busam"
+      ],
+      "published_date": "2026-12-03T18:34:32Z",
+      "updated_date": "2026-12-03T18:34:32Z",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "abstract": "CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD retrieval embeddings and plane sets. Lightweight heads sit on top of a feed-forward geometry transformer that serves as the image-level backbone. To exploit retrieved shape information while accommodating imperfect matches, we combine CAD-free and CAD-conditioned pose hypotheses at little additional cost. On ScanNet, CADRoom3D improves the state of the art from 21.0% to 35.4% in retrieval-aware alignment accuracy and from 50.5% to 69.6% in camera-frustum plane AP. Our CAD alignment generalizes zero-shot, and our pose regression heads outperform state-of-the-art CAD-free and CAD-conditioned pose estimators. CADRoom3D is fast, running in 63 ms (excluding segmentation) for an image containing 8 objects.",
+      "url": "https://arxiv.org/abs/2612.06233v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06233v1",
+      "relevance_score": 0.664,
+      "processed_date": "2026-12-06",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates cadroom3d recovers cad objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD retrieval embeddings and plane sets. CADRoom3D is fast, running in 63 ms (excluding segmentation) for an image containing 8 objects. CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. Lightweight heads sit on top of a feed-forward geometry transformer that serves as the image-level backbone.",
+      "key_concepts": [
+        "Zero-shot",
+        "Accommodating Imperfect",
+        "Accuracy Camera-frustum",
+        "Additional Cost",
+        "Alignment Accuracy",
+        "Alignment Generalizes"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "The result is a compact 3D representation of the scene in the image.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Accommodating Imperfect.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.06302",
+      "raw_id": "http://arxiv.org/abs/2612.06302v1",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "authors": [
+        "Maya Vishnevsky",
+        "Shelly Golan",
+        "Guy Ohayon",
+        "Daniel Cohen-Or",
+        "Or Patashnik"
+      ],
+      "published_date": "2026-12-03T18:58:47Z",
+      "updated_date": "2026-12-03T18:58:47Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "abstract": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achieved by rewarding the model for generating images that are perceptually distant from its original outputs, using a distance function derived from the model itself. At the same time, we keep its distribution close to the pre-trained one through a KL penalty. Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while producing highly novel samples. We further show that existing reinforcement-learning methods for diffusion-model post-training can fine-tune such models directly, as they optimize KL-regularized reward objectives of the same form. These off-the-shelf methods can therefore use the model's own novelty signal to amplify its creative capacity, making the process self-reinforcing. We demonstrate our method across settings ranging from a simple two-dimensional distribution and unconditional MNIST generation to a large-scale text-to-image model. Across these domains, the fine-tuned models produce outputs that depart from the typical generations of their pretrained counterparts while preserving coherent structure. The resulting models generate such outputs through standard sampling, eliminating the need for per-sample optimization or specialized inference-time steering.",
+      "url": "https://arxiv.org/abs/2612.06302v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06302v1",
+      "relevance_score": 0.658,
+      "processed_date": "2026-12-06",
+      "summary": "Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while producing highly novel samples. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. Creativity is commonly understood as the production of content that is both novel and meaningful. The resulting models generate such outputs through standard sampling, eliminating the need for per-sample optimization or specialized inference-time steering. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited.",
+      "key_concepts": [
+        "Diffusion Model",
+        "Creative Capacity",
+        "Simple Two-dimensional",
+        "Specialized Inference-time",
+        "Standard Sampling",
+        "Structure Resulting"
+      ],
+      "insights": {
+        "problem": "Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while producing highly novel samples.",
+        "approach": "In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution.",
+        "key_innovation": "Creativity is commonly understood as the production of content that is both novel and meaningful.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.06312",
+      "raw_id": "http://arxiv.org/abs/2612.06312v1",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "authors": [
+        "Jerry Xiong",
+        "Ying Shen",
+        "Ismini Lourentzou"
+      ],
+      "published_date": "2026-12-03T18:59:23Z",
+      "updated_date": "2026-12-03T18:59:23Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal diffusion decoder, and a world model architecture combining an efficient masked predictor with a diffusion model that generates latent frames conditional on predictor outputs. Using this recipe, we train a world model that outperforms existing open-source models while training from scratch using less than 50 GPU hours. Unlike prior work, we accomplish this without distilling pretrained visual encoders, overfitting on specific scenes, or leveraging privileged information about 3D positions or geometry",
+      "url": "https://arxiv.org/abs/2612.06312v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06312v1",
+      "relevance_score": 0.648,
+      "processed_date": "2026-12-06",
+      "summary": "However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. Using this recipe, we train a world model that outperforms existing open-source models while training from scratch using less than 50 GPU hours. Unlike prior work, we accomplish this without distilling pretrained visual encoders, overfitting on specific scenes, or leveraging privileged information about 3D positions or geometry Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments.",
+      "key_concepts": [
+        "World Model",
+        "Diffusion Model",
+        "Video Diffusion",
+        "Accomplish Distilling",
+        "Approaches Limited",
+        "Autoencoder Highly"
+      ],
+      "insights": {
+        "problem": "However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility.",
+        "approach": "In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft.",
+        "key_innovation": "Formulates an integrated mechanism leveraging World Model, Diffusion Model.",
+        "results": "Using this recipe, we train a world model that outperforms existing open-source models while training from scratch using less than 50 GPU hours.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.06298",
+      "raw_id": "http://arxiv.org/abs/2612.06298v1",
+      "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+      "authors": [
+        "Jinbin Bai",
+        "Yuanzhi Zhu",
+        "Zheng Lu",
+        "Aosong Feng",
+        "Zijian Zhou",
+        "Jason Li",
+        "Ming-Hsuan Yang"
+      ],
+      "published_date": "2026-12-03T18:57:07Z",
+      "updated_date": "2026-12-03T18:57:07Z",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "abstract": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands of categorical variables must jointly establish coherent spatial structure and temporal dynamics without subsequent correction. In this work, we present DDMD-V, to our knowledge the first one-step distillation framework for uniform discrete diffusion video generation. DDMD-V extends on-policy distribution matching to the uniform discrete diffusion setting, using student-induced intermediate states along the teacher's metric-dependent corruption path. To complement token-level distribution matching, we further introduce spatiotemporal adversarial regularization in the FSQ embedding space, providing a learned signal over multi-token spatial and temporal configurations. Distilled from URSA-1.7B, our student Mei generates a 49-frame 320\\times512 video comprising 33,280 discrete tokens in a single network forward pass. It achieves a VBench Total of 82.25 compared with 81.75 for the 50-step teacher, while reducing the number of function evaluations (NFEs) from 100 to one when counting the teacher's conditional and unconditional guidance branches. With BF16 inference, Mei reaches a generation throughput of more than 50 video frames per second on a single H200 GPU. These results demonstrate that a strong discrete video diffusion model can be distilled into a one-step generator with comparable performance, providing a promising path toward low-latency generative video models.",
+      "url": "https://arxiv.org/abs/2612.06298v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06298v1",
+      "relevance_score": 0.648,
+      "processed_date": "2026-12-06",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. In this work, we present DDMD-V, to our knowledge the first one-step distillation framework for uniform discrete diffusion video generation. These results demonstrate that a strong discrete video diffusion model can be distilled into a one-step generator with comparable performance, providing a promising path toward low-latency generative video models. Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation.",
+      "key_concepts": [
+        "Diffusion Model",
+        "Discrete Diffusion",
+        "Uniform Discrete",
+        "Distribution Matching",
+        "Forward Pass",
+        "Teacher Conditional Unconditional"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "In this work, we present DDMD-V, to our knowledge the first one-step distillation framework for uniform discrete diffusion video generation.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Diffusion Model, Discrete Diffusion.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.06255",
+      "raw_id": "http://arxiv.org/abs/2612.06255v1",
+      "title": "Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes",
+      "authors": [
+        "Gaia Borghi",
+        "João Carlos Virgolino Soares",
+        "Claudio Semini"
+      ],
+      "published_date": "2026-12-03T18:44:55Z",
+      "updated_date": "2026-12-03T18:44:55Z",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "abstract": "Despite its ability to generate photorealistic scene reconstructions, 3D Gaussian Splatting (3DGS) SLAM still faces challenges in reliable camera tracking in scenes with limited texture or poor geometric structure. Recent approaches address degeneracies through Hessian analysis and additional constraints. However, the Hessian reflects how strongly measurements constrain the solution, not necessarily how reliable those constraints are, and may become overconfident when residuals share common errors. We propose CR-GS SLAM, a joint tracker that estimates the camera pose through a Gauss-Newton optimization over robust G-ICP residuals, a map-to-frame photometric term, and a constant-velocity motion prior. Instead of trusting each term's Hessian, we correct its information using a cluster-robust sandwich estimator over image tiles, reducing confidence along directions affected by correlated residuals. Errors shared by the whole frame, which may escape tile statistics, are addressed through innovation tests between the registration estimates and the motion prior. As a result, each source of information contributes constraints according to its estimated directional reliability. Experiments on TUM RGB-D and OpenLORIS datasets show lower ATE RMSE in structureless and self-similar environments compared with several state-of-the-art methods. On OpenLORIS corridors, our method achieves the lowest error among the evaluated methods, with up to 69% reduction compared with GS-ICP SLAM, and 21% compared with Spectral GS-SLAM. The corrected information also reduces the average normalized estimation error squared (ANEES) by approximately a factor of 2.3, while running at 27 FPS on a laptop GPU.",
+      "url": "https://arxiv.org/abs/2612.06255v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06255v1",
+      "relevance_score": 0.642,
+      "processed_date": "2026-12-06",
+      "summary": "Despite its ability to generate photorealistic scene reconstructions, 3D Gaussian Splatting (3DGS) SLAM still faces challenges in reliable camera tracking in scenes with limited texture or poor geometric structure. We propose CR-GS SLAM, a joint tracker that estimates the camera pose through a Gauss-Newton optimization over robust G-ICP residuals, a map-to-frame photometric term, and a constant-velocity motion prior. On OpenLORIS corridors, our method achieves the lowest error among the evaluated methods, with up to 69% reduction compared with GS-ICP SLAM, and 21% compared with Spectral GS-SLAM. The corrected information also reduces the average normalized estimation error squared (ANEES) by approximately a factor of 2.3, while running at 27 FPS on a laptop GPU.",
+      "key_concepts": [
+        "Gaussian Splatting",
+        "SLAM",
+        "Motion Prior",
+        "Self-similar Environments",
+        "Share Common",
+        "Shared Frame"
+      ],
+      "insights": {
+        "problem": "Despite its ability to generate photorealistic scene reconstructions, 3D Gaussian Splatting (3DGS) SLAM still faces challenges in reliable camera tracking in scenes with limited texture or poor geometric structure.",
+        "approach": "We propose CR-GS SLAM, a joint tracker that estimates the camera pose through a Gauss-Newton optimization over robust G-ICP residuals, a map-to-frame photometric term, and a constant-velocity motion prior.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Gaussian Splatting, SLAM.",
+        "results": "On OpenLORIS corridors, our method achieves the lowest error among the evaluated methods, with up to 69% reduction compared with GS-ICP SLAM, and 21% compared with Spectral GS-SLAM.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Recent approaches address degeneracies through Hessian analysis and additional constraints."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.06188",
+      "raw_id": "http://arxiv.org/abs/2612.06188v1",
+      "title": "Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles",
+      "authors": [
+        "Michele Bolognini",
+        "Danilo Saccani",
+        "Fabrizio Cirillo",
+        "Lorenzo Fagiano"
+      ],
+      "published_date": "2026-12-03T18:10:50Z",
+      "updated_date": "2026-12-03T18:10:50Z",
+      "categories": [
+        "cs.RO",
+        "cs.MA",
+        "eess.SY"
+      ],
+      "abstract": "Systems of tethered multicopters are multi-copter drones connected one to the other by an electric tether providing energy and communication. They are capturing the interest of researchers and industry due to their versatility and prolonged flight time. The tether enables continuous power supply from ground and fast, reliable, all-to-all communication. Nevertheless, it couples the vehicles, introducing range limitations and challenging control and navigation problems, in particular in presence of obstacles that are not fully known a-priori. To solve these challenges, a new approach based on a combination of off-line and real-time optimization is proposed. An off-line mission planning method is used to find optimal configurations for these peculiar systems in the nominal environment, guaranteeing safety with regards to the presence of the tether and obstacles. Furthermore, an on-line, real-time, reactive tracking algorithm based on Model Predictive Control is presented to bring the system to the aforementioned optimal configuration, coping with the presence of unexpected static obstacles. Such procedure also ensures collision avoidance, both for the vehicles and for the tether connecting them. The mentioned contributions are validated through simulation with realistic models of the drones and tethers.",
+      "url": "https://arxiv.org/abs/2612.06188v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06188v1",
+      "relevance_score": 0.635,
+      "processed_date": "2026-12-06",
+      "summary": "Addressing critical demands in Robotics, this research investigates systems of tethered multicopters are multi-copter drones connected one to the other by an electric tether providing energy and communication. They are capturing the interest of researchers and industry due to their versatility and prolonged flight time. The tether enables continuous power supply from ground and fast, reliable, all-to-all communication. The mentioned contributions are validated through simulation with realistic models of the drones and tethers. Systems of tethered multicopters are multi-copter drones connected one to the other by an electric tether providing energy and communication. Nevertheless, it couples the vehicles, introducing range limitations and challenging control and navigation problems, in particular in presence of obstacles that are not fully known a-priori.",
+      "key_concepts": [
+        "Autonomous Navigation",
+        "A-priori Solve",
+        "Aforementioned Optimal",
+        "All-to-all Communication",
+        "Avoidance Vehicles",
+        "Bring Aforementioned"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "They are capturing the interest of researchers and industry due to their versatility and prolonged flight time.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Autonomous Navigation, A-priori Solve.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Nevertheless, it couples the vehicles, introducing range limitations and challenging control and navigation problems, in particular in presence of obstacles that are not fully known a-priori."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.06311",
+      "raw_id": "http://arxiv.org/abs/2612.06311v1",
+      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "authors": [
+        "Ruchit Rawal",
+        "Menglin Jia",
+        "Kaiyu Yue",
+        "Tom Goldstein"
+      ],
+      "published_date": "2026-12-03T18:59:22Z",
+      "updated_date": "2026-12-03T18:59:22Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation while leveraging the latent space of a standard frozen visual encoder. To achieve strong single-pass performance, we introduce a new self-compression loss that trains the one-step prediction to match the model's current few-step generation from the same starting point, resulting in single-pass images that match the quality of a more expensive multi-step pipeline. Trained from scratch, our model achieves 0.82 on GenEval in a single forward pass without guidance. Operating on dense visual latents, the model also performs zero-shot edits on images by deleting, moving, rescaling a subject's tokens, remapping tokens to follow a painted layout, or shifting their latents along attribute directions--each in one forward pass without inversion. Interpolating captions or latents on the sphere produces coherent intermediate images. With brief fine-tuning, the same model handles one-step inpainting, outpainting, spatial control, and instruction-based editing in a single forward pass.",
+      "url": "https://arxiv.org/abs/2612.06311v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06311v1",
+      "relevance_score": 0.628,
+      "processed_date": "2026-12-06",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates one-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. To achieve strong single-pass performance, we introduce a new self-compression loss that trains the one-step prediction to match the model's current few-step generation from the same starting point, resulting in single-pass images that match the quality of a more expensive multi-step pipeline. We extend the sphere approach to text-to-image generation while leveraging the latent space of a standard frozen visual encoder. With brief fine-tuning, the same model handles one-step inpainting, outpainting, spatial control, and instruction-based editing in a single forward pass.",
+      "key_concepts": [
+        "Zero-shot",
+        "Achieve Strong",
+        "Achieves Geneval",
+        "Alternative Diffusion",
+        "Attribute Directions--each",
+        "Brief Fine-tuning"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "To achieve strong single-pass performance, we introduce a new self-compression loss that trains the one-step prediction to match the model's current few-step generation from the same starting point, resulting in single-pass images that match the quality of a more expensive multi-step pipeline.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Achieve Strong.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.06258",
+      "raw_id": "http://arxiv.org/abs/2612.06258v1",
+      "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+      "authors": [
+        "Sara Rosenthal",
+        "Siva Sankalp Patel",
+        "Kshitij Fadnis",
+        "Sadhana Kumaravel",
+        "Danish Contractor"
+      ],
+      "published_date": "2026-12-03T18:46:05Z",
+      "updated_date": "2026-12-03T18:46:05Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare. We analyze 11 IF benchmarks to identify gaps in what they test and instantiate a shared suite of 78 constraint types from the instructions for comparison on a common scale. Reasoning directives and in-context examples are rare, while unsolvable instructions are nearly absent. To address these gaps, we introduce PLAIDEval, a benchmark of 1,450 items in five splits: Base, Reason, ICL, Agentic, and Unsolvable. A synthetic pipeline generates each instruction together with its verifiers and a hardening filter selects the final items. On the 1,300 items outside Unsolvable, the best frontier model scores .37 and the best local model scores .25 STRICT (items passing all verifiers), compared with .70-.95 on existing benchmarks, and models fail most on the gap splits. We release the benchmark and verifiers under the Apache 2.0 license at https://github.com/IBM/PLAIDEval.",
+      "url": "https://arxiv.org/abs/2612.06258v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06258v1",
+      "relevance_score": 0.628,
+      "processed_date": "2026-12-06",
+      "summary": "IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare. To address these gaps, we introduce PLAIDEval, a benchmark of 1,450 items in five splits: Base, Reason, ICL, Agentic, and Unsolvable. We analyze 11 IF benchmarks to identify gaps in what they test and instantiate a shared suite of 78 constraint types from the instructions for comparison on a common scale. We release the benchmark and verifiers under the Apache 2.0 license at https://github.com/IBM/PLAIDEval. Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). Reasoning directives and in-context examples are rare, while unsolvable instructions are nearly absent.",
+      "key_concepts": [
+        "Absent Address",
+        "Address Gaps",
+        "Agentic Unsolvable",
+        "Answer Words",
+        "Apache License",
+        "Base Reason"
+      ],
+      "insights": {
+        "problem": "IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare.",
+        "approach": "To address these gaps, we introduce PLAIDEval, a benchmark of 1,450 items in five splits: Base, Reason, ICL, Agentic, and Unsolvable.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Absent Address, Address Gaps.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.06248",
+      "raw_id": "http://arxiv.org/abs/2612.06248v1",
+      "title": "Dr. SAM3: Towards Generalizable Text-Prompted 3D Medical Segmentation",
+      "authors": [
+        "Sangwoo Youn",
+        "Xiaoke Huang",
+        "Joonhyuk Seo",
+        "Fei Xia",
+        "Alvaro A. Cardenas",
+        "Yuyin Zhou"
+      ],
+      "published_date": "2026-12-03T18:42:09Z",
+      "updated_date": "2026-12-03T18:42:09Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Text-prompted medical segmentation offers a simple interface: name a target and obtain its mask. However, even strong benchmark accuracy does not guarantee transfer: existing models, including medical adaptations of SAM3, degrade on external datasets or when computed tomography (CT) scans are preprocessed differently. We introduce Dr. SAM3, which adapts SAM3 to medical volumes by changing only its training and inference, not its architecture: training is rebalanced toward under-represented modalities and rare targets, and the model segments each slice independently or adds mask propagation between slices. On MedSegFM, the public five-modality benchmark used for training, the slice-wise model leads the evaluated models using public medical training data, with 77.8 mean semantic Dice and 40.5 mean instance F1. Without further fine-tuning, it attains the highest Dice among all evaluated text-prompted models on external CT and magnetic resonance datasets, and it segments organs in positron emission tomography, where training provides labels only for lesions, far more accurately than every baseline. Its accuracy changes by only 2.1 Dice points across three CT intensity conversions, whereas baselines adapted on the same data lose up to 37.0.",
+      "url": "https://arxiv.org/abs/2612.06248v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06248v1",
+      "relevance_score": 0.621,
+      "processed_date": "2026-12-06",
+      "summary": "However, even strong benchmark accuracy does not guarantee transfer: existing models, including medical adaptations of SAM3, degrade on external datasets or when computed tomography (CT) scans are preprocessed differently. We introduce Dr. SAM3, which adapts SAM3 to medical volumes by changing only its training and inference, not its architecture: training is rebalanced toward under-represented modalities and rare targets, and the model segments each slice independently or adds mask propagation between slices. Its accuracy changes by only 2.1 Dice points across three CT intensity conversions, whereas baselines adapted on the same data lose up to 37.0. Text-prompted medical segmentation offers a simple interface: name a target and obtain its mask.",
+      "key_concepts": [
+        "Accuracy Changes",
+        "Accuracy Does",
+        "Adaptations Degrade",
+        "Adapts Medical",
+        "Adds Mask",
+        "Attains Highest"
+      ],
+      "insights": {
+        "problem": "However, even strong benchmark accuracy does not guarantee transfer: existing models, including medical adaptations of SAM3, degrade on external datasets or when computed tomography (CT) scans are preprocessed differently.",
+        "approach": "We introduce Dr. SAM3, which adapts SAM3 to medical volumes by changing only its training and inference, not its architecture: training is rebalanced toward under-represented modalities and rare targets, and the model segments each slice independently or adds mask propagation between slices.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Accuracy Changes, Accuracy Does.",
+        "results": "Its accuracy changes by only 2.1 Dice points across three CT intensity conversions, whereas baselines adapted on the same data lose up to 37.0.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Computer Vision"
+    },
+    {
+      "arxiv_id": "2612.06316",
+      "raw_id": "http://arxiv.org/abs/2612.06316v1",
+      "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+      "authors": [
+        "Haodi Weng",
+        "Bohan Li",
+        "Tong Zhao",
+        "Dongcheng Luo",
+        "Zhenxin Diao",
+        "Xiwu Chen",
+        "Feiyang Tan",
+        "Hangning Zhou",
+        "Hao Zhao"
+      ],
+      "published_date": "2026-12-03T18:59:47Z",
+      "updated_date": "2026-12-03T18:59:47Z",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "abstract": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance. Taking a strong Transformer-based driving architecture as our testbed, we systematically introduce looping into its perception, trajectory generation, and trajectory scoring modules. We find that looping is effective for perception and trajectory generation, reducing model size and computation while retaining competitive driving performance. Surprisingly, the same strategy does not help the trajectory scorer and slightly lowers driving performance. This asymmetry may reflect the nature of the underlying computation: perception and trajectory generation iteratively refine representations, whereas scoring involves several different judgments that a single shared block may not serve equally well. We further find that directly adapting a pretrained vision backbone to a looped architecture yields worse driving performance than distilling it first. We therefore adopt a two-stage training strategy: first distilling pretrained DINOv2 features into the looped encoder, then adapting it to driving with lightweight LoRA parameters while keeping the distilled backbone frozen. Together, these findings lead to LoopDrive, a compact end-to-end driving architecture with selectively looped Transformers that achieves a better model-size-compute-performance trade-off. Beyond model compression, our study reveals that the benefit of looping depends on each module's computational role, providing a practical principle for designing compact autonomous driving models.",
+      "url": "https://arxiv.org/abs/2612.06316v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06316v1",
+      "relevance_score": 0.603,
+      "processed_date": "2026-12-06",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates end-to-end autonomous driving increasingly relies on transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance. Taking a strong Transformer-based driving architecture as our testbed, we systematically introduce looping into its perception, trajectory generation, and trajectory scoring modules. Beyond model compression, our study reveals that the benefit of looping depends on each module's computational role, providing a practical principle for designing compact autonomous driving models.",
+      "key_concepts": [
+        "Autonomous Driving",
+        "Looped Transformers",
+        "Inference Cost",
+        "Perception Trajectory",
+        "Trajectory Generation",
+        "Trajectory Scoring Modules"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Autonomous Driving, Looped Transformers.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Together, these findings lead to LoopDrive, a compact end-to-end driving architecture with selectively looped Transformers that achieves a better model-size-compute-performance trade-off."
       },
       "primary_topic": "Machine Learning"
     }
