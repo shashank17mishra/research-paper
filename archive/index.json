@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T08:37:35.880105",
-  "total_entries": 568,
+  "updated_at": "2026-12-07T09:33:06.466851",
+  "total_entries": 578,
   "months": [
     "2026-12",
     "2026-11",
@@ -24594,6 +24594,427 @@
         "limitations": "Together, these findings lead to LoopDrive, a compact end-to-end driving architecture with selectively looped Transformers that achieves a better model-size-compute-performance trade-off."
       },
       "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.07985",
+      "raw_id": "http://arxiv.org/abs/2612.07985v1",
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "authors": [
+        "Dingxi Zhang",
+        "Alexey Gavryushin",
+        "Bernt Schiele",
+        "Marc Pollefeys",
+        "Haofei Xu"
+      ],
+      "published_date": "2026-12-04T18:59:58Z",
+      "updated_date": "2026-12-04T18:59:58Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer decoder to relate the stereo pair with attention, predicting disparity in a single feed-forward pass. With one checkpoint, StereoViT ranks first on KITTI 2012 and 2015 (all metrics), ETH3D (BP-0.5), Middlebury (BP-4), and Spring (all metrics) and is 1.5-4.8% faster than most competing methods. Its depth yields the highest grasp success among stereo methods, while its frozen stereo features match the strongest diffusion policy baselines in clean scenes and achieve much higher success rates under domain randomization on the RoboTwin 2.0 benchmark. Real-world experiments further confirm these gains in unseen scenes. Project Page: https://kristen-z.github.io/projects/stereovit",
+      "url": "https://arxiv.org/abs/2612.07985v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07985v1",
+      "relevance_score": 0.751,
+      "processed_date": "2026-12-07",
+      "summary": "Addressing critical demands in Robotics, this research investigates stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular rgb. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. Project Page: https://kristen-z.github.io/projects/stereovit Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse.",
+      "key_concepts": [
+        "Vision Transformer",
+        "Diffusion Policy",
+        "Manipulation",
+        "Attention Predicting",
+        "Backbone Robot",
+        "Baselines Clean"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Vision Transformer, Diffusion Policy.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.07885",
+      "raw_id": "http://arxiv.org/abs/2612.07885v1",
+      "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+      "authors": [
+        "Yi-Chia Chen",
+        "Simon Frieder"
+      ],
+      "published_date": "2026-12-04T17:55:23Z",
+      "updated_date": "2026-12-04T17:55:23Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate workspaces, and a refiner inspects their solutions and revises candidate outputs. For ARC-AGI-3, test-time learning happens only through the context and the agent's own files: each agent tests hypotheses about a game's rules with short action batches and records confirmed rules, ruled-out hypotheses and reusable scripts in files that persist across context windows. No weights are trained on the test games, and there is no learned exploration policy. Both pipelines run on the Codex agent runtime. To deploy the 176B-parameter LLM alongside concurrent agent sessions, we combine expert pruning, three-bit expert quantization and quantization-aware distillation. We adapt SGLang to keep sparse-attention history in host memory and preserve session state across tool calls, reducing memory pressure and repeated prefill, and a speculative drafter trained on agent trajectories improves decoding throughput. A server-side trajectory recorder preserves exact token sequences and behavior probabilities, supporting distillation and offline reinforcement learning (RL) on trajectories from the deployed runtime. One selected submission per track uses RL-trained weights, loaded at start-up on ARC-AGI-2 and swapped in after six hours on ARC-AGI-3. Our highest-scoring submissions scored 87.22 on ARC-AGI-2 (four L4 GPUs, twelve hours) and 75.56 on ARC-AGI-3 (one RTX PRO 6000, nine hours) on the public leaderboards. Taken together, our results show that there is no silver bullet: top-ranked performance comes from many complementary design, inference and training choices, not from any single component.",
+      "url": "https://arxiv.org/abs/2612.07885v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07885v1",
+      "relevance_score": 0.733,
+      "processed_date": "2026-12-07",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates we present a coding-agent system for the arc-agi-2 and arc-agi-3 kaggle tracks of arc prize 2026, built on the open-source llm qwen3.8-flash-next and run without internet access on limited hardware and time. We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. Taken together, our results show that there is no silver bullet: top-ranked performance comes from many complementary design, inference and training choices, not from any single component.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Quantization",
+        "Pruning",
+        "Agent Runtime",
+        "Agent Sessions",
+        "Agent Tests"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Quantization.",
+        "results": "Taken together, our results show that there is no silver bullet: top-ranked performance comes from many complementary design, inference and training choices, not from any single component.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.07941",
+      "raw_id": "http://arxiv.org/abs/2612.07941v1",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "authors": [
+        "Dongwon Kim",
+        "Yeho Gwon",
+        "Gawon Seo",
+        "Ying Wang",
+        "Gaoyue Zhou",
+        "Jeany Son",
+        "Suha Kwak"
+      ],
+      "published_date": "2026-12-04T18:41:07Z",
+      "updated_date": "2026-12-04T18:41:07Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "abstract": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones. On real-world driving and navigation, DPC improves over a frozen representation and deterministic prediction. DPC-WAM, our World-Action Model trained from scratch on 4,500 hours of robot data, is comparable to recent vision-language-action and world-action models with far fewer parameters.",
+      "url": "https://arxiv.org/abs/2612.07941v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07941v1",
+      "relevance_score": 0.731,
+      "processed_date": "2026-12-07",
+      "summary": "However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones. DPC-WAM, our World-Action Model trained from scratch on 4,500 hours of robot data, is comparable to recent vision-language-action and world-action models with far fewer parameters. World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning.",
+      "key_concepts": [
+        "World Model",
+        "World-action Model",
+        "Actions Basis",
+        "Bury High-level",
+        "Denoising Loss",
+        "End End"
+      ],
+      "insights": {
+        "problem": "However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned.",
+        "approach": "To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones.",
+        "key_innovation": "Formulates an integrated mechanism leveraging World Model, World-action Model.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.07934",
+      "raw_id": "http://arxiv.org/abs/2612.07934v1",
+      "title": "Cléo: From Robot-Use To Robot-Dev Agents",
+      "authors": [
+        "Junyi Zhang",
+        "Wenli Xiao",
+        "Zihan Wang",
+        "Jiaxin Ge",
+        "Chuyao Fu",
+        "Haozhe Jiang",
+        "Ken Zheng",
+        "Shaofeng Yin",
+        "Xiuyu Li",
+        "Pieter Abbeel",
+        "Guanya Shi",
+        "Trevor Darrell",
+        "Angjoo Kanazawa",
+        "Haiwen Feng"
+      ],
+      "published_date": "2026-12-04T18:34:49Z",
+      "updated_date": "2026-12-04T18:34:49Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Robots operating in the real world require high-frequency control to respond to their surroundings in real time. Yet existing robot-use agents rely on slow, deliberative System 2 reasoning, often at the expense of real-time responsiveness. We introduce robot-dev agents, which do full-stack robot development with zero task-specific human demos. The agent builds the environment, generates data in it, trains a policy, and autonomously iterates this process to develop a policy that deploys in the real world. The agent reasons during development, and the robot runs a fast policy in the real world. We build Cléo, a robot-dev agent whose policies are fast, agile, reactive, precise, and forceful across tasks from reactive control and precision manipulation to multi-arm coordination.",
+      "url": "https://arxiv.org/abs/2612.07934v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07934v1",
+      "relevance_score": 0.731,
+      "processed_date": "2026-12-07",
+      "summary": "Addressing critical demands in Robotics, this research investigates robots operating in the real world require high-frequency control to respond to their surroundings in real time. We introduce robot-dev agents, which do full-stack robot development with zero task-specific human demos. We build Cléo, a robot-dev agent whose policies are fast, agile, reactive, precise, and forceful across tasks from reactive control and precision manipulation to multi-arm coordination. Robots operating in the real world require high-frequency control to respond to their surroundings in real time. Yet existing robot-use agents rely on slow, deliberative System 2 reasoning, often at the expense of real-time responsiveness.",
+      "key_concepts": [
+        "Manipulation",
+        "Agent Builds",
+        "Agent Policies",
+        "Agent Reasons",
+        "Agile Reactive",
+        "Autonomously Iterates"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "We introduce robot-dev agents, which do full-stack robot development with zero task-specific human demos.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Agent Builds.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.07862",
+      "raw_id": "http://arxiv.org/abs/2612.07862v1",
+      "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+      "authors": [
+        "José-María Gutiérrez-Martínez",
+        "Luis de-Marcos",
+        "Manuel Goyanes"
+      ],
+      "published_date": "2026-12-04T17:40:19Z",
+      "updated_date": "2026-12-04T17:40:19Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach to understanding people's emotions, attitudes, and opinions. In this study, we conduct an exploratory assessment of the sentiment inference capabilities of several leading large language models: ChatGPT, DeepSeek, Llama, Gemini, and Claude. Specifically, we analyze 195 political posts in the social media platform X related to the U.S. elections to compare model performance in sentiment classification tasks, benchmarking their judgments against human-coded ground truth. Results of the study reveal that the LLM majority decision of all LLMs outperformed individual models with an accuracy of 0.831 and Cohen's Kappa of 0.662, compared to individual models, with Claude achieving the highest individual performance (accuracy 0.826, F1-score 0.823). Strong interrater agreement was observed among LLMs (Krippendorff's Alpha 0.739), though alignment with human ground truth was lower (Alpha 0.660), with discrepancies often due to sarcasm and multimedia misinterpretation. Overall, the study contributes to current applications of artificial intelligence in the analysis of textual and visual data, suggesting that large language models can serve as reliable tools for automated sentiment classification when benchmarked against human coding, especially when their combined inference power is computed, as the collective judgment of LLMs outperform those of individual models.",
+      "url": "https://arxiv.org/abs/2612.07862v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07862v1",
+      "relevance_score": 0.726,
+      "processed_date": "2026-12-07",
+      "summary": "Addressing critical demands in Natural Language Processing, this research investigates the emergence of large language models (llms) and their application to content analysis in the context of natural language processing (nlp) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach to understanding people's emotions, attitudes, and opinions. In this study, we conduct an exploratory assessment of the sentiment inference capabilities of several leading large language models: ChatGPT, DeepSeek, Llama, Gemini, and Claude. Overall, the study contributes to current applications of artificial intelligence in the analysis of textual and visual data, suggesting that large language models can serve as reliable tools for automated sentiment classification when benchmarked against human coding, especially when their combined inference power is computed, as the collective judgment of LLMs outperform those of individual models.",
+      "key_concepts": [
+        "Large Language",
+        "Artificial Intelligence",
+        "Ground Truth",
+        "Sentiment Classification",
+        "Suggesting Large",
+        "Textual Visual"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+        "approach": "One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach to understanding people's emotions, attitudes, and opinions.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Large Language, Artificial Intelligence.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.07981",
+      "raw_id": "http://arxiv.org/abs/2612.07981v1",
+      "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+      "authors": [
+        "Qiushi Lyu",
+        "Qianlan Yang",
+        "Ziqi Pang",
+        "Dongxu Li",
+        "Wentao Wu",
+        "Aleksei Timofeev",
+        "Zhe Gan",
+        "Yu-Xiong Wang",
+        "Liang-Yan Gui"
+      ],
+      "published_date": "2026-12-04T18:59:46Z",
+      "updated_date": "2026-12-04T18:59:46Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded shared memory, deciding whether each active question is already answerable or should remain open for future evidence. To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into streaming QA benchmarks. Instantiated on LVBench, Ref2Stream yields LVBench-Ref2Stream, which mixes past, present, and future questions under strict sequential access and evaluates both answer accuracy and answer latency. Existing streaming video methods typically improve efficiency or response timing through predefined compression, retrieval, or response policies, while offline video agents perform adaptive evidence gathering but assume access to the full video and target question. We introduce PIVOT (Planning over Incremental Video Observations for Timely Answering), a unified agentic framework that incrementally updates bounded memory from the observed stream and uses a planner-controlled action loop to retrieve relevant memory, analyze current evidence, reflect on candidate answers, and decide whether to answer or defer. Our work suggests that agentic reasoning is a promising direction for building streaming long-video systems that can adaptively gather evidence and answer only when sufficient information has been observed. We release our code and benchmark at: https://github.com/AlfredLyu/PIVOT.",
+      "url": "https://arxiv.org/abs/2612.07981v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07981v1",
+      "relevance_score": 0.717,
+      "processed_date": "2026-12-07",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into streaming QA benchmarks. The model receives no task-type labels and must operate under strict sequential access and bounded shared memory, deciding whether each active question is already answerable or should remain open for future evidence. Our work suggests that agentic reasoning is a promising direction for building streaming long-video systems that can adaptively gather evidence and answer only when sufficient information has been observed.",
+      "key_concepts": [
+        "Streaming Long-video",
+        "Adaptively Gather Evidence",
+        "Offline Video",
+        "Past Present",
+        "Sequential Access",
+        "Strict Sequential"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into streaming QA benchmarks.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Streaming Long-video, Adaptively Gather Evidence.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Existing streaming video methods typically improve efficiency or response timing through predefined compression, retrieval, or response policies, while offline video agents perform adaptive evidence gathering but assume access to the full video and target question."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.07916",
+      "raw_id": "http://arxiv.org/abs/2612.07916v1",
+      "title": "SDFer: A Feed Forward Signed Distance Function Model",
+      "authors": [
+        "Vikram Anantha",
+        "Seth Isaacson",
+        "Ram Vasudevan"
+      ],
+      "published_date": "2026-12-04T18:19:12Z",
+      "updated_date": "2026-12-04T18:19:12Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Recovering accurate 3D geometry in real-time is essential for scene understanding in computer vision and robotics. A Signed Distance Function (SDF) represents a surface implicitly by mapping each point in space to its distance to the nearest surface. Existing methods to construct an SDF are either optimization-based, requiring minutes per surface to converge to an accurate representation, or single-image feed-forward models that generate point clouds, NeRFs, or meshes, which must be post-processed into an SDF. This paper presents SDFer, a feed-forward model which takes one RGB image of an object and returns a continuous Truncated SDF (TSDF) in less than a second. Rather than relying on a rendering loss, SDFer is supervised directly in 3D. It regresses the truncated ground-truth signed distance, regularized by an Eikonal term that keeps the field's gradient at unit norm near the surface and a normal term that aligns this gradient with the ground-truth surface normal. To ensure the model is fast, SDFer uses a single vision encoder and transformer to generate a latent triplane and an MLP to project a bilinear interpolation of the triplane into a TSDF value. Experiments illustrate that SDFer is more accurate than existing single-image feed-forward models, and both faster and more accurate than per-scene optimization methods given a single view.",
+      "url": "https://arxiv.org/abs/2612.07916v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07916v1",
+      "relevance_score": 0.697,
+      "processed_date": "2026-12-07",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates recovering accurate 3d geometry in real-time is essential for scene understanding in computer vision and robotics. This paper presents SDFer, a feed-forward model which takes one RGB image of an object and returns a continuous Truncated SDF (TSDF) in less than a second. Existing methods to construct an SDF are either optimization-based, requiring minutes per surface to converge to an accurate representation, or single-image feed-forward models that generate point clouds, NeRFs, or meshes, which must be post-processed into an SDF. Experiments illustrate that SDFer is more accurate than existing single-image feed-forward models, and both faster and more accurate than per-scene optimization methods given a single view.",
+      "key_concepts": [
+        "Distance Function",
+        "Signed Distance",
+        "Accurate Geometry",
+        "Accurate Per-scene",
+        "Accurate Representation",
+        "Aligns Gradient"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "This paper presents SDFer, a feed-forward model which takes one RGB image of an object and returns a continuous Truncated SDF (TSDF) in less than a second.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Distance Function, Signed Distance.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.07874",
+      "raw_id": "http://arxiv.org/abs/2612.07874v1",
+      "title": "General-purpose language models predict variant effects across molecular systems",
+      "authors": [
+        "Yanjie Huang",
+        "Mengyan Chen",
+        "Yunpeng Xia",
+        "Antonia Panescu",
+        "Yueyang Tang",
+        "Junxi Wang",
+        "Yi Zhu",
+        "Xi Chen",
+        "Xuefeng Liu",
+        "Li Erran Li",
+        "Shuangjia Zheng",
+        "Rex Ying"
+      ],
+      "published_date": "2026-12-04T17:48:34Z",
+      "updated_date": "2026-12-04T17:48:34Z",
+      "categories": [
+        "cs.AI",
+        "q-bio.QM"
+      ],
+      "abstract": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outperformed specialized biological models, and further analyses indicate that general biological knowledge and reasoning underpin this performance.",
+      "url": "https://arxiv.org/abs/2612.07874v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07874v1",
+      "relevance_score": 0.696,
+      "processed_date": "2026-12-07",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates general-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outperformed specialized biological models, and further analyses indicate that general biological knowledge and reasoning underpin this performance. General-purpose language models are emerging as promising tools for predicting mutational effects. By grounding evaluation in rigorous testing, this work provides meaningful empirical foundations for subsequent deployments in Machine Learning.",
+      "key_concepts": [
+        "Zero-shot",
+        "General-purpose Language",
+        "Analyses Indicate",
+        "Biological Knowledge",
+        "Candidate Selection",
+        "Diverse Molecular"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, General-purpose Language.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.07869",
+      "raw_id": "http://arxiv.org/abs/2612.07869v1",
+      "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+      "authors": [
+        "Sameer Ambekar",
+        "Gexin Huang",
+        "Myeongkyun Kang",
+        "Beidi Zhao",
+        "Zu-hua Gao",
+        "Daniel M. Lang",
+        "Julia A. Schnabel",
+        "Xiaoxiao Li"
+      ],
+      "published_date": "2026-12-04T17:43:30Z",
+      "updated_date": "2026-12-04T17:43:30Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regions described in text and recognizing fine-grained morphology in visual question answering. We find that existing models often mislocalize relevant regions and retain substantial question-answering performance even without the image. Increasing decoder capacity offers limited improvement, suggesting that visual learning remains an important bottleneck. To address both failures, we propose PathoVERA, a perception-centered approach to learning and using visual evidence in pathology. First, we adapt the vision encoder with region-level supervised fine-tuning, so that its representations capture both the morphology and the location of the evidence a query refers to. Second, we introduce perception-based reinforcement learning with pathology-specific rewards that also shape how the model reasons about the evidence before answering. Finally, at inference, PathoVERA selects a consensus box across rotated and reflected views for grounding and reasons before answering for VQA, with no labels or parameter updates. Across public pathology grounding and question-answering benchmarks, PathoVERA improves grounding over baselines and shows greater performance gains from the presence of the image in our image-dependence comparisons. Extensive comparisons show that strengthening visual learning improves grounding more than increasing the decoder's capacity. The improvements also transfer to out-of-distribution datasets, supporting the value of learning visual evidence for generalizable pathology reasoning.",
+      "url": "https://arxiv.org/abs/2612.07869v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07869v1",
+      "relevance_score": 0.676,
+      "processed_date": "2026-12-07",
+      "summary": "Increasing decoder capacity offers limited improvement, suggesting that visual learning remains an important bottleneck. To address both failures, we propose PathoVERA, a perception-centered approach to learning and using visual evidence in pathology. We find that existing models often mislocalize relevant regions and retain substantial question-answering performance even without the image. The improvements also transfer to out-of-distribution datasets, supporting the value of learning visual evidence for generalizable pathology reasoning. Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regions described in text and recognizing fine-grained morphology in visual question answering.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Visual Evidence",
+        "Answering Finally Inference",
+        "Answering Vqa",
+        "Decoder Capacity",
+        "Improves Grounding"
+      ],
+      "insights": {
+        "problem": "Increasing decoder capacity offers limited improvement, suggesting that visual learning remains an important bottleneck.",
+        "approach": "To address both failures, we propose PathoVERA, a perception-centered approach to learning and using visual evidence in pathology.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Visual Evidence.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.07901",
+      "raw_id": "http://arxiv.org/abs/2612.07901v1",
+      "title": "Hit or Miss? Synthetic In-Context Demonstrations for Spatial Reasoning in Vision-Language Models",
+      "authors": [
+        "Davide Fiorentini",
+        "Saptarshi Neil Sinha",
+        "Subhankar Roy"
+      ],
+      "published_date": "2026-12-04T18:07:22Z",
+      "updated_date": "2026-12-04T18:07:22Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Vision-language models (VLMs) recognize objects well but remain unreliable at spatial reasoning, and whether synthetic exemplars improve reasoning on real images remains unclear. We introduce SCoRE (Spatial Consensus-based Rationale Extraction), a training-free framework that transforms synthetic tasks into worked examples by selecting the best-grounded rationale from K VLM-generated trajectories following spatial grounding, spatial projection, and deduction, using ground-truth agreement or majority consensus. Across four 4-7B VLMs on EmbSpatial-Bench and SpatialMQA, the best configuration achieves the highest accuracy in seven of eight model-benchmark pairs, with a 13.1-point gain for the weakest zero-shot model, although improvements elsewhere remain within statistical uncertainty and require calibration. Beyond accuracy, SCoRE improves answer stability, recovers otherwise unusable responses, and reduces answer-letter bias. Ablations show that a single demonstration, a small sampling budget, label-free consensus, and even the simplest synthetic source can suffice, suggesting that demonstration structure matters more than content. We will open source the code and datasets at: https://github.com/lavi-unibg/synthetic-in-context-learning.",
+      "url": "https://arxiv.org/abs/2612.07901v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07901v1",
+      "relevance_score": 0.668,
+      "processed_date": "2026-12-07",
+      "summary": "Across four 4-7B VLMs on EmbSpatial-Bench and SpatialMQA, the best configuration achieves the highest accuracy in seven of eight model-benchmark pairs, with a 13.1-point gain for the weakest zero-shot model, although improvements elsewhere remain within statistical uncertainty and require calibration. We introduce SCoRE (Spatial Consensus-based Rationale Extraction), a training-free framework that transforms synthetic tasks into worked examples by selecting the best-grounded rationale from K VLM-generated trajectories following spatial grounding, spatial projection, and deduction, using ground-truth agreement or majority consensus. We will open source the code and datasets at: https://github.com/lavi-unibg/synthetic-in-context-learning. Vision-language models (VLMs) recognize objects well but remain unreliable at spatial reasoning, and whether synthetic exemplars improve reasoning on real images remains unclear.",
+      "key_concepts": [
+        "Zero-shot",
+        "Ablations Single",
+        "Accuracy Score",
+        "Accuracy Seven",
+        "Achieves Highest",
+        "Agreement Majority"
+      ],
+      "insights": {
+        "problem": "Across four 4-7B VLMs on EmbSpatial-Bench and SpatialMQA, the best configuration achieves the highest accuracy in seven of eight model-benchmark pairs, with a 13.1-point gain for the weakest zero-shot model, although improvements elsewhere remain within statistical uncertainty and require calibration.",
+        "approach": "We introduce SCoRE (Spatial Consensus-based Rationale Extraction), a training-free framework that transforms synthetic tasks into worked examples by selecting the best-grounded rationale from K VLM-generated trajectories following spatial grounding, spatial projection, and deduction, using ground-truth agreement or majority consensus.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Ablations Single.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
     }
   ]
 }

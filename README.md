@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[06 December 2026 Report](reports/2026/12/06/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[07 December 2026 Report](reports/2026/12/07/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/06/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/07/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/06/infographic.png)](reports/2026/12/06/infographic.png)
+[![Daily Infographic](reports/2026/12/07/infographic.png)](reports/2026/12/07/infographic.png)
 
 ---
 
@@ -25,8 +25,8 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `3` |
-| **Machine Learning (ML)** | `6` |
+| **Artificial Intelligence (AI)** | `6` |
+| **Machine Learning (ML)** | `4` |
 | **Robotics** | `3` |
 | **IoT & Edge AI** | `0` |
 
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped...** | `Machine Learning` | `0.60` | [arXiv](https://arxiv.org/abs/2612.06316v1) |
-| 2 | **Dr. SAM3: Towards Generalizable Text-Prompted 3D Medical Segmentation** | `Computer Vision` | `0.62` | [arXiv](https://arxiv.org/abs/2612.06248v1) |
-| 3 | **PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instru...** | `Artificial Intelligence` | `0.63` | [arXiv](https://arxiv.org/abs/2612.06258v1) |
-| 4 | **Sphere Encoders for One-Step Text-to-Image Generation** | `Machine Learning` | `0.63` | [arXiv](https://arxiv.org/abs/2612.06311v1) |
-| 5 | **Autonomous navigation of interconnected tethered drones in a partially k...** | `Robotics` | `0.64` | [arXiv](https://arxiv.org/abs/2612.06188v1) |
+| 1 | **Hit or Miss? Synthetic In-Context Demonstrations for Spatial Reasoning i...** | `Artificial Intelligence` | `0.67` | [arXiv](https://arxiv.org/abs/2612.07901v1) |
+| 2 | **PathoVERA: Learning and Using Visual Evidence for Generalizable Patholog...** | `Artificial Intelligence` | `0.68` | [arXiv](https://arxiv.org/abs/2612.07869v1) |
+| 3 | **General-purpose language models predict variant effects across molecular...** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.07874v1) |
+| 4 | **SDFer: A Feed Forward Signed Distance Function Model** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.07916v1) |
+| 5 | **PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding** | `Artificial Intelligence` | `0.72` | [arXiv](https://arxiv.org/abs/2612.07981v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `568`
-- **Total Operational Runs**: `69 days`
+- **Total Papers Analyzed**: `578`
+- **Total Operational Runs**: `70 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
