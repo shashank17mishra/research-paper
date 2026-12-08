@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[07 December 2026 Report](reports/2026/12/07/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[08 December 2026 Report](reports/2026/12/08/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/07/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/08/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/07/infographic.png)](reports/2026/12/07/infographic.png)
+[![Daily Infographic](reports/2026/12/08/infographic.png)](reports/2026/12/08/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `6` |
-| **Machine Learning (ML)** | `4` |
-| **Robotics** | `3` |
+| **Artificial Intelligence (AI)** | `4` |
+| **Machine Learning (ML)** | `3` |
+| **Robotics** | `5` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Hit or Miss? Synthetic In-Context Demonstrations for Spatial Reasoning i...** | `Artificial Intelligence` | `0.67` | [arXiv](https://arxiv.org/abs/2612.07901v1) |
-| 2 | **PathoVERA: Learning and Using Visual Evidence for Generalizable Patholog...** | `Artificial Intelligence` | `0.68` | [arXiv](https://arxiv.org/abs/2612.07869v1) |
-| 3 | **General-purpose language models predict variant effects across molecular...** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.07874v1) |
-| 4 | **SDFer: A Feed Forward Signed Distance Function Model** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.07916v1) |
-| 5 | **PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding** | `Artificial Intelligence` | `0.72` | [arXiv](https://arxiv.org/abs/2612.07981v1) |
+| 1 | **PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time...** | `Robotics` | `0.67` | [arXiv](https://arxiv.org/abs/2612.11664v1) |
+| 2 | **Who Decides What a Care Robot Does? Healthcare Professionals' Perspectiv...** | `Robotics` | `0.69` | [arXiv](https://arxiv.org/abs/2612.11631v1) |
+| 3 | **AnyContrast: Representing Anything with General-Purpose Contrastive Supe...** | `Artificial Intelligence` | `0.72` | [arXiv](https://arxiv.org/abs/2612.11604v1) |
+| 4 | **LoopViM: Looped Visual Memory Transformer** | `Artificial Intelligence` | `0.72` | [arXiv](https://arxiv.org/abs/2612.11715v1) |
+| 5 | **SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation** | `Robotics` | `0.73` | [arXiv](https://arxiv.org/abs/2612.11628v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `578`
-- **Total Operational Runs**: `70 days`
+- **Total Papers Analyzed**: `588`
+- **Total Operational Runs**: `71 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 

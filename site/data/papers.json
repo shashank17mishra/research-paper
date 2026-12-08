@@ -25007,5 +25007,414 @@
       "limitations": "Not specified in the available abstract."
     },
     "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.11687",
+    "raw_id": "http://arxiv.org/abs/2612.11687v1",
+    "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+    "authors": [
+      "Amir Aghdam",
+      "Shawn Bonk",
+      "Mahdi Alizadeh"
+    ],
+    "published_date": "2026-12-07T18:53:35Z",
+    "updated_date": "2026-12-07T18:53:35Z",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a targeted question wherever a deciding fact remains unresolved. A clinical workspace shows coders the navigation path as a reviewable reasoning trace and lets surgeons answer questions with one tap; the graph works with any compatible LLM without fine-tuning. On 1,965 real operative notes from Jefferson Health neurosurgery, with four open-weight models served on-premise, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit violations, and once an oracle answers its questions from the billed codes, its output includes every billed code for up to 71% of notes. MedNav is open source and planned for deployment at Jefferson Health.",
+    "url": "https://arxiv.org/abs/2612.11687v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11687v1",
+    "relevance_score": 0.78,
+    "processed_date": "2026-12-08",
+    "summary": "Addressing critical demands in Natural Language Processing, this research investigates procedure coding turns each operative note into current procedural terminology (cpt) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. On 1,965 real operative notes from Jefferson Health neurosurgery, with four open-weight models served on-premise, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit violations, and once an oracle answers its questions from the billed codes, its output includes every billed code for up to 71% of notes. MedNav is open source and planned for deployment at Jefferson Health.",
+    "key_concepts": [
+      "Large Language Model",
+      "Acts Agent",
+      "Add-on Unit-limit",
+      "Agent Navigate",
+      "Answer Questions",
+      "Answers Questions"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+      "approach": "We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Acts Agent.",
+      "results": "On 1,965 real operative notes from Jefferson Health neurosurgery, with four open-weight models served on-premise, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit violations, and once an oracle answers its questions from the billed codes, its output includes every billed code for up to 71% of notes.",
+      "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Natural Language Processing"
+  },
+  {
+    "arxiv_id": "2612.11657",
+    "raw_id": "http://arxiv.org/abs/2612.11657v1",
+    "title": "Towards a new topological stopping criterion for Neural Networks using Ricci Flow: The Gap Rule",
+    "authors": [
+      "Alexandre Caro",
+      "Spiros Georgakopoulos",
+      "Sotiris Tasoulis",
+      "Vassilis Plagianakos"
+    ],
+    "published_date": "2026-12-07T18:45:03Z",
+    "updated_date": "2026-12-07T18:45:03Z",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Knowing when to stop the training of a neural network is an important problem in deep learning. Most early stopping methods use only loss-related metrics for the optimal stopping of a neural network. We introduce the Gap Rule, a topologically-grounded early stopping criterion for neural network training utilizing the stabilization of the Ricci Correlation. The Ricci Correlation is a scalar variable that measures the Pearson Correlation between metric tensors and Ricci curvature tensors of feature manifolds. We analyze how the Ricci Correlation stabilizes and how this stabilization process is a marker of Ricci flow through training time in the feature manifolds of a neural network. We benchmark the Gap Rule with loss-related stopping criteria such as Early Stopping and Correlation-Driven Stopping Criterion (CDSC) for the MNIST, Fashion-MNIST, and CIFAR-10 datasets. The Gap Rule achieves competitive performance with these classical methods while at the same time improves the interpretability of neural network training by enabling the visualization of the topological evolution of the feature manifolds through a single scalar variable and revealing the different phases of training. As the Gap Rule method does not need labels as input, but only a sample of test data points, it can potentially be applied on both supervised and unsupervised learning tasks, where data labels are absent, as it is a purely topological stopping criterion.",
+    "url": "https://arxiv.org/abs/2612.11657v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11657v1",
+    "relevance_score": 0.741,
+    "processed_date": "2026-12-08",
+    "summary": "Knowing when to stop the training of a neural network is an important problem in deep learning. We introduce the Gap Rule, a topologically-grounded early stopping criterion for neural network training utilizing the stabilization of the Ricci Correlation. As the Gap Rule method does not need labels as input, but only a sample of test data points, it can potentially be applied on both supervised and unsupervised learning tasks, where data labels are absent, as it is a purely topological stopping criterion. Most early stopping methods use only loss-related metrics for the optimal stopping of a neural network. The Ricci Correlation is a scalar variable that measures the Pearson Correlation between metric tensors and Ricci curvature tensors of feature manifolds.",
+    "key_concepts": [
+      "Gap Rule",
+      "Neural Network",
+      "Stopping Criterion",
+      "Absent Purely",
+      "Analyze Ricci",
+      "Cdsc Mnist"
+    ],
+    "insights": {
+      "problem": "Knowing when to stop the training of a neural network is an important problem in deep learning.",
+      "approach": "We introduce the Gap Rule, a topologically-grounded early stopping criterion for neural network training utilizing the stabilization of the Ricci Correlation.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Gap Rule, Neural Network.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.11691",
+    "raw_id": "http://arxiv.org/abs/2612.11691v1",
+    "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+    "authors": [
+      "Liang Yue",
+      "Lekai Chen",
+      "Alvaro Velasquez",
+      "Eric A. Vance",
+      "Ashutosh Trivedi"
+    ],
+    "published_date": "2026-12-07T18:54:29Z",
+    "updated_date": "2026-12-07T18:54:29Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions of its training problem, against a randomized twin whose label is correct. One quantity organizes the results: the probability p with which the student already gives a label. We prove that imitation pulls a label with weight 1-p, hardest where the student never gives it, while every learner that selects among the student's own samples pulls with a weight that vanishes at p=0. Distillation therefore imports mistakes the student never made. Selection cannot import. It entrenches the mistakes a student shares with its teacher, by blocking the correction the rest of the data would deliver, while accuracy holds or rises. Auditing the labels a student partly agrees with removes 79% of the extra wrong labels it keeps on training problems, against 21% for auditing where it disagrees, and cuts +5.0 points more on new problems under RL. Across GSM8K, MATH and code, distillation imports without a sample, while selection acts only on what the student samples.",
+    "url": "https://arxiv.org/abs/2612.11691v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11691v1",
+    "relevance_score": 0.738,
+    "processed_date": "2026-12-08",
+    "summary": "We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions of its training problem, against a randomized twin whose label is correct. Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. Across GSM8K, MATH and code, distillation imports without a sample, while selection acts only on what the student samples. When one model learns from another, what crosses between them?",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Accuracy Holds",
+      "Acts Student",
+      "Agrees Removes",
+      "Answer Looks",
+      "Answers Reinforcement"
+    ],
+    "insights": {
+      "problem": "We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions of its training problem, against a randomized twin whose label is correct.",
+      "approach": "Correct answers cannot say, because an imported answer looks like one the student already knew.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Accuracy Holds.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.11705",
+    "raw_id": "http://arxiv.org/abs/2612.11705v1",
+    "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+    "authors": [
+      "Lifang Liang",
+      "Leiyao Cui",
+      "Lecheng Ruan",
+      "Zihang Zhao"
+    ],
+    "published_date": "2026-12-07T18:58:35Z",
+    "updated_date": "2026-12-07T18:58:35Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. Our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. Motivated by this insight, we propose ContactForge, a framework that enables knowledge sharing across demonstration-specific policies through a shared contact-centric differentiable world model. By explicitly forecasting contact evolution, the world model captures reusable hand-object dynamics from interactions collected across policies. Each policy, in turn, is independently optimized by backpropagating through imagined trajectories in the shared model, thereby benefiting from experience acquired by other policies. This design decouples reusable physical knowledge from demonstration-specific control strategies, facilitating subsequent skill acquisition. Experiments on 100 pick-and-place and 60 in-hand rotation trajectories demonstrate that ContactForge reduces the computational cost of dexterous skill acquisition, with more pronounced benefits in complex, contact-rich manipulation tasks. Furthermore, reusing learned contact dynamics substantially accelerates policy learning for unseen demonstrations compared to training from scratch. These results highlight shared contact dynamics as a promising foundation for scalable human-to-robot dexterous skill transfer.",
+    "url": "https://arxiv.org/abs/2612.11705v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11705v1",
+    "relevance_score": 0.735,
+    "processed_date": "2026-12-08",
+    "summary": "However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. Motivated by this insight, we propose ContactForge, a framework that enables knowledge sharing across demonstration-specific policies through a shared contact-centric differentiable world model. Our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. These results highlight shared contact dynamics as a promising foundation for scalable human-to-robot dexterous skill transfer. Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. By explicitly forecasting contact evolution, the world model captures reusable hand-object dynamics from interactions collected across policies.",
+    "key_concepts": [
+      "World Model",
+      "Manipulation",
+      "Dexterous Skill",
+      "Amortize Skill Learning",
+      "Contact Dynamics",
+      "Skill Acquisition"
+    ],
+    "insights": {
+      "problem": "However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition.",
+      "approach": "Motivated by this insight, we propose ContactForge, a framework that enables knowledge sharing across demonstration-specific policies through a shared contact-centric differentiable world model.",
+      "key_innovation": "Formulates an integrated mechanism leveraging World Model, Manipulation.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Experiments on 100 pick-and-place and 60 in-hand rotation trajectories demonstrate that ContactForge reduces the computational cost of dexterous skill acquisition, with more pronounced benefits in complex, contact-rich manipulation tasks."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.11650",
+    "raw_id": "http://arxiv.org/abs/2612.11650v1",
+    "title": "From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots",
+    "authors": [
+      "Travimadox Webb",
+      "Paul Amayo",
+      "Talifhani Nemaangani"
+    ],
+    "published_date": "2026-12-07T18:39:48Z",
+    "updated_date": "2026-12-07T18:39:48Z",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "Plant-level agricultural tasks require maps that preserve crop geometry while remaining adaptable to changes in crop type, growth stage, and deployment objective. Conventional semantic mapping systems typically inherit a fixed detector vocabulary, while many open-vocabulary perception models remain too computationally expensive for continuous onboard use. This paper presents Semantic Agricultural Navigation Agent map (SANA-map), a real-time open-vocabulary semantic mapping system that constructs a multichannel bird's-eye-view (BEV) map from RGB-D observations, robot pose, and user-specified semantic categories. Open-vocabulary instance masks are fused with depth, back-projected into a semantic point cloud, voxelised, and collapsed into a metric BEV representation. We evaluate SANA-map on a controlled 20-plant indoor test bed and at Greendale Berry Farm in Klapmuts, South Africa. Onboard benchmarking shows that YOLOE reaches 30.3 fps, while proxy prompts recover a usable crop signal when direct crop prompts fail. The complete pipeline operates at 13.7 Hz indoors and 20.9 Hz outdoors; a controlled logging comparison shows that exporting the map every frame reduces throughput to 6.5 Hz, whereas exporting every 30th frame sustains 22.4 Hz. Conditioned on successful row recovery, SANA-map matches indoor inter-row spacing with 0.062 m mean absolute error (12 of 15 runs) and outdoor within-bed spacing with 0.134 m mean absolute error (3 of 5 traverses) on traversals with coherent pose estimates. Separate drift-degraded traversals show that odometry error propagates directly into global row distortion. These results demonstrate real-time, reconfigurable semantic mapping via visually grounded proxy prompting, without farm- or crop-specific detector retraining.",
+    "url": "https://arxiv.org/abs/2612.11650v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11650v1",
+    "relevance_score": 0.735,
+    "processed_date": "2026-12-08",
+    "summary": "Addressing critical demands in Robotics, this research investigates plant-level agricultural tasks require maps that preserve crop geometry while remaining adaptable to changes in crop type, growth stage, and deployment objective. This paper presents Semantic Agricultural Navigation Agent map (SANA-map), a real-time open-vocabulary semantic mapping system that constructs a multichannel bird's-eye-view (BEV) map from RGB-D observations, robot pose, and user-specified semantic categories. These results demonstrate real-time, reconfigurable semantic mapping via visually grounded proxy prompting, without farm- or crop-specific detector retraining. Plant-level agricultural tasks require maps that preserve crop geometry while remaining adaptable to changes in crop type, growth stage, and deployment objective.",
+    "key_concepts": [
+      "Point Cloud",
+      "Semantic Mapping",
+      "Absolute Error",
+      "Back-projected Semantic Point",
+      "Bed Greendale",
+      "Mean Absolute"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+      "approach": "This paper presents Semantic Agricultural Navigation Agent map (SANA-map), a real-time open-vocabulary semantic mapping system that constructs a multichannel bird's-eye-view (BEV) map from RGB-D observations, robot pose, and user-specified semantic categories.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Point Cloud, Semantic Mapping.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.11628",
+    "raw_id": "http://arxiv.org/abs/2612.11628v1",
+    "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
+    "authors": [
+      "Bin Wang",
+      "Xinyi Chen",
+      "Mengchen Ma",
+      "Pingrui Zhang",
+      "Weipeng Zhong",
+      "Xiaoxu Xu",
+      "Jingli Lin",
+      "Shuai Yang",
+      "Jiafei Cao",
+      "Jingbo Wang",
+      "Kailin Li",
+      "Weinan Zhang"
+    ],
+    "published_date": "2026-12-07T18:25:25Z",
+    "updated_date": "2026-12-07T18:25:25Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Vision-language-action (VLA) models inherit rich semantic knowledge from pretrained vision-language models (VLMs), yet developing 3D spatial understanding and using it to guide action generation remain challenging. We propose SpaVLA, a spatially enhanced VLA model that connects geometric perception to action generation through explicit, manipulation-relevant 3D spatial understanding. To provide manipulation-relevant spatial supervision, we construct ManiSpatial-565K, a trajectory-aligned 3D spatial question-answering (QA) dataset covering scene-level geometry and target-disambiguating manipulation instructions. Complementing this supervision, a 3D-aware module fuses geometric representations into SpaVLA's VLM backbone, while a progressive training strategy aligns the resulting spatial understanding with robotic control. At execution time, the VLM resolves spatial instructions into explicit target- or destination-level answers that directly condition the action expert. To evaluate how well this spatial understanding supports manipulation, we further introduce SimplerEnv-Spatial, a 20-task benchmark for spatial referring and reasoning. SpaVLA achieves 48.6% on MMSI-Bench and 95.1% on MindCube, with manipulation success rates of 83.1% on Google Robot under SimplerEnv's Visual Matching and 65.6% on SimplerEnv-Spatial. Real-world experiments further demonstrate spatial instruction following under object rearrangement, destination relocation, and illumination changes. SpaVLA also serves as an effective System 1 executor for large-model planners in multi-step manipulation.",
+    "url": "https://arxiv.org/abs/2612.11628v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11628v1",
+    "relevance_score": 0.735,
+    "processed_date": "2026-12-08",
+    "summary": "Addressing critical demands in Robotics, this research investigates vision-language-action (vla) models inherit rich semantic knowledge from pretrained vision-language models (vlms), yet developing 3d spatial understanding and using it to guide action generation remain challenging. We propose SpaVLA, a spatially enhanced VLA model that connects geometric perception to action generation through explicit, manipulation-relevant 3D spatial understanding. To provide manipulation-relevant spatial supervision, we construct ManiSpatial-565K, a trajectory-aligned 3D spatial question-answering (QA) dataset covering scene-level geometry and target-disambiguating manipulation instructions. SpaVLA also serves as an effective System 1 executor for large-model planners in multi-step manipulation. Vision-language-action (VLA) models inherit rich semantic knowledge from pretrained vision-language models (VLMs), yet developing 3D spatial understanding and using it to guide action generation remain challenging.",
+    "key_concepts": [
+      "Manipulation",
+      "Spatial Understanding",
+      "Achieves Mmsi-bench",
+      "Action Expert",
+      "Action Generation",
+      "Aligns Resulting Spatial"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+      "approach": "We propose SpaVLA, a spatially enhanced VLA model that connects geometric perception to action generation through explicit, manipulation-relevant 3D spatial understanding.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Spatial Understanding.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.11715",
+    "raw_id": "http://arxiv.org/abs/2612.11715v1",
+    "title": "LoopViM: Looped Visual Memory Transformer",
+    "authors": [
+      "Xingyu Chen",
+      "Yue Chen",
+      "Huachen Gao",
+      "Baorui Ma",
+      "Andreas Geiger",
+      "Anpei Chen"
+    ],
+    "published_date": "2026-12-07T18:59:47Z",
+    "updated_date": "2026-12-07T18:59:47Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction show comparable quality to the full-attention recurrent baseline (DVLT) with 4.7x less computation, or a 37.8% higher mean task score at comparable compute. Runtime profiling at 1,000 views across five presets shows approximately 3x-12x speedups. These results position compact working memory as a practical interface for efficient iterative spatial reasoning.",
+    "url": "https://arxiv.org/abs/2612.11715v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11715v1",
+    "relevance_score": 0.721,
+    "processed_date": "2026-12-08",
+    "summary": "Addressing critical demands in Artificial Intelligence, this research investigates looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. These results position compact working memory as a practical interface for efficient iterative spatial reasoning. Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count.",
+    "key_concepts": [
+      "Adjusted Inference",
+      "Approximately Speedups",
+      "Attention Incurs",
+      "Capacities Recurrent",
+      "Compact Working",
+      "Comparable Compute"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+      "approach": "We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Adjusted Inference, Approximately Speedups.",
+      "results": "Not specified in the available abstract.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.11604",
+    "raw_id": "http://arxiv.org/abs/2612.11604v1",
+    "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
+    "authors": [
+      "Xuanming Cui",
+      "Shlok Kumar Mishra",
+      "Wentao Bao",
+      "Aashu Singh",
+      "Zihao Wang",
+      "Xiangjun Fan",
+      "Jun Xiao",
+      "Ser-Nam Lim",
+      "Jianpeng Cheng"
+    ],
+    "published_date": "2026-12-07T18:10:42Z",
+    "updated_date": "2026-12-07T18:10:42Z",
+    "categories": [
+      "cs.AI"
+    ],
+    "abstract": "Recent Universal Multimodal Embedding (UME) models have extended representation learning to diverse, instruction-following retrieval tasks. However, existing models still behave like specialists: they rely on a fixed instruction per task and perform well on certain benchmarks and instructions while lagging on others. We introduce AnyContrast, a general-purpose Mixture-of-Experts (MoE) embedder that, following the instruction of each task, unifies bi-encoder retrieval and Jev-style decision making (choosing among options listed in the prompt). Since tasks vary widely in label structure and in-batch false-negative rates, a single loss with uniform negative sampling is poorly suited to unified training; our task-dependent contrastive learning adapts both the loss and the negative sampling to each task's label structure. Trained on only 38M samples, AnyContrast achieves state-of-the-art or competitive results across a broad suite of benchmarks, including multimodal and text retrieval (MMEB-V2, MMEB-V3, MTEB, MVEB, RTEB, MRMR), world-model, vision-language-action (VLA) and fine-grained visual tasks (such as object-intervention, robot-episode and masklet retrieval), and Jev-style decision making (JEVBench, MMLU-Pro, MMMU-Pro).",
+    "url": "https://arxiv.org/abs/2612.11604v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11604v1",
+    "relevance_score": 0.721,
+    "processed_date": "2026-12-08",
+    "summary": "However, existing models still behave like specialists: they rely on a fixed instruction per task and perform well on certain benchmarks and instructions while lagging on others. We introduce AnyContrast, a general-purpose Mixture-of-Experts (MoE) embedder that, following the instruction of each task, unifies bi-encoder retrieval and Jev-style decision making (choosing among options listed in the prompt). Trained on only 38M samples, AnyContrast achieves state-of-the-art or competitive results across a broad suite of benchmarks, including multimodal and text retrieval (MMEB-V2, MMEB-V3, MTEB, MVEB, RTEB, MRMR), world-model, vision-language-action (VLA) and fine-grained visual tasks (such as object-intervention, robot-episode and masklet retrieval), and Jev-style decision making (JEVBench, MMLU-Pro, MMMU-Pro).",
+    "key_concepts": [
+      "Representation Learning",
+      "Anycontrast Achieves",
+      "Behave Like",
+      "Bi-encoder Retrieval Jev-style",
+      "Broad Suite",
+      "Choosing Options"
+    ],
+    "insights": {
+      "problem": "However, existing models still behave like specialists: they rely on a fixed instruction per task and perform well on certain benchmarks and instructions while lagging on others.",
+      "approach": "We introduce AnyContrast, a general-purpose Mixture-of-Experts (MoE) embedder that, following the instruction of each task, unifies bi-encoder retrieval and Jev-style decision making (choosing among options listed in the prompt).",
+      "key_innovation": "Formulates an integrated mechanism leveraging Representation Learning, Anycontrast Achieves.",
+      "results": "Trained on only 38M samples, AnyContrast achieves state-of-the-art or competitive results across a broad suite of benchmarks, including multimodal and text retrieval (MMEB-V2, MMEB-V3, MTEB, MVEB, RTEB, MRMR), world-model, vision-language-action (VLA) and fine-grained visual tasks (such as object-intervention, robot-episode and masklet retrieval), and Jev-style decision making (JEVBench, MMLU-Pro, MMMU-Pro).",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.11631",
+    "raw_id": "http://arxiv.org/abs/2612.11631v1",
+    "title": "Who Decides What a Care Robot Does? Healthcare Professionals' Perspectives on Delegating Care to Robots in Aging in Place",
+    "authors": [
+      "Neil Fernandes",
+      "Thomas M. Kwok",
+      "Hisham Khalil",
+      "Ellie Luo",
+      "Siméon Capy",
+      "Eiichi Yoshida",
+      "Yue Hu"
+    ],
+    "published_date": "2026-12-07T18:27:51Z",
+    "updated_date": "2026-12-07T18:27:51Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Using robots to support aging in place raises questions about which care tasks to delegate and who should control the robot during patient assistance. This paper examines these questions through perspectives from robotics research and industry. We also report findings from an exploratory questionnaire involving 22 healthcare professionals who work with older adults. Participants were more comfortable with robotic assistance when direct patient interaction was absent and expressed reservations about fully autonomous assistance in patient-facing care. They preferred a semi-autonomous robot that could pursue operator-defined goals while retaining human oversight. Drawing on these findings, we discuss broader questions surrounding autonomy and caregiving delegation in the development and deployment of care robots, and propose future directions for making the conditions of delegation explicit.",
+    "url": "https://arxiv.org/abs/2612.11631v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11631v1",
+    "relevance_score": 0.686,
+    "processed_date": "2026-12-08",
+    "summary": "Addressing critical demands in Robotics, this research investigates using robots to support aging in place raises questions about which care tasks to delegate and who should control the robot during patient assistance. This paper examines these questions through perspectives from robotics research and industry. We also report findings from an exploratory questionnaire involving 22 healthcare professionals who work with older adults. Drawing on these findings, we discuss broader questions surrounding autonomy and caregiving delegation in the development and deployment of care robots, and propose future directions for making the conditions of delegation explicit. Using robots to support aging in place raises questions about which care tasks to delegate and who should control the robot during patient assistance.",
+    "key_concepts": [
+      "Absent Expressed",
+      "Adults Participants",
+      "Aging Place",
+      "Assistance Direct",
+      "Assistance Patient-facing",
+      "Autonomous Assistance"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+      "approach": "This paper examines these questions through perspectives from robotics research and industry.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Absent Expressed, Adults Participants.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.11664",
+    "raw_id": "http://arxiv.org/abs/2612.11664v1",
+    "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+    "authors": [
+      "Jayanth Shreekumar",
+      "Sabine Brunswicker"
+    ],
+    "published_date": "2026-12-07T18:46:18Z",
+    "updated_date": "2026-12-07T18:46:18Z",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in system dynamics as they do not explicitly capture the causal relationships among system variables that govern the underlying nonlinear physical mechanisms. To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly detection that combines a variational autoencoder with a state-space structural causal model (SCM) that encodes the functional relationship of the system's physics. Physical priors constrain latent-state dependencies, while learned nonlinear mechanisms capture unknown causal interactions and temporal evolution. A structure-aware gated propagation mechanism enables context-only reconstruction for anomaly scoring and missing-measurement recovery. \\model also supports counterfactual ``what-if'' analyses for human-in-the-loop diagnosis. We evaluate PIC-VAE on real-world heavy-lift drone telemetry and the DAMADICS industrial actuator benchmark. On the drone data, we obtain lower nominal prediction errors than a fine-tuned Moirai transformer baseline. Ablations show that gated state propagation helps sustain anomaly detection under persistent corruption. On DAMADICS, we adapt the graph and retrain \\model to detect annotated real-world actuator faults. These results demonstrate that the PIC-VAE framework's potential to integrate physical causal knowledge with deep generative learning for robust anomaly detection across complex cyber-physical systems.",
+    "url": "https://arxiv.org/abs/2612.11664v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11664v1",
+    "relevance_score": 0.666,
+    "processed_date": "2026-12-08",
+    "summary": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly detection that combines a variational autoencoder with a state-space structural causal model (SCM) that encodes the functional relationship of the system's physics. These results demonstrate that the PIC-VAE framework's potential to integrate physical causal knowledge with deep generative learning for robust anomaly detection across complex cyber-physical systems. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in system dynamics as they do not explicitly capture the causal relationships among system variables that govern the underlying nonlinear physical mechanisms.",
+    "key_concepts": [
+      "Anomaly Detection",
+      "Variational Autoencoder",
+      "Analyses Human-in-the-loop",
+      "Annotated Real-world",
+      "Anomalies Expected",
+      "Detection Complex"
+    ],
+    "insights": {
+      "problem": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge.",
+      "approach": "To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly detection that combines a variational autoencoder with a state-space structural causal model (SCM) that encodes the functional relationship of the system's physics.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Anomaly Detection, Variational Autoencoder.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
   }
 ]
