@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "total_papers": 60,
+  "total_papers": 70,
   "papers": [
     {
       "arxiv_id": "2612.02385",
@@ -2958,6 +2958,423 @@
         "limitations": "Not specified in the available abstract."
       },
       "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.13513",
+      "raw_id": "http://arxiv.org/abs/2612.13513v1",
+      "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
+      "authors": [
+        "Akash Karthikeyan",
+        "Tianwei Ni",
+        "Pierre-Luc Bacon"
+      ],
+      "published_date": "2026-12-08T17:04:37Z",
+      "updated_date": "2026-12-08T17:04:37Z",
+      "categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "abstract": "Behavioral foundation models (BFMs) learn general-purpose policies and successor features from reward-free offline data, enabling agents to retrieve a policy for a given reward function without additional learning or planning. However, this policy can fail when test-time dynamics differ from those seen during pretraining. Memory-based approaches address this mismatch through in-context learning without updating model parameters. We study reward-free continual training for adaptation to unseen dynamics within a limited online interaction budget. We introduce AdaBFM, which frames pretraining as learning an adaptive prior distribution over test-time dynamics. At test time, it adapts this prior through continual fine-tuning on reward-free online experience. The zero-shot policy is conditioned on causal memory and a belief over successor ensemble members, allowing it to adapt as evidence accumulates, while predicted reductions in successor-belief entropy guide the collection of task-compatible experience for continual training. We evaluate AdaBFM across 38 navigation, locomotion, and manipulation configurations under unseen dynamics, including humanoid motion tracking and continually changing PointMaze dynamics. AdaBFM or its variant without explicit context learning achieves the highest mean performance in 28/38 configurations in the zero-shot setting and 30/38 after reward-free continual training.",
+      "url": "https://arxiv.org/abs/2612.13513v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13513v1",
+      "relevance_score": 0.855,
+      "processed_date": "2026-12-09",
+      "summary": "However, this policy can fail when test-time dynamics differ from those seen during pretraining. We introduce AdaBFM, which frames pretraining as learning an adaptive prior distribution over test-time dynamics. Memory-based approaches address this mismatch through in-context learning without updating model parameters. AdaBFM or its variant without explicit context learning achieves the highest mean performance in 28/38 configurations in the zero-shot setting and 30/38 after reward-free continual training. Behavioral foundation models (BFMs) learn general-purpose policies and successor features from reward-free offline data, enabling agents to retrieve a policy for a given reward function without additional learning or planning. We study reward-free continual training for adaptation to unseen dynamics within a limited online interaction budget.",
+      "key_concepts": [
+        "Zero-shot",
+        "Manipulation",
+        "Accumulates Predicted",
+        "Achieves Highest",
+        "Adabfm Frames",
+        "Adabfm Navigation"
+      ],
+      "insights": {
+        "problem": "However, this policy can fail when test-time dynamics differ from those seen during pretraining.",
+        "approach": "We introduce AdaBFM, which frames pretraining as learning an adaptive prior distribution over test-time dynamics.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Manipulation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.13611",
+      "raw_id": "http://arxiv.org/abs/2612.13611v1",
+      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+      "authors": [
+        "Zijing Hu",
+        "Fengda Zhang",
+        "Kesen Zhao",
+        "Jiachun Pan",
+        "Mingze Zhou",
+        "Weijia Wu",
+        "Kun Kuang"
+      ],
+      "published_date": "2026-12-08T18:02:58Z",
+      "updated_date": "2026-12-08T18:02:58Z",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "abstract": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/",
+      "url": "https://arxiv.org/abs/2612.13611v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13611v1",
+      "relevance_score": 0.794,
+      "processed_date": "2026-12-09",
+      "summary": "However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. The project page of this work is available at https://hu-zijing.github.io/VAGA/ Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress.",
+      "key_concepts": [
+        "Accuracy Subtask",
+        "Action Event",
+        "Action Generation",
+        "Action-grounded Subtask",
+        "Address Issue",
+        "Aggregating Action"
+      ],
+      "insights": {
+        "problem": "However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation.",
+        "approach": "To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA).",
+        "key_innovation": "Formulates an integrated mechanism leveraging Accuracy Subtask, Action Event.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.13610",
+      "raw_id": "http://arxiv.org/abs/2612.13610v1",
+      "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification",
+      "authors": [
+        "Etienne Le Naour",
+        "Tahar Nabil",
+        "Nicolas Vautier"
+      ],
+      "published_date": "2026-12-08T18:02:52Z",
+      "updated_date": "2026-12-08T18:02:52Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, including imputing missing observations and extracting representations for downstream applications. This report presents TS-ICL v2, the second generation of TS-ICL, a time-indexed In-Context Learning encoder--regressor Transformer (39M parameters) that unifies forecasting and imputation as timestamp-aligned regression, while also learning general-purpose representations for time series classification.TS-ICL v2 introduces a simplified channel-independent encoder, a regressor that attends both along time and across variates in every layer, and a substantially larger training budget on a richer synthetic prior featuring a new causal covariate generator. Empirically, (i) TS-ICL v2 delivers strong zero-shot forecasting performance across multiple forecasting benchmarks. Notably, it remains robust to missing observations and irrelevant covariates at inference time, making it particularly suitable for real-world forecasting scenarios. (ii) It also establishes a new state of the art in zero-shot imputation. (iii) Finally, its frozen representations, combined with random convolutions and a ridge classifier, achieve the best mean rank on the UCR archive, significantly outperforming HIVE-COTE 2 at a fraction of its computational cost.",
+      "url": "https://arxiv.org/abs/2612.13610v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13610v1",
+      "relevance_score": 0.74,
+      "processed_date": "2026-12-09",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, including imputing missing observations and extracting representations for downstream applications. This report presents TS-ICL v2, the second generation of TS-ICL, a time-indexed In-Context Learning encoder--regressor Transformer (39M parameters) that unifies forecasting and imputation as timestamp-aligned regression, while also learning general-purpose representations for time series classification.TS-ICL v2 introduces a simplified channel-independent encoder, a regressor that attends both along time and across variates in every layer, and a substantially larger training budget on a richer synthetic prior featuring a new causal covariate generator. Empirically, (i) TS-ICL v2 delivers strong zero-shot forecasting performance across multiple forecasting benchmarks. (iii) Finally, its frozen representations, combined with random convolutions and a ridge classifier, achieve the best mean rank on the UCR archive, significantly outperforming HIVE-COTE 2 at a fraction of its computational cost.",
+      "key_concepts": [
+        "Foundation Model",
+        "Zero-shot",
+        "Time Series",
+        "Achieve Best",
+        "Applications Report",
+        "Archive Significantly"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "This report presents TS-ICL v2, the second generation of TS-ICL, a time-indexed In-Context Learning encoder--regressor Transformer (39M parameters) that unifies forecasting and imputation as timestamp-aligned regression, while also learning general-purpose representations for time series classification.TS-ICL v2 introduces a simplified channel-independent encoder, a regressor that attends both along time and across variates in every layer, and a substantially larger training budget on a richer synthetic prior featuring a new causal covariate generator.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Foundation Model, Zero-shot.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "(iii) Finally, its frozen representations, combined with random convolutions and a ridge classifier, achieve the best mean rank on the UCR archive, significantly outperforming HIVE-COTE 2 at a fraction of its computational cost."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.13645",
+      "raw_id": "http://arxiv.org/abs/2612.13645v1",
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "authors": [
+        "Sweta Jena",
+        "Shruthi Muthukumar",
+        "Adithya Casichetty Addepalli",
+        "Likhit Bhogadi",
+        "Ronit Jalihal",
+        "Hemang Jain",
+        "Ponnurangam Kumaraguru"
+      ],
+      "published_date": "2026-12-08T18:28:55Z",
+      "updated_date": "2026-12-08T18:28:55Z",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "abstract": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept \"fast\". Our work establishes the effectiveness of SAE-based weight-space steering framework for VLA models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. Code: https://github.com/sweta-98/RSAI_VLA_interp",
+      "url": "https://arxiv.org/abs/2612.13645v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13645v1",
+      "relevance_score": 0.726,
+      "processed_date": "2026-12-09",
+      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. Code: https://github.com/sweta-98/RSAI_VLA_interp We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept \"fast\".",
+      "key_concepts": [
+        "Action Vla",
+        "Actions Interpretability",
+        "Activations Disentangling",
+        "Address Challenges",
+        "Amplify Target",
+        "Asymmetries Concept Controllability"
+      ],
+      "insights": {
+        "problem": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures.",
+        "approach": "Furthermore, the scarcity of robotics data constrains conventional interpretability methods.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Action Vla, Actions Interpretability.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.13552",
+      "raw_id": "http://arxiv.org/abs/2612.13552v1",
+      "title": "Training Language Models to Orchestrate Their Own Exploration",
+      "authors": [
+        "Ian Wu",
+        "Yuxiao Qu",
+        "Amrith Setlur",
+        "Shilun Li",
+        "Xuandi Ren",
+        "Satyaki Chakraborty",
+        "Venkatesan Guruswami",
+        "Aviral Kumar"
+      ],
+      "published_date": "2026-12-08T17:24:48Z",
+      "updated_date": "2026-12-08T17:24:48Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining approaches already pursued earlier in the same CoT, rather than exploring new directions. We call this phenomenon exploration contraction. Multi-agent orchestration offers a promising way to sustain further exploration: an orchestrator explicitly reasons about which directions to explore, while separate agents execute these directions in parallel. However, we find that existing LLMs struggle to orchestrate exploration effectively. They often spend substantial compute solving problems themselves, propose redundant directions, and terminate exploration prematurely, and these pathologies do not reduce as we scale model size. Consequently, multi-agent orchestration with existing LLMs yields only minor improvements over simple CoTs. To address this, we introduce LOrE (Learning to Orchestrate Exploration), a two-stage procedure for training an orchestrator LLM to coordinate multi-agent exploration. We first midtrain the model on synthetic rollouts designed to instill effective orchestration behaviors. We then optimize the orchestrator via multi-turn RL, combining downstream task rewards with an exploration bonus. Our 9B and 27B orchestrators trained with LOrE sustain broader exploration and continue improving performance as test-time compute scales beyond 1M tokens on research-level benchmarks in computer science, mathematics, and the natural sciences.",
+      "url": "https://arxiv.org/abs/2612.13552v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13552v1",
+      "relevance_score": 0.72,
+      "processed_date": "2026-12-09",
+      "summary": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. To address this, we introduce LOrE (Learning to Orchestrate Exploration), a two-stage procedure for training an orchestrator LLM to coordinate multi-agent exploration. We call this phenomenon exploration contraction. Our 9B and 27B orchestrators trained with LOrE sustain broader exploration and continue improving performance as test-time compute scales beyond 1M tokens on research-level benchmarks in computer science, mathematics, and the natural sciences. However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining approaches already pursued earlier in the same CoT, rather than exploring new directions.",
+      "key_concepts": [
+        "Multi-agent Orchestration",
+        "Orchestrate Exploration",
+        "Spent Developing",
+        "Struggle Orchestrate",
+        "Substantial Compute",
+        "Sustain Exploration"
+      ],
+      "insights": {
+        "problem": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning.",
+        "approach": "To address this, we introduce LOrE (Learning to Orchestrate Exploration), a two-stage procedure for training an orchestrator LLM to coordinate multi-agent exploration.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Multi-agent Orchestration, Orchestrate Exploration.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.13518",
+      "raw_id": "http://arxiv.org/abs/2612.13518v1",
+      "title": "OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams",
+      "authors": [
+        "Jianxin Zhao",
+        "Mohammad Khoshkdahan",
+        "Jiawen Meng",
+        "Lei Wan",
+        "Jon Crowcroft",
+        "Alexey Vinel"
+      ],
+      "published_date": "2026-12-08T17:07:31Z",
+      "updated_date": "2026-12-08T17:07:31Z",
+      "categories": [
+        "cs.LG",
+        "cs.DC",
+        "cs.RO"
+      ],
+      "abstract": "Vision-language models are becoming the reasoning core of autonomous driving, e.g., in trajectory planning programs. However, serving these VLM programs efficiently on a vehicle in real time is challenging. Unlike a traditional batch-oriented model serving scenario, a driving program handles a continuous stream of camera frames, each potentially affecting the vehicle's immediate actions. This adds strict latency requirements and makes frame dropping or batching strategies inadequate. Though there is already work on optimizing specific VLM models, the heterogeneity of different driving programs means hand-written optimizations for one program are not applicable across all. Moreover, optimizing the inference latency of VLM involves many interacting techniques and configurations, making it challenging to find good optimizations without careful analysis and search. Thus we present the OverDrive system. It describes each driving program in a common language and derives from it which work every frame must do. Offline, OverDrive uses this structure to search for a faster implementation that stays faithful to the original. Online, it produces a schedule that keeps the vehicle's trajectory fresh. OverDrive achieves single-frame speedups of 1.5-1.9x on four driving programs, and 1.20x over expert optimization on another. Compared to a standard autotuner, OverDrive finds an optimized program that runs 1.41x faster. It also raises the fraction of time the vehicle holds a fresh enough trajectory from at most 3% to 49-63%.",
+      "url": "https://arxiv.org/abs/2612.13518v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13518v1",
+      "relevance_score": 0.72,
+      "processed_date": "2026-12-09",
+      "summary": "However, serving these VLM programs efficiently on a vehicle in real time is challenging. Thus we present the OverDrive system. Unlike a traditional batch-oriented model serving scenario, a driving program handles a continuous stream of camera frames, each potentially affecting the vehicle's immediate actions. It also raises the fraction of time the vehicle holds a fresh enough trajectory from at most 3% to 49-63%. Vision-language models are becoming the reasoning core of autonomous driving, e.g., in trajectory planning programs. This adds strict latency requirements and makes frame dropping or batching strategies inadequate. Though there is already work on optimizing specific VLM models, the heterogeneity of different driving programs means hand-written optimizations for one program are not applicable across all.",
+      "key_concepts": [
+        "Trajectory Planning",
+        "Driving Program",
+        "Achieves Single-frame",
+        "Actions Adds",
+        "Adds Strict",
+        "Affecting Vehicle"
+      ],
+      "insights": {
+        "problem": "However, serving these VLM programs efficiently on a vehicle in real time is challenging.",
+        "approach": "Thus we present the OverDrive system.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Trajectory Planning, Driving Program.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. Low-power edge AI devices, embedded IoT sensor networks, and distributed on-device inference. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.13673",
+      "raw_id": "http://arxiv.org/abs/2612.13673v1",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "authors": [
+        "Laurentiu-Georgian Vasilescu",
+        "Ritvik Gupta",
+        "Pavlos Andreadis"
+      ],
+      "published_date": "2026-12-08T18:53:15Z",
+      "updated_date": "2026-12-08T18:53:15Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask what recorded outcomes alone can establish about such a judge, using one simple test: given a theory-grounded rubric, do an LLM judge's reply-level and trajectory-level scores predict the final decision, at each stage of the interaction? In negotiation, under a strong reasoning judge, our rubric's scores cut held-out prediction error by 39.3% in the final quartile of the interaction. A generic natural-language-generation quality rubric, scored by the same judge, cuts it by 4.3%, and adds nothing beyond explicitly stated agreements and refusals, where ours still does. The behaviors our rubric scores predict success early in the interaction and failure late, an effect that whole-conversation scoring averages away. Human raters applying the same rubric agree with a lower-cost judge as closely as they agree with each other, and their scores predict the decisions comparably. With only the rubric swapped, the instrument transfers to persuasion for charitable donation, where the outcome is a human's decision to donate, cutting prediction error by 27.0% in the final quartile while the generic rubric under that same judge does no better than the base rate. The instrument gives developers behavior-level feedback and researchers a measure of how an agent's behavior relates to the decisions people make.",
+      "url": "https://arxiv.org/abs/2612.13673v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13673v1",
+      "relevance_score": 0.714,
+      "processed_date": "2026-12-09",
+      "summary": "Addressing critical demands in Natural Language Processing, this research investigates ai systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. The instrument gives developers behavior-level feedback and researchers a measure of how an agent's behavior relates to the decisions people make.",
+      "key_concepts": [
+        "Large Language Model",
+        "Error Final",
+        "Final Quartile",
+        "Prediction Error",
+        "Rubric Scores",
+        "Strong Reasoning"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+        "approach": "Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Error Final.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.13565",
+      "raw_id": "http://arxiv.org/abs/2612.13565v1",
+      "title": "WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization",
+      "authors": [
+        "Ravi Kiran Chikkala",
+        "Jemsungba Walling",
+        "Lennart Keller",
+        "Goran Glavaš"
+      ],
+      "published_date": "2026-12-08T17:33:00Z",
+      "updated_date": "2026-12-08T17:33:00Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilitating machine translation for under-resourced Indian languages. Specifically, we participate in the unconstrained track, which permits fine-tuning of pretrained models. Within this setting, we evaluate open-source decoder-only large language models (LLMs) using zero-shot and few-shot prompting, as well as LoRA-based fine-tuning approaches. Our submitted systems are based on Sarvam-30B and Gemma-3-12B, fine-tuned jointly across 12 translation directions using native scripts. Our team, WüNLP, secured first place in the unconstrained track, achieving the best performance across all 12 translation directions. The code for our experiments is publicly available at https://github.com/formallinguist/Icon_2026.",
+      "url": "https://arxiv.org/abs/2612.13565v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13565v1",
+      "relevance_score": 0.7,
+      "processed_date": "2026-12-09",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates we present our submission to the coild-indic-mt 2026 shared task, which focuses on direct translation across six pairs of indian languages, facilitating machine translation for under-resourced indian languages. We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilitating machine translation for under-resourced Indian languages. Within this setting, we evaluate open-source decoder-only large language models (LLMs) using zero-shot and few-shot prompting, as well as LoRA-based fine-tuning approaches. The code for our experiments is publicly available at https://github.com/formallinguist/Icon_2026. Specifically, we participate in the unconstrained track, which permits fine-tuning of pretrained models.",
+      "key_concepts": [
+        "Zero-shot",
+        "Achieving Best",
+        "Approaches Submitted",
+        "Available Https",
+        "Coild-indic-mt Shared",
+        "Decoder-only Large Language"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilitating machine translation for under-resourced Indian languages.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Achieving Best.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.13675",
+      "raw_id": "http://arxiv.org/abs/2612.13675v1",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "authors": [
+        "Yaoyin Zhang",
+        "Chongjun Tu",
+        "Zhibo Wang",
+        "Wei Cheng",
+        "Shuang Li",
+        "Difan Zou",
+        "Gang Yu"
+      ],
+      "published_date": "2026-12-08T18:54:25Z",
+      "updated_date": "2026-12-08T18:54:25Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
+      "url": "https://arxiv.org/abs/2612.13675v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13675v1",
+      "relevance_score": 0.692,
+      "processed_date": "2026-12-09",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates as agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (rl) of such agents. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost. As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents.",
+      "key_concepts": [
+        "World Model",
+        "Reinforcement Learning",
+        "Foundation Model",
+        "Auxiliary Prediction",
+        "Form Auxiliary",
+        "Percentage Points"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents.",
+        "key_innovation": "Formulates an integrated mechanism leveraging World Model, Reinforcement Learning.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.13597",
+      "raw_id": "http://arxiv.org/abs/2612.13597v1",
+      "title": "TimeH2O: A Foundation Model for Time Series Forecasting",
+      "authors": [
+        "Branden Murray",
+        "Brendan Artley",
+        "Fatih Ozturk",
+        "Laura Fink",
+        "Mark Landry",
+        "Mathias Müller",
+        "Olivier Grellier",
+        "Pascal Pfeiffer",
+        "Sri Satish Ambati"
+      ],
+      "published_date": "2026-12-08T17:57:48Z",
+      "updated_date": "2026-12-08T17:57:48Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "We present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. Each draw from this prior specifies how patterns such as trends and seasonal cycles evolve within a series and how changes in one series propagate to another. As a prior-data fitted network, TimeH2O learns to estimate future quantiles from the observed history of each series. A decoder predicts contiguous spans of withheld values, so a single training series supplies prediction targets at several forecast origins and lead times. A separately trained adapter lets TimeH2O use covariates known over the forecast horizon. As of October 2026, TimeH2O-v1 ranks first on the official fev-bench leaderboard, with a skill score of 50.83% and a win rate of 91.9%. A synthetic-only variant reaches 49.79% skill. On GIFT-Eval, TimeH2O-v1 achieves the lowest relative MASE (0.654) and CRPS (0.441) among zero-shot foundation models.",
+      "url": "https://arxiv.org/abs/2612.13597v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13597v1",
+      "relevance_score": 0.691,
+      "processed_date": "2026-12-09",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates we present timeh2o, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. We present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. As a prior-data fitted network, TimeH2O learns to estimate future quantiles from the observed history of each series. On GIFT-Eval, TimeH2O-v1 achieves the lowest relative MASE (0.654) and CRPS (0.441) among zero-shot foundation models. Each draw from this prior specifies how patterns such as trends and seasonal cycles evolve within a series and how changes in one series propagate to another.",
+      "key_concepts": [
+        "Foundation Model",
+        "Zero-shot",
+        "Achieves Lowest",
+        "Adapter Lets",
+        "Changes Series",
+        "Contiguous Spans"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Foundation Model, Zero-shot.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
     }
   ]
 }

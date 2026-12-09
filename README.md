@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[08 December 2026 Report](reports/2026/12/08/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[09 December 2026 Report](reports/2026/12/09/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/08/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/09/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/08/infographic.png)](reports/2026/12/08/infographic.png)
+[![Daily Infographic](reports/2026/12/09/infographic.png)](reports/2026/12/09/infographic.png)
 
 ---
 
@@ -25,10 +25,10 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `4` |
-| **Machine Learning (ML)** | `3` |
-| **Robotics** | `5` |
-| **IoT & Edge AI** | `0` |
+| **Artificial Intelligence (AI)** | `5` |
+| **Machine Learning (ML)** | `9` |
+| **Robotics** | `4` |
+| **IoT & Edge AI** | `1` |
 
 ---
 
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time...** | `Robotics` | `0.67` | [arXiv](https://arxiv.org/abs/2612.11664v1) |
-| 2 | **Who Decides What a Care Robot Does? Healthcare Professionals' Perspectiv...** | `Robotics` | `0.69` | [arXiv](https://arxiv.org/abs/2612.11631v1) |
-| 3 | **AnyContrast: Representing Anything with General-Purpose Contrastive Supe...** | `Artificial Intelligence` | `0.72` | [arXiv](https://arxiv.org/abs/2612.11604v1) |
-| 4 | **LoopViM: Looped Visual Memory Transformer** | `Artificial Intelligence` | `0.72` | [arXiv](https://arxiv.org/abs/2612.11715v1) |
-| 5 | **SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation** | `Robotics` | `0.73` | [arXiv](https://arxiv.org/abs/2612.11628v1) |
+| 1 | **TimeH2O: A Foundation Model for Time Series Forecasting** | `Machine Learning` | `0.69` | [arXiv](https://arxiv.org/abs/2612.13597v1) |
+| 2 | **OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents** | `Machine Learning` | `0.69` | [arXiv](https://arxiv.org/abs/2612.13675v1) |
+| 3 | **WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Tra...** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.13565v1) |
+| 4 | **Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process...** | `Natural Language Processing` | `0.71` | [arXiv](https://arxiv.org/abs/2612.13673v1) |
+| 5 | **OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on...** | `Artificial Intelligence` | `0.72` | [arXiv](https://arxiv.org/abs/2612.13518v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `588`
-- **Total Operational Runs**: `71 days`
+- **Total Papers Analyzed**: `598`
+- **Total Operational Runs**: `72 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
