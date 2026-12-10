@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[09 December 2026 Report](reports/2026/12/09/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[10 December 2026 Report](reports/2026/12/10/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/09/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/10/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/09/infographic.png)](reports/2026/12/09/infographic.png)
+[![Daily Infographic](reports/2026/12/10/infographic.png)](reports/2026/12/10/infographic.png)
 
 ---
 
@@ -25,8 +25,8 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `5` |
-| **Machine Learning (ML)** | `9` |
+| **Artificial Intelligence (AI)** | `6` |
+| **Machine Learning (ML)** | `5` |
 | **Robotics** | `4` |
 | **IoT & Edge AI** | `1` |
 
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **TimeH2O: A Foundation Model for Time Series Forecasting** | `Machine Learning` | `0.69` | [arXiv](https://arxiv.org/abs/2612.13597v1) |
-| 2 | **OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents** | `Machine Learning` | `0.69` | [arXiv](https://arxiv.org/abs/2612.13675v1) |
-| 3 | **WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Tra...** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.13565v1) |
-| 4 | **Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process...** | `Natural Language Processing` | `0.71` | [arXiv](https://arxiv.org/abs/2612.13673v1) |
-| 5 | **OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on...** | `Artificial Intelligence` | `0.72` | [arXiv](https://arxiv.org/abs/2612.13518v1) |
+| 1 | **Efficient Real-World RL Post-Training in OOD Environments** | `Machine Learning` | `0.72` | [arXiv](https://arxiv.org/abs/2612.15351v1) |
+| 2 | **cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents** | `Artificial Intelligence` | `0.74` | [arXiv](https://arxiv.org/abs/2612.15388v1) |
+| 3 | **From Predicting to Deciding:A Causal Agentic Framework for Conversationa...** | `Artificial Intelligence` | `0.74` | [arXiv](https://arxiv.org/abs/2612.15411v1) |
+| 4 | **Learning to Share, Not to Reason: What Recursive Collective Intelligence...** | `Artificial Intelligence` | `0.75` | [arXiv](https://arxiv.org/abs/2612.15369v1) |
+| 5 | **PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Mode...** | `IoT & Edge AI` | `0.75` | [arXiv](https://arxiv.org/abs/2612.15360v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `598`
-- **Total Operational Runs**: `72 days`
+- **Total Papers Analyzed**: `608`
+- **Total Operational Runs**: `73 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 

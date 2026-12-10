@@ -25833,5 +25833,431 @@
       "limitations": "Not specified in the available abstract."
     },
     "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.15470",
+    "raw_id": "http://arxiv.org/abs/2612.15470v1",
+    "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+    "authors": [
+      "Xvyuan Liu",
+      "Honglin Zhang",
+      "Zhiheng Zheng",
+      "Zhaolu Wang",
+      "Zhuohang Li",
+      "Jingbo Xu",
+      "Yuwei Du",
+      "Jianjie Fang",
+      "Xin Zhang",
+      "Rongze Tang",
+      "Wentao Jiang",
+      "Zinuo Zhang",
+      "Changxi Wen",
+      "Xinchang Zhang",
+      "Zekai Chen",
+      "Lihong Wang",
+      "Liangwei Qin",
+      "Yiping Ma",
+      "Shuohang Zhang",
+      "Haisheng Su",
+      "Fengli Xu",
+      "Chen Gao",
+      "Wei Wu",
+      "Yong Li"
+    ],
+    "published_date": "2026-12-09T18:51:44Z",
+    "updated_date": "2026-12-09T18:51:44Z",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "abstract": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Inside a constant Markov state of live RGB views and verified physical receipts, Phycoder compiles scene understanding into executable 6-DoF motion chunks while preserving native <think>, optimized by SPARK through state-aligned credit assignment, balanced thought-action gradients, and frontier self-replay with zero demonstrations, zero 3D tools, and zero manual curricula. Trained from the Qwen3.8-27B base model across all 40 LIBERO tasks from Step 0, Phycoder surpasses PEAR at 75.0% versus 74.4% in 3.1k H100 GPU-hours, using over 10x less compute, 6.8x fewer interaction rounds, and zero context overflow. It further reaches 72.5% zero-shot on LIBERO-Plus, leading PEAR by 10.3 percentage points overall and doubling initial-state robustness to 80.0%.",
+    "url": "https://arxiv.org/abs/2612.15470v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15470v1",
+    "relevance_score": 0.844,
+    "processed_date": "2026-12-10",
+    "summary": "We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Trained from the Qwen3.8-27B base model across all 40 LIBERO tasks from Step 0, Phycoder surpasses PEAR at 75.0% versus 74.4% in 3.1k H100 GPU-hours, using over 10x less compute, 6.8x fewer interaction rounds, and zero context overflow. It further reaches 72.5% zero-shot on LIBERO-Plus, leading PEAR by 10.3 percentage points overall and doubling initial-state robustness to 80.0%.",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Zero-shot",
+      "Action Heads",
+      "Applying Single-state",
+      "Assignment Balanced",
+      "Balanced Thought-action"
+    ],
+    "insights": {
+      "problem": "We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories.",
+      "approach": "We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Zero-shot.",
+      "results": "Trained from the Qwen3.8-27B base model across all 40 LIBERO tasks from Step 0, Phycoder surpasses PEAR at 75.0% versus 74.4% in 3.1k H100 GPU-hours, using over 10x less compute, 6.8x fewer interaction rounds, and zero context overflow.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.15425",
+    "raw_id": "http://arxiv.org/abs/2612.15425v1",
+    "title": "An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection",
+    "authors": [
+      "Alaa Daoud",
+      "Hiba Alqasir",
+      "Corentin Bunel",
+      "Maxime Gueriau"
+    ],
+    "published_date": "2026-12-09T18:25:44Z",
+    "updated_date": "2026-12-09T18:25:44Z",
+    "categories": [
+      "cs.CV",
+      "cs.MA"
+    ],
+    "abstract": "Object detection is a fundamental task in computer vision, with applications in autonomous driving, surveillance, and other perception-based systems. Object detectors generate numerous bounding box proposals, necessitating filtering techniques to optimize classical metrics such as precision and recall. Traditional methods utilize Non-Maximum Suppression (NMS) to filter out the less accurate proposals, while others such as Weighted Boxes Fusion (WBF), employ static confidence-weighted averaging to fuse bounding boxes of certain similarity. This work introduces an adaptive multi-agent framework for bounding-box fusion that reformulates the fusion process as a decentralized coordination problem. Within the proposed framework, each bounding box is represented by an autonomous agent that interacts with neighbouring agents through configurable coordination mechanisms. The framework supports multiple interaction models, including decentralized weighted fusion, auction-based competition, adaptive multi-round negotiation, and incremental fusion, providing a unified environment for investigating different coordination behaviours. The framework is evaluated on the COCO validation benchmark using twenty-one heterogeneous object detector outputs and the standard COCO evaluation protocol. Experimental results show that the decentralized implementation reproduces the performance of the original WBF algorithm while enabling alternative coordination strategies with different precision-recall and computational trade-offs. Additional experiments analyse the influence of cooperation, negotiation parameters, execution time, and statistical stability through bootstrap evaluation. This work demonstrates the feasibility of applying Multi-Agent Systems to bounding-box fusion and provides a modular, reproducible experimental framework for studying decentralized coordination mechanisms in object detection.",
+    "url": "https://arxiv.org/abs/2612.15425v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15425v1",
+    "relevance_score": 0.756,
+    "processed_date": "2026-12-10",
+    "summary": "This work introduces an adaptive multi-agent framework for bounding-box fusion that reformulates the fusion process as a decentralized coordination problem. Object detectors generate numerous bounding box proposals, necessitating filtering techniques to optimize classical metrics such as precision and recall. Experimental results show that the decentralized implementation reproduces the performance of the original WBF algorithm while enabling alternative coordination strategies with different precision-recall and computational trade-offs. This work demonstrates the feasibility of applying Multi-Agent Systems to bounding-box fusion and provides a modular, reproducible experimental framework for studying decentralized coordination mechanisms in object detection. Object detection is a fundamental task in computer vision, with applications in autonomous driving, surveillance, and other perception-based systems.",
+    "key_concepts": [
+      "Bounding-box Fusion",
+      "Object Detection",
+      "Bounding Box",
+      "Coordination Mechanisms",
+      "Decentralized Coordination",
+      "Static Confidence-weighted"
+    ],
+    "insights": {
+      "problem": "This work introduces an adaptive multi-agent framework for bounding-box fusion that reformulates the fusion process as a decentralized coordination problem.",
+      "approach": "Object detectors generate numerous bounding box proposals, necessitating filtering techniques to optimize classical metrics such as precision and recall.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Bounding-box Fusion, Object Detection.",
+      "results": "Experimental results show that the decentralized implementation reproduces the performance of the original WBF algorithm while enabling alternative coordination strategies with different precision-recall and computational trade-offs.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.15420",
+    "raw_id": "http://arxiv.org/abs/2612.15420v1",
+    "title": "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics",
+    "authors": [
+      "Aurora Rossi",
+      "Rohit Menon",
+      "Petra Mutzel",
+      "Maren Bennewitz"
+    ],
+    "published_date": "2026-12-09T18:22:17Z",
+    "updated_date": "2026-12-09T18:22:17Z",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "Robots that harvest or monitor fruits must consider the visibility of the fruits and occlusions caused by leaves. Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them. We analyze how respecting these symmetries affects not only prediction consistency but also the architectural complexity. We show that, with an appropriate geometric representation, a simple per-organ linear projection followed by leaf self-attention matches the leaf-ranking performance of state-of-the-art graph neural network (GNN) architectures. Combined with a Vector Neuron (VN) encoder, the model guarantees invariant occlusion predictions and equivariant viewpoint selection under rotations about gravity. It achieves 0.942 NDCG@3 at both 0° and 90°, whereas the scene-graph model SG-DOR drops from 0.906 to 0.817. Trained only on synthetic peppers, it transfers without fine-tuning to real tomato and maize scans (0.939 and 0.833 versus 0.412 and 0.615), outperforming SG-DOR even after it is fine-tuned on these crops. In iterative viewpoint selection, starting from a single partial view, it finds a view with less than 20\\% occlusion for 96.9\\% of fruits within three choices.",
+    "url": "https://arxiv.org/abs/2612.15420v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15420v1",
+    "relevance_score": 0.756,
+    "processed_date": "2026-12-10",
+    "summary": "Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them. Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them. We analyze how respecting these symmetries affects not only prediction consistency but also the architectural complexity. In iterative viewpoint selection, starting from a single partial view, it finds a view with less than 20\\% occlusion for 96.9\\% of fruits within three choices. Robots that harvest or monitor fruits must consider the visibility of the fruits and occlusions caused by leaves. We show that, with an appropriate geometric representation, a simple per-organ linear projection followed by leaf self-attention matches the leaf-ranking performance of state-of-the-art graph neural network (GNN) architectures.",
+    "key_concepts": [
+      "Graph Neural Network",
+      "Achieves Ndcg",
+      "Affects Prediction",
+      "Analyze Respecting",
+      "Appropriate Geometric",
+      "Architectural Complexity"
+    ],
+    "insights": {
+      "problem": "Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them.",
+      "approach": "Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Graph Neural Network, Achieves Ndcg.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.15347",
+    "raw_id": "http://arxiv.org/abs/2612.15347v1",
+    "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+    "authors": [
+      "Ziyan Jiang",
+      "Yang Li",
+      "Zeyu Leo Liu",
+      "Ye Liu",
+      "Shiyu Chang",
+      "Shafiq Joty",
+      "Semih Yavuz"
+    ],
+    "published_date": "2026-12-09T17:32:16Z",
+    "updated_date": "2026-12-09T17:32:16Z",
+    "categories": [
+      "cs.AI"
+    ],
+    "abstract": "Natural-language hints can guide language-model agent training, but their usefulness depends on the agent's current policy and can change as learning progresses. A central challenge is therefore to adapt hints to the evolving agent using feedback from task outcomes. We introduce EvoHint, a framework that jointly trains an agent and a dedicated generator of reflective hints: guidance conditioned on the agent's own attempt and optimized using rewards from subsequent hint-conditioned attempts. The generator draws on a persistent memory of effective hints, adapting retrieved hints to the observed attempt. Fresh same-task agent rollouts provide outcome feedback for generator training and select effective hints for memory updates, allowing guidance to adapt as the agent learns. We evaluate EvoHint under reinforcement learning with and without on-policy self-distillation, alternating agent and generator updates so that the agent learns from generated hints while the generator adapts to the agent's evolving policy. Experiments on two agentic tasks (Search-QA and WebShop) and six mathematical reasoning benchmarks show improvements over the RLSD baseline across model scales, with gains of up to 5.6 percentage points in agentic task accuracy and up to 3.1 percentage points in average mathematical reasoning accuracy.",
+    "url": "https://arxiv.org/abs/2612.15347v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15347v1",
+    "relevance_score": 0.755,
+    "processed_date": "2026-12-10",
+    "summary": "A central challenge is therefore to adapt hints to the evolving agent using feedback from task outcomes. We introduce EvoHint, a framework that jointly trains an agent and a dedicated generator of reflective hints: guidance conditioned on the agent's own attempt and optimized using rewards from subsequent hint-conditioned attempts. Experiments on two agentic tasks (Search-QA and WebShop) and six mathematical reasoning benchmarks show improvements over the RLSD baseline across model scales, with gains of up to 5.6 percentage points in agentic task accuracy and up to 3.1 percentage points in average mathematical reasoning accuracy. Natural-language hints can guide language-model agent training, but their usefulness depends on the agent's current policy and can change as learning progresses.",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Accuracy Percentage",
+      "Adapt Agent",
+      "Adapt Hints",
+      "Adapting Retrieved",
+      "Adapts Agent"
+    ],
+    "insights": {
+      "problem": "A central challenge is therefore to adapt hints to the evolving agent using feedback from task outcomes.",
+      "approach": "We introduce EvoHint, a framework that jointly trains an agent and a dedicated generator of reflective hints: guidance conditioned on the agent's own attempt and optimized using rewards from subsequent hint-conditioned attempts.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Accuracy Percentage.",
+      "results": "Experiments on two agentic tasks (Search-QA and WebShop) and six mathematical reasoning benchmarks show improvements over the RLSD baseline across model scales, with gains of up to 5.6 percentage points in agentic task accuracy and up to 3.1 percentage points in average mathematical reasoning accuracy.",
+      "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.15479",
+    "raw_id": "http://arxiv.org/abs/2612.15479v1",
+    "title": "RobotArena\\infty 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+    "authors": [
+      "Pang-Chi Lo",
+      "Kashu Yamazaki",
+      "Yash Jangir",
+      "Brian Yang",
+      "Yidi Zhang",
+      "Katerina Fragkiadaki"
+    ],
+    "published_date": "2026-12-09T18:55:23Z",
+    "updated_date": "2026-12-09T18:55:23Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena\\infty 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena\\infty 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. RobotArena\\infty 360 further introduces agentic scoring: rather than using foundation models to evaluate rollout videos directly, we harness a coding agent to translate natural-language tasks into deterministic programs over simulator state. These programs decompose tasks into interpretable physical milestones and measure both binary success and continuous progress without model inference at evaluation time. We instantiate 20 environments from DROID and benchmark six state-of-the-art policies spanning diverse architectures. Our experiments uncover substantial performance differences obscured by binary success alone and show that agent-generated evaluators align more closely with human judgment than VLM-based scoring does. We also pinpoint key sources of simulation-evaluation mismatch, including shadows, controller dynamics, and inference latency. Together, RobotArena\\infty 360 turns existing robot datasets into programmable evaluation platforms even under limited camera views or lack of complete environment or object scans, while substantially reducing human effort and cost.",
+    "url": "https://arxiv.org/abs/2612.15479v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15479v1",
+    "relevance_score": 0.753,
+    "processed_date": "2026-12-10",
+    "summary": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena\\infty 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena\\infty 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. Together, RobotArena\\infty 360 turns existing robot datasets into programmable evaluation platforms even under limited camera views or lack of complete environment or object scans, while substantially reducing human effort and cost.",
+    "key_concepts": [
+      "Manipulation",
+      "Binary Success",
+      "Robot Policies",
+      "Robotarena Infty",
+      "State Programs",
+      "Substantially Reducing"
+    ],
+    "insights": {
+      "problem": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators.",
+      "approach": "We introduce RobotArena\\infty 360, a framework for scalable, simulation-native evaluation of robot policies.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Binary Success.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.15360",
+    "raw_id": "http://arxiv.org/abs/2612.15360v1",
+    "title": "PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data",
+    "authors": [
+      "Juan Esteban Vargas",
+      "Adam Piaseczny",
+      "Seohyun Lee",
+      "Mehdi Karbalayghareh",
+      "Jiangshan Wang",
+      "Andrew D. Balmos",
+      "Amit Kumar Barui",
+      "Aaron C. Ault",
+      "Lia A. Stanciu",
+      "Mohit S. Verma",
+      "David J. Love",
+      "James V. Krogmeier",
+      "Christopher G. Brinton"
+    ],
+    "published_date": "2026-12-09T17:41:55Z",
+    "updated_date": "2026-12-09T17:41:55Z",
+    "categories": [
+      "cs.LG"
+    ],
+    "abstract": "Crop-disease early warning requires predicting infection before symptoms are definitive from asynchronous, heterogeneous agricultural Internet of Things (IoT) observations. Existing approaches often analyze sensing modalities separately, limiting their ability to capture persistent field conditions and uncertain infection timing. We present PRESAGE, a multimodal agricultural IoT framework that predicts the timing of future infection events and connects its warnings to interpretable crop health evidence. PRESAGE combines a hierarchical hidden semi Markov model (HDP-HSMM), that identifies recurring field conditions and their duration, with a long-context transformer backbone that learns how these conditions evolve alongside observations. We further introduce a trajectory matcher that identifies recurrent state and risk patterns, with separate language adapters translating matched signatures into evidence based scouting and confirmation recommendations. Evaluation on paired infection-enabled and disabled crop simulations shows improved prediction over structured-input and frozen-backbone baselines. Our adapted model achieves average precision (AP) of 0.698 and 0.894 at one- and ten-day prediction horizons, respectively, with 68.2% ten-day sensitivity under a 5% false-alert budget. These results show the potential of multimodal temporal modeling for crop-disease early warning, with interpretable evidence to guide targeted scouting and confirmation.",
+    "url": "https://arxiv.org/abs/2612.15360v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15360v1",
+    "relevance_score": 0.753,
+    "processed_date": "2026-12-10",
+    "summary": "Addressing critical demands in IoT & Edge AI, this research investigates crop-disease early warning requires predicting infection before symptoms are definitive from asynchronous, heterogeneous agricultural internet of things (iot) observations. We present PRESAGE, a multimodal agricultural IoT framework that predicts the timing of future infection events and connects its warnings to interpretable crop health evidence. These results show the potential of multimodal temporal modeling for crop-disease early warning, with interpretable evidence to guide targeted scouting and confirmation. Crop-disease early warning requires predicting infection before symptoms are definitive from asynchronous, heterogeneous agricultural Internet of Things (IoT) observations. Existing approaches often analyze sensing modalities separately, limiting their ability to capture persistent field conditions and uncertain infection timing.",
+    "key_concepts": [
+      "Multi-modal",
+      "Agricultural IoT",
+      "Adapters Translating",
+      "Agricultural Internet",
+      "Alongside Observations",
+      "Approaches Analyze"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in IoT & Edge AI and existing computational workflows.",
+      "approach": "We present PRESAGE, a multimodal agricultural IoT framework that predicts the timing of future infection events and connects its warnings to interpretable crop health evidence.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Multi-modal, Agricultural IoT.",
+      "results": "These results show the potential of multimodal temporal modeling for crop-disease early warning, with interpretable evidence to guide targeted scouting and confirmation.",
+      "applications": "Low-power edge AI devices, embedded IoT sensor networks, and distributed on-device inference.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "IoT & Edge AI"
+  },
+  {
+    "arxiv_id": "2612.15369",
+    "raw_id": "http://arxiv.org/abs/2612.15369v1",
+    "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+    "authors": [
+      "Di Zhu",
+      "Zihan Chen",
+      "Lei Nico Zheng"
+    ],
+    "published_date": "2026-12-09T17:46:54Z",
+    "updated_date": "2026-12-09T17:46:54Z",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG",
+      "cs.MA"
+    ],
+    "abstract": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a 4B model and low-rank adapters on one consumer GPU, run four generations in two independent lineages, and write group accuracy as a sum over the number of private facts available to an agent. The distribution of available facts measures sharing, accuracy at a given number of facts measures reasoning, and 7,326 runs let us measure both. (1) Sharing improves in every generation: the share of runs with every private fact stated rises from 0 to about 0.86, while accuracy reaches 0.80 after one generation and gains only 0.03 in the next three. (2) Reasoning does not move: on HiddenBench an agent with every fact available is right 0.84 to 0.89 of the time in every generation, and one curve per lineage reproduces the accuracy of all eight trained models within 0.03. With that curve fixed, accuracy under RCI is bounded by 0.86 to 0.87, below the 0.92 of one agent given every fact. (3) One generation of RCI is worth two extra copies of every fact, and a model of transmission and integration predicts accuracy at each level of redundancy: training makes facts arrive, and an arrived fact is used about four times in five. (4) Recursion needs the group's latest output: continuing on the untrained model's output loses sharing and costs 0.10 to 0.14 in accuracy at the third generation. On hidden-profile tasks, RCI removes a communication failure and leaves the reasoning of the members where it was: the recursion compounds the behaviour that its check rewards, and the base model's reasoning caps accuracy.",
+    "url": "https://arxiv.org/abs/2612.15369v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15369v1",
+    "relevance_score": 0.746,
+    "processed_date": "2026-12-10",
+    "summary": "Addressing critical demands in Artificial Intelligence, this research investigates recursive collective intelligence (rci) is the collective counterpart of recursive self-improvement: a group of large language model (llm) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a 4B model and low-rank adapters on one consumer GPU, run four generations in two independent lineages, and write group accuracy as a sum over the number of private facts available to an agent. On hidden-profile tasks, RCI removes a communication failure and leaves the reasoning of the members where it was: the recursion compounds the behaviour that its check rewards, and the base model's reasoning caps accuracy.",
+    "key_concepts": [
+      "Large Language Model",
+      "Facts Measures",
+      "Self-improvement Group",
+      "Share Runs",
+      "Sharing Accuracy",
+      "Sharing Costs"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+      "approach": "We ask what such a multi-agent system learns.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Facts Measures.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.15411",
+    "raw_id": "http://arxiv.org/abs/2612.15411v1",
+    "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+    "authors": [
+      "Sourish Dey"
+    ],
+    "published_date": "2026-12-09T18:15:47Z",
+    "updated_date": "2026-12-09T18:15:47Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which lever should I pull, and by how much?\" cannot be answered reliably from historical correlations: a promotion timed around a holiday can look more effective than it really was. We present a framework that couples causal inference with a conversational agent, so a non-technical user can ask such questions in plain language and receive an answer grounded in estimated cause and effect. An inference layer estimates how an intervention's effect varies across contexts and turns this into a confidence-qualified recommendation, while an agentic layer interprets the question, calls the right analysis, and audits its answers. On a large public retail dataset, two markdown levers each show a significant average effect, but neither survives further testing: one fails a fixed-effects check, and the other is not corroborated by an independent backdoor estimator. The estimated effect is therefore specification-dependent, compounding individual-level heterogeneity. The framework's checks behave largely as intended, separating a genuine effect from a spurious one only where the evidence supports it. Two further results extend beyond this system. First, an evaluation methodology pairing causal refutation with golden-set, ablation, and adversarial testing, reported with null results and bugs intact. Second, LLM-as-judge groundedness scores did not move when two real tool-level bugs were present, showing that a common automated evaluation practice can miss the correctness failures that matter most. This applied contribution offers a reproducible template for moving from descriptive dashboards toward responsible conversational decision support.",
+    "url": "https://arxiv.org/abs/2612.15411v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15411v1",
+    "relevance_score": 0.739,
+    "processed_date": "2026-12-10",
+    "summary": "Addressing critical demands in Artificial Intelligence, this research investigates large language model (llm) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. We present a framework that couples causal inference with a conversational agent, so a non-technical user can ask such questions in plain language and receive an answer grounded in estimated cause and effect. This applied contribution offers a reproducible template for moving from descriptive dashboards toward responsible conversational decision support. Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional.",
+    "key_concepts": [
+      "Large Language Model",
+      "Ablation Adversarial",
+      "Adversarial Testing",
+      "Agent Non-technical",
+      "Agentic Layer",
+      "Analytics Usually"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+      "approach": "We present a framework that couples causal inference with a conversational agent, so a non-technical user can ask such questions in plain language and receive an answer grounded in estimated cause and effect.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Ablation Adversarial.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.15388",
+    "raw_id": "http://arxiv.org/abs/2612.15388v1",
+    "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+    "authors": [
+      "Shiwali Mohan",
+      "Nate Derbinsky"
+    ],
+    "published_date": "2026-12-09T17:57:29Z",
+    "updated_date": "2026-12-09T17:57:29Z",
+    "categories": [
+      "cs.AI",
+      "cs.SC"
+    ],
+    "abstract": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic AI address these failures by pairing LLMs with explicit representations and symbolic reasoning, and have achieved strong results in domains from law to planning and optimization. We present \\cog, an open Python framework that builds on these successes to provide an \\emph{integrative} agent architecture, in which designers combine several modes of neurosymbolic reasoning within a single agent. LLMs and symbolic reasoning play complementary roles: LLMs interpret and generate natural language by translating it to and from typed domain objects, while symbolic components make decisions and reason deterministically. We demonstrate the generality of \\cog with six agents spanning health-data de-identification, combinatorial problems, legal eligibility validation, policy-compliant incident triage, payments policy enforcement, and logistics price quoting. On de-identification, a \\cog agent with a local 20B-parameter model outperformed an LLM-only agent using Claude Sonnet~5.5 in every run. On the combinatorial problems, \\cog agents solved every instance within seconds on a CPU, whereas GPT-5.5's accuracy declined with complexity and its latency grew to minutes.",
+    "url": "https://arxiv.org/abs/2612.15388v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15388v1",
+    "relevance_score": 0.739,
+    "processed_date": "2026-12-10",
+    "summary": "Addressing critical demands in Artificial Intelligence, this research investigates large language models (llms) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. We present \\cog, an open Python framework that builds on these successes to provide an \\emph{integrative} agent architecture, in which designers combine several modes of neurosymbolic reasoning within a single agent. On the combinatorial problems, \\cog agents solved every instance within seconds on a CPU, whereas GPT-5.5's accuracy declined with complexity and its latency grew to minutes.",
+    "key_concepts": [
+      "Combinatorial Problems",
+      "Spanning Health-data De-identification",
+      "Strict Rules",
+      "Successes Provide",
+      "Symbolic Components Make",
+      "Symbolic Reasoning"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+      "approach": "We present \\cog, an open Python framework that builds on these successes to provide an \\emph{integrative} agent architecture, in which designers combine several modes of neurosymbolic reasoning within a single agent.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Combinatorial Problems, Spanning Health-data De-identification.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.15351",
+    "raw_id": "http://arxiv.org/abs/2612.15351v1",
+    "title": "Efficient Real-World RL Post-Training in OOD Environments",
+    "authors": [
+      "Fan Yang",
+      "Ziqian Wang",
+      "Jialan Wu",
+      "Dmitry Berenson"
+    ],
+    "published_date": "2026-12-09T17:36:19Z",
+    "updated_date": "2026-12-09T17:36:19Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-world RL methods become inefficient and can fail to improve the policy. We study real-world RL in such out-of-distribution (OOD) target environments. Unlike most real-world RL methods, we collect no additional demonstrations in the OOD target environment, and instead reuse the demonstrations already collected for SFT. Our key insight is that the dynamics and the task progress captured by the demonstrations transfer to the OOD target environment even when the demonstrated actions do not. We propose DEPO, Dynamics-guided Exploration and Policy Optimization, which pretrains a dynamics model and a value function from the demonstrations, and uses both models to steer the exploration of the policy and to provide model-based gradients for optimizing flow-matching policies. On two contact-rich real-world tasks where the SFT policy has a near-zero success rate, DEPO reaches a success rate of 96.7% within 75 minutes of wall-clock training time and 73.3% within 54 minutes, while the strongest baseline reaches 56.7% and 13.3% with the same number of training episodes. Project page: https://um-arm-lab.github.io/DEPO/",
+    "url": "https://arxiv.org/abs/2612.15351v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15351v1",
+    "relevance_score": 0.719,
+    "processed_date": "2026-12-10",
+    "summary": "Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-world RL methods become inefficient and can fail to improve the policy. We propose DEPO, Dynamics-guided Exploration and Policy Optimization, which pretrains a dynamics model and a value function from the demonstrations, and uses both models to steer the exploration of the policy and to provide model-based gradients for optimizing flow-matching policies. We study real-world RL in such out-of-distribution (OOD) target environments. Project page: https://um-arm-lab.github.io/DEPO/ Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks.",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Adapt Policies",
+      "Additional Demonstrations",
+      "Captured Demonstrations",
+      "Changes Especially",
+      "Contact-rich Real-world"
+    ],
+    "insights": {
+      "problem": "Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-world RL methods become inefficient and can fail to improve the policy.",
+      "approach": "We propose DEPO, Dynamics-guided Exploration and Policy Optimization, which pretrains a dynamics model and a value function from the demonstrations, and uses both models to steer the exploration of the policy and to provide model-based gradients for optimizing flow-matching policies.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Adapt Policies.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
   }
 ]
