@@ -26259,5 +26259,424 @@
       "limitations": "Not specified in the available abstract."
     },
     "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.17316",
+    "raw_id": "http://arxiv.org/abs/2612.17316v1",
+    "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+    "authors": [
+      "Gayatri Deshmukh",
+      "Onkar Susladkar",
+      "Kiet A. Nguyen",
+      "Muntasir Wahed",
+      "Halil Ertugrul Aktas",
+      "Gorkem Durak",
+      "Ismini Lourentzou",
+      "Ulas Bagci"
+    ],
+    "published_date": "2026-12-10T18:57:09Z",
+    "updated_date": "2026-12-10T18:57:09Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane priors through Depth Shuffle reconstruction and discretizes latents into compact codewords using the proposed Additive Binary Spherical Quantization (ABSQ) module. Stage-2 aligns these representations with clinical semantics through patch-consistency matching and distillation from a frozen vision-language teacher pretrained on scan-text pairs, without requiring paired reports for VOLT's own training scans. VOLT yields semantically structured representations that transfer effectively across segmentation, classification, visual question answering (VQA), report generation, and synthetic data generation. Compared with MedVAE, VOLT improves volumetric reconstruction PSNR by 4.19 dB. Under matched downstream protocols with frozen visual encoders, VOLT improves BTCV Dice by 6.30 points, reduces HD95 by 2.47, increases closed-ended VQA accuracy by 1.47 percentage points, and improves report-generation BLEU by 1.65 points.",
+    "url": "https://arxiv.org/abs/2612.17316v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17316v1",
+    "relevance_score": 0.803,
+    "processed_date": "2026-12-11",
+    "summary": "Addressing critical demands in Machine Learning, this research investigates medical foundation model (fm) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane priors through Depth Shuffle reconstruction and discretizes latents into compact codewords using the proposed Additive Binary Spherical Quantization (ABSQ) module. Under matched downstream protocols with frozen visual encoders, VOLT improves BTCV Dice by 6.30 points, reduces HD95 by 2.47, increases closed-ended VQA accuracy by 1.47 percentage points, and improves report-generation BLEU by 1.65 points.",
+    "key_concepts": [
+      "Foundation Model",
+      "Quantization",
+      "Absq Module",
+      "Accuracy Percentage",
+      "Additive Binary",
+      "Aligned Multimodal"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+      "approach": "To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Foundation Model, Quantization.",
+      "results": "Not specified in the available abstract.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.17334",
+    "raw_id": "http://arxiv.org/abs/2612.17334v1",
+    "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+    "authors": [
+      "Elvis Hsieh",
+      "Wen-Han Hsieh",
+      "Zu Wang",
+      "Jiahe Pan",
+      "André Gonçalves Gomes",
+      "Xiaowen Qiu",
+      "Preston Culbertson",
+      "Zhenjia Xu"
+    ],
+    "published_date": "2026-12-10T18:59:32Z",
+    "updated_date": "2026-12-10T18:59:32Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they record only observed hand motion, not the corresponding joint commands. This missing information is crucial during contact, when applying forces to objects or the environment requires joint commands to differ from the hand's observed configuration. Robot teleoperation data directly capture this missing information through the residual between commanded joint targets and observed hand states. In this work, we propose Generative Action Synthesis (GAS), which trains a conditional generative model of these residuals from robot teleoperation data and uses it to synthesize action labels for kinematic-only demonstrations. For each frame, the model uses past and future visual observations together with observed joint states to sample plausible command residuals for relabeling kinematic-only demonstrations. GAS synthesizes useful actions zero-shot across diverse manipulation tasks beyond its training distribution, including mug grasping, towel folding, cap twisting, test tube insertion, USB unplugging, and Rubik's-cube manipulation. With these synthesized actions, we train policies for mug grasping, test tube insertion, cap twisting, and towel folding that achieve high success rates and outperform both naive state-as-action baselines and constant heuristic offsets. These results suggest that robot data can provide supervision for converting action-free kinematic demonstrations into useful training data for robot policies. More videos are available at https://generative-action-synthesis.github.io",
+    "url": "https://arxiv.org/abs/2612.17334v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17334v1",
+    "relevance_score": 0.79,
+    "processed_date": "2026-12-11",
+    "summary": "Addressing critical demands in Robotics, this research investigates for dexterous hands, kinematic demonstrations from motion-capture gloves and dexumi-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they record only observed hand motion, not the corresponding joint commands. In this work, we propose Generative Action Synthesis (GAS), which trains a conditional generative model of these residuals from robot teleoperation data and uses it to synthesize action labels for kinematic-only demonstrations. Robot teleoperation data directly capture this missing information through the residual between commanded joint targets and observed hand states. More videos are available at https://generative-action-synthesis.github.io",
+    "key_concepts": [
+      "Zero-shot",
+      "Manipulation",
+      "Kinematic Demonstrations",
+      "Cap Twisting",
+      "Joint Commands",
+      "Kinematic-only Demonstrations"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+      "approach": "In this work, we propose Generative Action Synthesis (GAS), which trains a conditional generative model of these residuals from robot teleoperation data and uses it to synthesize action labels for kinematic-only demonstrations.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Manipulation.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.17241",
+    "raw_id": "http://arxiv.org/abs/2612.17241v1",
+    "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+    "authors": [
+      "Yi-Chia Chen",
+      "Kha Vu Chan",
+      "Manh Nguyen",
+      "Geremie Yeo",
+      "Jacob Morrison",
+      "Anna Genevaux",
+      "Philip Vonderlind",
+      "Sam Bealing",
+      "Adam Vawda",
+      "Michal Stefanik",
+      "Pontus Stenetorp",
+      "Simon Frieder"
+    ],
+    "published_date": "2026-12-10T18:21:41Z",
+    "updated_date": "2026-12-10T18:21:41Z",
+    "categories": [
+      "cs.AI"
+    ],
+    "abstract": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assessment. Our model exists first and foremost as a research artifact: It enables the community, for the first time in detail, to assess how mathematical competence emerges in a language model. The competition results serve primarily to show that it clears a meaningful bar of mathematical performance: In a complete six-problem evaluation the system scored 21 / 42 points on the IMO26 problems, receiving full credit on Problems 1, 4, and 5, exceeding the Bronze threshold of 16 / 42. Higher-budget reruns reproduced full-credit solutions on Problems 1, 4, and 5 The same human expert verified our 28 / 42 result on IMO 2025, equivalent to a Silver medal. Our approach combines supervised fine-tuning, multi-agent on-policy full-vocabulary distillation, and a proof-search procedure that generates, verifies, refines, and selects candidate solutions. We completed training and publicly released the evaluated weights before the IMO 2026 examination began, establishing a verifiable cutoff that rules out training on the subsequently released competition problems and solutions. We release model weights, intermediate checkpoints, training data and code, selected proofs, complete reasoning traces, grading records, and a containerized inference harness. By fixing the weights before IMO26, opening every stage of the pipeline, and having an expert human grader verify our results, we set a standard for transparent and reproducible development and evaluation of AI mathematical reasoning.",
+    "url": "https://arxiv.org/abs/2612.17241v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17241v1",
+    "relevance_score": 0.763,
+    "processed_date": "2026-12-11",
+    "summary": "The competition results serve primarily to show that it clears a meaningful bar of mathematical performance: In a complete six-problem evaluation the system scored 21 / 42 points on the IMO26 problems, receiving full credit on Problems 1, 4, and 5, exceeding the Bronze threshold of 16 / 42. We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assessment. Our model exists first and foremost as a research artifact: It enables the community, for the first time in detail, to assess how mathematical competence emerges in a language model. By fixing the weights before IMO26, opening every stage of the pipeline, and having an expert human grader verify our results, we set a standard for transparent and reproducible development and evaluation of AI mathematical reasoning.",
+    "key_concepts": [
+      "Fully Open",
+      "Verifiable Cutoff",
+      "Verified Result",
+      "Verifies Refines",
+      "Weights Imo",
+      "Weights Intermediate"
+    ],
+    "insights": {
+      "problem": "The competition results serve primarily to show that it clears a meaningful bar of mathematical performance: In a complete six-problem evaluation the system scored 21 / 42 points on the IMO26 problems, receiving full credit on Problems 1, 4, and 5, exceeding the Bronze threshold of 16 / 42.",
+      "approach": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assessment.",
+      "key_innovation": "Our model exists first and foremost as a research artifact: It enables the community, for the first time in detail, to assess how mathematical competence emerges in a language model.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.17319",
+    "raw_id": "http://arxiv.org/abs/2612.17319v1",
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "authors": [
+      "Tommaso Green",
+      "Ava Batchkala",
+      "Henry Conklin",
+      "Seraphina Goldfarb-Tarrant"
+    ],
+    "published_date": "2026-12-10T18:57:36Z",
+    "updated_date": "2026-12-10T18:57:36Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or \\mathcal{V}-, information, we find that the longer and more relevant to the answer the privileged context is, the more the student shortens its reasoning. Yet this shortening turns into collapse when the privileged context is a model-generated rollout for the task, most strongly the model's own. To explain why, we draw on a classic distinction from cognitive neuroscience between slow, deliberate thinking (controlled) and fast, practised responses (automatic). Like repeated practice, OPSD can make reasoning automatic: the model gains little usable information about the correct answer from its reasoning. Such automatic reasoning no longer matches its effort to the task: it cuts most where the model reasoned longest before training, leading to performance degradation as task difficulty increases, even outside the training domain. We additionally uncover a previously undocumented failure mode of OPSD: students inherit the teacher's trust in context, which makes them easier to misalign when that context is malicious, a risk for robustness and safety. Thinking collapse is thus practice-driven automatisation rather than a training fault.",
+    "url": "https://arxiv.org/abs/2612.17319v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17319v1",
+    "relevance_score": 0.756,
+    "processed_date": "2026-12-11",
+    "summary": "However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. Thinking collapse is thus practice-driven automatisation rather than a training fault. On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. Using the framework of usable, or \\mathcal{V}-, information, we find that the longer and more relevant to the answer the privileged context is, the more the student shortens its reasoning.",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Thinking Collapse",
+      "Privileged Context",
+      "Reasoning Automatic",
+      "Teacher Trust",
+      "Teaches Distilling"
+    ],
+    "insights": {
+      "problem": "However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse.",
+      "approach": "It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Thinking Collapse.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.17247",
+    "raw_id": "http://arxiv.org/abs/2612.17247v1",
+    "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
+    "authors": [
+      "Rahul Pemmaraju",
+      "Anshul Voleti",
+      "Aaron D Milstein"
+    ],
+    "published_date": "2026-12-10T18:26:17Z",
+    "updated_date": "2026-12-10T18:26:17Z",
+    "categories": [
+      "cs.LG",
+      "eess.SP"
+    ],
+    "abstract": "While deep learning algorithms have achieved impressive performance for automatic arrhythmia detection, they typically require significant computational resources, making them infeasible for continuous on-device monitoring. In this work we introduce a neuromorphic architecture, a hierarchically-gated recurrent spiking neural network (HG-RSNN), whose learnable gates allow information to flow selectively between layers, enabling the extraction of multi-timescale features. Visualization of gate activity across time highlights important regions of ECG waveforms, providing a method for interpreting model activity. On a binary arrhythmia detection task using the MIT-BIH Arrhythmia Database, our model achieves an average area under the receiver-operator curve of 0.914, an improvement of +0.036 over a standard recurrent SNN, while requiring approximately 6\\times less energy. HG-RSNN performs comparably to non-spiking baselines while using 2-4\\times fewer parameters and 40-240\\times less estimated energy. We further show that HG-RSNN can be trained using a variant of eligibility propagation, a biologically plausible and memory-efficient approximation of backpropagation through time, with marginal loss in performance while requiring 13.5\\times less memory, indicating its potential for on-device learning.",
+    "url": "https://arxiv.org/abs/2612.17247v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17247v1",
+    "relevance_score": 0.755,
+    "processed_date": "2026-12-11",
+    "summary": "Addressing critical demands in Machine Learning, this research investigates while deep learning algorithms have achieved impressive performance for automatic arrhythmia detection, they typically require significant computational resources, making them infeasible for continuous on-device monitoring. In this work we introduce a neuromorphic architecture, a hierarchically-gated recurrent spiking neural network (HG-RSNN), whose learnable gates allow information to flow selectively between layers, enabling the extraction of multi-timescale features. Visualization of gate activity across time highlights important regions of ECG waveforms, providing a method for interpreting model activity. We further show that HG-RSNN can be trained using a variant of eligibility propagation, a biologically plausible and memory-efficient approximation of backpropagation through time, with marginal loss in performance while requiring 13.5\\times less memory, indicating its potential for on-device learning.",
+    "key_concepts": [
+      "On-device Learning",
+      "Arrhythmia Detection",
+      "Achieved Impressive",
+      "Activity Binary",
+      "Activity Time",
+      "Algorithms Achieved"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+      "approach": "In this work we introduce a neuromorphic architecture, a hierarchically-gated recurrent spiking neural network (HG-RSNN), whose learnable gates allow information to flow selectively between layers, enabling the extraction of multi-timescale features.",
+      "key_innovation": "Formulates an integrated mechanism leveraging On-device Learning, Arrhythmia Detection.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.17195",
+    "raw_id": "http://arxiv.org/abs/2612.17195v1",
+    "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
+    "authors": [
+      "Noam Smilovich",
+      "Daniel Polani",
+      "Stas Tiomkin"
+    ],
+    "published_date": "2026-12-10T17:51:43Z",
+    "updated_date": "2026-12-10T17:51:43Z",
+    "categories": [
+      "cs.RO",
+      "eess.SY"
+    ],
+    "abstract": "First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator. Contact-rich dynamics, however, are hybrid, and even a soft-contact simulator such as MuJoCo switches on contact forces abruptly when a contact engages. For a given policy, a small change in the parameters leads to a small change in the actions that, however, triggers a corresponding shift in contact times. Standard automatic differentiation ignores this effect and holds every contact time fixed. This drops a first-order term at every transition. Hybrid systems theory accounts for shifted transition times with the saltation matrix, which in recent work was chained through open-loop trajectories. We extend this correction to closed-loop policies and show that it reduces to a local change in backpropagation at each transition, applying in principle to any method that differentiates through a simulator. Every quantity needed for the correction is extracted directly from MuJoCo MJX and inserted strictly in the backward pass, leaving the forward physics unchanged. We regularize the correction at grazing and resting contacts, and an ablation study was conducted to show that this regularization is necessary. We demonstrate the method on two commercial robots in simulation. On the Unitree Go1 quadruped and G1 humanoid, the short-horizon actor-critic algorithm (SHAC) reaches about 20% higher mean return with the corrected gradient than with the standard one, and none of its runs fail, against a quarter of the standard runs on the G1. It reaches similar returns with 21-64x fewer samples than PPO and 3-8x fewer than SAC. Project page: https://mbrl-through-hybrid-transitions.netlify.app",
+    "url": "https://arxiv.org/abs/2612.17195v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17195v1",
+    "relevance_score": 0.755,
+    "processed_date": "2026-12-11",
+    "summary": "Contact-rich dynamics, however, are hybrid, and even a soft-contact simulator such as MuJoCo switches on contact forces abruptly when a contact engages. Contact-rich dynamics, however, are hybrid, and even a soft-contact simulator such as MuJoCo switches on contact forces abruptly when a contact engages. For a given policy, a small change in the parameters leads to a small change in the actions that, however, triggers a corresponding shift in contact times. Project page: https://mbrl-through-hybrid-transitions.netlify.app First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator. Standard automatic differentiation ignores this effect and holds every contact time fixed.",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Actor-critic",
+      "Simulator Mujoco Switches",
+      "Simulator Quantity",
+      "Small Change",
+      "Soft-contact Simulator"
+    ],
+    "insights": {
+      "problem": "Contact-rich dynamics, however, are hybrid, and even a soft-contact simulator such as MuJoCo switches on contact forces abruptly when a contact engages.",
+      "approach": "Contact-rich dynamics, however, are hybrid, and even a soft-contact simulator such as MuJoCo switches on contact forces abruptly when a contact engages.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Actor-critic.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.17347",
+    "raw_id": "http://arxiv.org/abs/2612.17347v1",
+    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "authors": [
+      "Kartik Narayan",
+      "Tian Cao",
+      "Zhen Yang",
+      "Peng Zhou",
+      "Vishal M. Patel",
+      "Lunbo Xu",
+      "Xiaohui Tao",
+      "Zhe Gan"
+    ],
+    "published_date": "2026-12-10T18:59:59Z",
+    "updated_date": "2026-12-10T18:59:59Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.IR"
+    ],
+    "abstract": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing reliance on single-image or text-only shortcuts. The evaluations of state-of-the-art multimodal search agents on our benchmark reveals significant performance degradation as image cardinality increases, exposing failures in cross-image grounding, planning, and multimodal tool use. These findings highlight the need for deeper integration of visual evidence in future MLLM-based research agents.",
+    "url": "https://arxiv.org/abs/2612.17347v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17347v1",
+    "relevance_score": 0.745,
+    "processed_date": "2026-12-11",
+    "summary": "However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. These findings highlight the need for deeper integration of visual evidence in future MLLM-based research agents. Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning.",
+    "key_concepts": [
+      "Aggregation Visual",
+      "Capable Leveraging",
+      "Capture Challenges",
+      "Cardinality Increases",
+      "Challenges Cross-image",
+      "Components Reasoning"
+    ],
+    "insights": {
+      "problem": "However, existing multimodal deep research systems still exhibit shallow multimodal reasoning.",
+      "approach": "To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Aggregation Visual, Capable Leveraging.",
+      "results": "Not specified in the available abstract.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.17239",
+    "raw_id": "http://arxiv.org/abs/2612.17239v1",
+    "title": "UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction",
+    "authors": [
+      "Junyu Zhang",
+      "Sirui Xu",
+      "Margaret Kostyrko",
+      "Xiaohan Zhang",
+      "Shichen Liu",
+      "Kai Xu",
+      "Yu-Xiong Wang",
+      "Liangyan Gui",
+      "Gerard Pons-Moll",
+      "Yuxuan Xue"
+    ],
+    "published_date": "2026-12-10T18:18:16Z",
+    "updated_date": "2026-12-10T18:18:16Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Human-object interaction references from motion capture, video reconstruction, and generative models often contain inaccurate contacts and missing finger articulation. Reusing them on different body shapes introduces further mismatches in reach and contact. We present UpMimic, a unified physics-based framework that learns a single shape-conditioned policy to execute heterogeneous interaction references while repairing these errors during simulation. UpMimic adapts a pretrained body controller through interaction features and bounded reference corrections, while object-relative grasp targets guide hand motion independently of demonstrated finger articulation. A jointly learned preparation phase, pretrack, establishes initial contacts before tracking and receives learning signals from subsequent execution. The framework requires neither subject-specific physical teachers nor separate full-body trajectory optimization for each target shape. Trained directly on diverse, noisy datasets, UpMimic turns unseen text-generated motions and video reconstructions, including interactions with entirely novel objects, into physically plausible interactions complete with functional finger articulation. We show that one policy achieves success rates of 90.1% on held-out captured interactions, with strong zero-shot generalization at 89.7% on novel text-generated motions, and 70.0% on video-reconstructed interactions with unseen objects. To demonstrate applicability beyond the human body, we train the framework for the Unitree G1 humanoid with dexterous hands. These results support unified physical execution and interaction adaptation across motion sources and body shapes.",
+    "url": "https://arxiv.org/abs/2612.17239v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17239v1",
+    "relevance_score": 0.712,
+    "processed_date": "2026-12-11",
+    "summary": "Addressing critical demands in Robotics, this research investigates human-object interaction references from motion capture, video reconstruction, and generative models often contain inaccurate contacts and missing finger articulation. We present UpMimic, a unified physics-based framework that learns a single shape-conditioned policy to execute heterogeneous interaction references while repairing these errors during simulation. Trained directly on diverse, noisy datasets, UpMimic turns unseen text-generated motions and video reconstructions, including interactions with entirely novel objects, into physically plausible interactions complete with functional finger articulation. These results support unified physical execution and interaction adaptation across motion sources and body shapes. Human-object interaction references from motion capture, video reconstruction, and generative models often contain inaccurate contacts and missing finger articulation.",
+    "key_concepts": [
+      "Zero-shot",
+      "Body Shapes",
+      "Finger Articulation",
+      "Interaction References",
+      "Subject-specific Physical",
+      "Subsequent Execution"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+      "approach": "We present UpMimic, a unified physics-based framework that learns a single shape-conditioned policy to execute heterogeneous interaction references while repairing these errors during simulation.",
+      "key_innovation": "Trained directly on diverse, noisy datasets, UpMimic turns unseen text-generated motions and video reconstructions, including interactions with entirely novel objects, into physically plausible interactions complete with functional finger articulation.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.17317",
+    "raw_id": "http://arxiv.org/abs/2612.17317v1",
+    "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+    "authors": [
+      "Gaoxiang Zhao",
+      "Geng Chen",
+      "Lingjie Liu"
+    ],
+    "published_date": "2026-12-10T18:57:20Z",
+    "updated_date": "2026-12-10T18:57:20Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivating a single policy that generalizes across morphologies and transfers zero-shot to unseen humanoids. Prior cross-embodiment methods train one conditioned policy on real or generated bodies to absorb all variation across robots. However, humanoids differ not only in the physical properties that govern motion, but also in arbitrary interface conventions such as action scaling, reference frames, and default poses. When left unaligned, these conventions become entangled with real dynamics, impeding zero-shot transfer to unseen humanoids. We present CanonMimic, which maps observations, actions, and body descriptions into a canonical interface where every quantity carries a consistent physical meaning across humanoids, isolating genuine physical differences. Built on this canonical interface, we combine procedural body generation across physical properties and joint layouts with a morphology-conditioned policy trained through a differentiable world model. On 16 unseen humanoids, CanonMimic reaches 94.4% zero-shot tracking success, compared with 69.9% for a morphology-conditioned baseline trained on the same bodies.",
+    "url": "https://arxiv.org/abs/2612.17317v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17317v1",
+    "relevance_score": 0.699,
+    "processed_date": "2026-12-11",
+    "summary": "However, humanoids differ not only in the physical properties that govern motion, but also in arbitrary interface conventions such as action scaling, reference frames, and default poses. We present CanonMimic, which maps observations, actions, and body descriptions into a canonical interface where every quantity carries a consistent physical meaning across humanoids, isolating genuine physical differences. Prior cross-embodiment methods train one conditioned policy on real or generated bodies to absorb all variation across robots. On 16 unseen humanoids, CanonMimic reaches 94.4% zero-shot tracking success, compared with 69.9% for a morphology-conditioned baseline trained on the same bodies. Whole-body motion tracking serves as a core foundation for humanoid motor skills and control.",
+    "key_concepts": [
+      "World Model",
+      "Zero-shot",
+      "Canonical Interface",
+      "Unseen Humanoids",
+      "Absorb Variation",
+      "Action Scaling"
+    ],
+    "insights": {
+      "problem": "However, humanoids differ not only in the physical properties that govern motion, but also in arbitrary interface conventions such as action scaling, reference frames, and default poses.",
+      "approach": "We present CanonMimic, which maps observations, actions, and body descriptions into a canonical interface where every quantity carries a consistent physical meaning across humanoids, isolating genuine physical differences.",
+      "key_innovation": "Formulates an integrated mechanism leveraging World Model, Zero-shot.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.17192",
+    "raw_id": "http://arxiv.org/abs/2612.17192v1",
+    "title": "Interpretable Informal Settlement Detection via 2D/3D Building Morphology and Unsupervised Machine Learning",
+    "authors": [
+      "Srivatsa Kulkarni",
+      "Abhijit Sen",
+      "Kamlesh Kumar",
+      "Debarag Banerjee"
+    ],
+    "published_date": "2026-12-10T17:50:36Z",
+    "updated_date": "2026-12-10T17:50:36Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "We propose a generalizable, interpretable and unsupervised framework for informal settlement detection and boundary delineation using 2D and 3D building morphology that is transferable across developing cities worldwide. We introduce a Grid Score based on building count and median footprint area, extend it into an Entropic Grid Score (EGS) incorporating Shannon entropy, and further extend the framework into the third dimension through quantile-aligned fusion of building morphology and height-adjusted density. The framework is inherently interpretable, as each mathematical component corresponds to a measurable physical characteristic of settlement morphology, rather than relying on implicitly learned feature representations typical of deep learning models. Departing from conventional fixed-threshold detection, we introduce a percentile-driven ranking strategy that identifies informal settlements through relative morphological extremes, allowing score thresholds to adapt naturally to the urban fabric of each city. Selecting the top 20\\% of ranked eligible grid cells and validating against the Mumbai Slum Rehabilitation Authority (SRA) reference boundaries, the baseline Grid Score achieves Intersection over Union (IoU) values of 0.496, 0.568, and 0.617 at 50 m, 100 m, and 200 m resolutions, respectively. The Entropic Grid Score yields corresponding IoUs of 0.527, 0.580, and 0.615, while 3D morphology fusion further elevates them to 0.555, 0.606, and 0.636, with recall reaching 72.9\\%. These IoU values exceed previously reported Sentinel-2 benchmarks for spectral thresholding (0.4389) and supervised learning (0.5445), although evaluation resolutions differ. Furthermore, combining DBSCAN with the Grid Score enables irregular settlement boundary delineation and identifies candidate settlements absent from historical SRA records.",
+    "url": "https://arxiv.org/abs/2612.17192v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17192v1",
+    "relevance_score": 0.698,
+    "processed_date": "2026-12-11",
+    "summary": "These IoU values exceed previously reported Sentinel-2 benchmarks for spectral thresholding (0.4389) and supervised learning (0.5445), although evaluation resolutions differ. We propose a generalizable, interpretable and unsupervised framework for informal settlement detection and boundary delineation using 2D and 3D building morphology that is transferable across developing cities worldwide. The framework is inherently interpretable, as each mathematical component corresponds to a measurable physical characteristic of settlement morphology, rather than relying on implicitly learned feature representations typical of deep learning models. Furthermore, combining DBSCAN with the Grid Score enables irregular settlement boundary delineation and identifies candidate settlements absent from historical SRA records.",
+    "key_concepts": [
+      "Building Morphology",
+      "Boundary Delineation",
+      "Entropic Grid",
+      "Grid Score",
+      "Iou Values",
+      "Thresholds Adapt"
+    ],
+    "insights": {
+      "problem": "These IoU values exceed previously reported Sentinel-2 benchmarks for spectral thresholding (0.4389) and supervised learning (0.5445), although evaluation resolutions differ.",
+      "approach": "We propose a generalizable, interpretable and unsupervised framework for informal settlement detection and boundary delineation using 2D and 3D building morphology that is transferable across developing cities worldwide.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Building Morphology, Boundary Delineation.",
+      "results": "Not specified in the available abstract.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
   }
 ]
