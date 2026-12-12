@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[11 December 2026 Report](reports/2026/12/11/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[12 December 2026 Report](reports/2026/12/12/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/11/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/12/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/11/infographic.png)](reports/2026/12/11/infographic.png)
+[![Daily Infographic](reports/2026/12/12/infographic.png)](reports/2026/12/12/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `3` |
-| **Machine Learning (ML)** | `6` |
-| **Robotics** | `4` |
+| **Artificial Intelligence (AI)** | `6` |
+| **Machine Learning (ML)** | `5` |
+| **Robotics** | `2` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Interpretable Informal Settlement Detection via 2D/3D Building Morpholog...** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.17192v1) |
-| 2 | **CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unsee...** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.17317v1) |
-| 3 | **UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse ...** | `Robotics` | `0.71` | [arXiv](https://arxiv.org/abs/2612.17239v1) |
-| 4 | **MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic...** | `Artificial Intelligence` | `0.74` | [arXiv](https://arxiv.org/abs/2612.17347v1) |
-| 5 | **Model-Based Reinforcement Learning Through Hybrid Transitions** | `Machine Learning` | `0.76` | [arXiv](https://arxiv.org/abs/2612.17195v1) |
+| 1 | **A Judge Is All You Need: Adding Control to Editing Models without Paired...** | `Machine Learning` | `0.64` | [arXiv](https://arxiv.org/abs/2612.17229v1) |
+| 2 | **Weight Space Misfolding** | `Machine Learning` | `0.64` | [arXiv](https://arxiv.org/abs/2612.17230v1) |
+| 3 | **ATLAS: Agentic ASR Tuning for Research Labor Scaling** | `Artificial Intelligence` | `0.64` | [arXiv](https://arxiv.org/abs/2612.17287v1) |
+| 4 | **SoPhy: Physically Plausible Video Generation via Self-Distillation** | `Machine Learning` | `0.64` | [arXiv](https://arxiv.org/abs/2612.17344v1) |
+| 5 | **Typed Plans, Lightweight Judges: Rethinking Representation and Verificat...** | `Artificial Intelligence` | `0.64` | [arXiv](https://arxiv.org/abs/2612.17231v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `618`
-- **Total Operational Runs**: `74 days`
+- **Total Papers Analyzed**: `628`
+- **Total Operational Runs**: `75 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 

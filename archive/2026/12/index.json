@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "total_papers": 90,
+  "total_papers": 100,
   "papers": [
     {
       "arxiv_id": "2612.02385",
@@ -4216,6 +4216,422 @@
         "approach": "We propose a generalizable, interpretable and unsupervised framework for informal settlement detection and boundary delineation using 2D and 3D building morphology that is transferable across developing cities worldwide.",
         "key_innovation": "Formulates an integrated mechanism leveraging Building Morphology, Boundary Delineation.",
         "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.17324",
+      "raw_id": "http://arxiv.org/abs/2612.17324v1",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "authors": [
+        "Jieneng Chen",
+        "Ruihong Shen",
+        "Chengxin Qian",
+        "Evans Han",
+        "Haowen Zhou",
+        "Sean Wu",
+        "Joshua B. Tenenbaum",
+        "Zhanpeng He",
+        "James Zou",
+        "Jiajun Wu"
+      ],
+      "published_date": "2026-12-10T18:58:45Z",
+      "updated_date": "2026-12-10T18:58:45Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% physical validity and produces PhysHow-Studio, a collection of 500 environments. Frontier agentic policies achieve at most 28.9% success on the evaluation set, revealing their limited ability to handle the diverse physical tasks. Practice in PhysHow-Studio raises average success across two models on unseen tasks from 25.0% to 37.5%, while expert demonstrations improve a π_{0.5} policy from 0% to 14.5% without human teleoperation. Surprisingly, PhysHow-derived experience also improves real-world robot execution without live human guidance: on tube insertion, two agentic models each succeed in all five trials, compared with three of five for a human-guided baseline, while more than halving mean trial duration. PhysHow paves a way for robots to turn written procedures into physical experience at scale.",
+      "url": "https://arxiv.org/abs/2612.17324v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17324v1",
+      "relevance_score": 0.671,
+      "processed_date": "2026-12-12",
+      "summary": "Physical procedures, however, have no such check. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. PhysHow paves a way for robots to turn written procedures into physical experience at scale. Coding agents improve quickly because every software task can be checked by running its tests. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check.",
+      "key_concepts": [
+        "Physical Experience",
+        "Surprisingly Physhow-derived",
+        "Teleoperation Surprisingly",
+        "Tell Person",
+        "Test Tube",
+        "Tests Physical"
+      ],
+      "insights": {
+        "problem": "Physical procedures, however, have no such check.",
+        "approach": "We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Physical Experience, Surprisingly Physhow-derived.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. Low-power edge AI devices, embedded IoT sensor networks, and distributed on-device inference.",
+        "limitations": "From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.17346",
+      "raw_id": "http://arxiv.org/abs/2612.17346v1",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "authors": [
+        "Hongyang Du",
+        "Yunfei Xie",
+        "Cheng Wan",
+        "Xiaoyan Cong",
+        "Shihang Gui",
+        "Shitian Zhao",
+        "Vitor Guizilini",
+        "Chen Wei",
+        "Junjie Ye",
+        "Yue Wang"
+      ],
+      "published_date": "2026-12-10T18:59:58Z",
+      "updated_date": "2026-12-10T18:59:58Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as Pixels sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nano-Banana-Pro overall. Within three refinement rounds, it enables frozen text-to-image models to perform single-turn and drift-free multi-turn editing without fine-tuning, surpassing Nano-Banana-2 and GPT-Image-2. Scaling test-time compute further lifts frozen MiniMax-H3-Image past proprietary Nano-Banana-3. Code as Pixels thus pairs deterministic code for precise control with diffusion for realistic generation and editing.",
+      "url": "https://arxiv.org/abs/2612.17346v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17346v1",
+      "relevance_score": 0.657,
+      "processed_date": "2026-12-12",
+      "summary": "Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Code as Pixels thus pairs deterministic code for precise control with diffusion for realistic generation and editing. Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs.",
+      "key_concepts": [
+        "Manipulation",
+        "Code Pixels",
+        "Generation Editing",
+        "Precise Control",
+        "State Art Seven",
+        "Steers Generation"
+      ],
+      "insights": {
+        "problem": "Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control.",
+        "approach": "By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Code Pixels.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.17277",
+      "raw_id": "http://arxiv.org/abs/2612.17277v1",
+      "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
+      "authors": [
+        "Qianqi Yan",
+        "Richard Y. Chen",
+        "Chi Zhang",
+        "Daniel Cociorva",
+        "Xin Eric Wang"
+      ],
+      "published_date": "2026-12-10T18:44:12Z",
+      "updated_date": "2026-12-10T18:44:12Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched. We argue that measuring forensics in the generative era requires twins: a forged page that differs from a genuine page only by the edits. We present DocTwin, a paired and factorized dataset and evaluation framework built on this principle with 32k/3.7k/7.6k train/val/test samples. DocTwin spans six public corpora of receipts, invoices, multilingual forms and technical documents and three attack scopes, from one spliced field through coupled, semantically consistent edits to a whole regenerated page. One unified evaluation harness asks state-of-the-art vision detectors, general MLLMs and forensics-tuned MLLMs the same questions on the same items: whether the page was altered and which field was, so the two model families can be compared directly on detection and localization. Across twelve zero-shot models, generative document forgery is unsolved: vision detectors are near chance at the page level, and the strongest MLLM flags one genuine page in three. Training on DocTwin lifts both families. A compact vision detector trained on it reaches 0.87 AUC against 0.77 for the best zero-shot model Claude Opus 5, at a fifth of its false-alarm rate (6% against 33%); fine-tuning on the same pages lifts Qwen3-VL-8B from 41% to 75% localization accuracy, above every zero-shot MLLM. As training data, DocTwin carries further than an existing generative training set: at equal size, a detector trained on DocTwin transfers to AIForge-Doc, an outside dataset forged with two unseen generators, while one trained on AIForge-Doc's own training split is at chance on DocTwin.",
+      "url": "https://arxiv.org/abs/2612.17277v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17277v1",
+      "relevance_score": 0.657,
+      "processed_date": "2026-12-12",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates generative ai has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched. We present DocTwin, a paired and factorized dataset and evaluation framework built on this principle with 32k/3.7k/7.6k train/val/test samples. As training data, DocTwin carries further than an existing generative training set: at equal size, a detector trained on DocTwin transfers to AIForge-Doc, an outside dataset forged with two unseen generators, while one trained on AIForge-Doc's own training split is at chance on DocTwin.",
+      "key_concepts": [
+        "Zero-shot",
+        "Document Forgery",
+        "Genuine Page",
+        "Transfers Aiforge-doc",
+        "Turned Document",
+        "Twins Forged"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We present DocTwin, a paired and factorized dataset and evaluation framework built on this principle with 32k/3.7k/7.6k train/val/test samples.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Document Forgery.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.17213",
+      "raw_id": "http://arxiv.org/abs/2612.17213v1",
+      "title": "Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version)",
+      "authors": [
+        "Irene Brugnara",
+        "Andrea Micheli"
+      ],
+      "published_date": "2026-12-10T18:02:14Z",
+      "updated_date": "2026-12-10T18:02:14Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Recent works tackled the problem of learning domain-specific heuristics for automated temporal planning using reinforcement learning. The core idea is to learn a value function on an MDP defined on a set of training instances, and then convert the value function into a planning heuristic for instances drawn from the same distribution of problems. In this paper, we formulate a novel MDP on the training instances to closely capture, at learning time, the behavior of a queue-based search approach. An MDP state is the search frontier, that is an arbitrary-sized set of states possibly at different depths, and we learn a policy, i.e. a probability distribution over the frontier, instead of a value function. We prove that the optimal policy of this MDP expands states in the order induced by the optimal distance heuristic, and we parametrize the policy so that a ranking function can be then directly extracted and used in a standard GBFS schema. We experimented on a selection of temporally expressive planning domains, showing that our approach learns a better guidance in less time in absence of symbolic heuristics.",
+      "url": "https://arxiv.org/abs/2612.17213v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17213v1",
+      "relevance_score": 0.656,
+      "processed_date": "2026-12-12",
+      "summary": "Recent works tackled the problem of learning domain-specific heuristics for automated temporal planning using reinforcement learning. In this paper, we formulate a novel MDP on the training instances to closely capture, at learning time, the behavior of a queue-based search approach. In this paper, we formulate a novel MDP on the training instances to closely capture, at learning time, the behavior of a queue-based search approach. We experimented on a selection of temporally expressive planning domains, showing that our approach learns a better guidance in less time in absence of symbolic heuristics. The core idea is to learn a value function on an MDP defined on a set of training instances, and then convert the value function into a planning heuristic for instances drawn from the same distribution of problems.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Absence Symbolic",
+        "Arbitrary-sized Set",
+        "Automated Temporal",
+        "Behavior Queue-based",
+        "Better Guidance"
+      ],
+      "insights": {
+        "problem": "Recent works tackled the problem of learning domain-specific heuristics for automated temporal planning using reinforcement learning.",
+        "approach": "In this paper, we formulate a novel MDP on the training instances to closely capture, at learning time, the behavior of a queue-based search approach.",
+        "key_innovation": "In this paper, we formulate a novel MDP on the training instances to closely capture, at learning time, the behavior of a queue-based search approach.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.17206",
+      "raw_id": "http://arxiv.org/abs/2612.17206v1",
+      "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+      "authors": [
+        "Le Liu",
+        "Yuhang Yang",
+        "Xuan Gao",
+        "Zefan Tian",
+        "Yiheng Zhang",
+        "Yuteng Ye",
+        "Xueqiang Lv",
+        "Di Xu",
+        "Shizhou Zhang"
+      ],
+      "published_date": "2026-12-10T17:59:09Z",
+      "updated_date": "2026-12-10T17:59:09Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.",
+      "url": "https://arxiv.org/abs/2612.17206v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17206v1",
+      "relevance_score": 0.65,
+      "processed_date": "2026-12-12",
+      "summary": "Addressing critical demands in Robotics, this research investigates language-guided uav navigation requires connecting instructions to three-dimensional motion and its visual consequences. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence. Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view.",
+      "key_concepts": [
+        "Ablations Qualitative",
+        "Achieves Ndtw",
+        "Achieves Overall",
+        "Action Chunk Joint",
+        "Action Depth",
+        "Action Refinement"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Ablations Qualitative, Achieves Ndtw.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.17231",
+      "raw_id": "http://arxiv.org/abs/2612.17231v1",
+      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+      "authors": [
+        "Akshat Pandey",
+        "Aryan Jain",
+        "Sarwari Mallela",
+        "Mohith Kotiya"
+      ],
+      "published_date": "2026-12-10T18:13:41Z",
+      "updated_date": "2026-12-10T18:13:41Z",
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.MA"
+      ],
+      "abstract": "Tool-calling agents let language models act through external APIs and are now used in many assistants and automation pipelines. Existing works improve tool planning by adding a large reviewer model that checks every provisional call, or by structuring the problem with graphs and search-based methods. These approaches have two problems. They are costly, because they run a heavy model on every call, even for simple tasks that a small model could handle. They are also not deterministic: an LLM reviewer can hallucinate, so it may approve a wrong plan or break a correct one, and the outcome cannot be predicted in advance. We propose a JEV-based architecture that adds certainty to planning at lower cost. A Qwen3-4B[17] planner writes a typed intermediate representation (IR) with explicit data references, return types and a safe/danger tag; JEV, a decision-only verifier that returns label probabilities and is applied with a fixed threshold, screens the plan before execution and each step after it; and a 27B editor and judge run only when JEV flags a problem. We compare with Reinforced Agent (GPT-4o with an o3-mini reviewer) on BFCL. On BFCL Non-Live, our 4B planner matches the reviewer system (91.2 vs. 91.8 relevance, and above the 90.9 of GPT-4o alone) while using 9.5x fewer reviewer calls, 19x less harm (0.6% vs. 11.7%) and a 2.9x higher help : harm ratio (9.1:1 vs. 3.1:1). LoRA tuning raises relevance to 94.9, and typed IR is broken less by the reviewer than a graph plan (help : harm 9.1:1 vs. 3.7:1). Similar performance is seen on TaskBench and τ2-bench. Typed plans with selective, probabilistic verification thus match a large reviewer at a fraction of the cost.",
+      "url": "https://arxiv.org/abs/2612.17231v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17231v1",
+      "relevance_score": 0.643,
+      "processed_date": "2026-12-12",
+      "summary": "Existing works improve tool planning by adding a large reviewer model that checks every provisional call, or by structuring the problem with graphs and search-based methods. We propose a JEV-based architecture that adds certainty to planning at lower cost. These approaches have two problems. Typed plans with selective, probabilistic verification thus match a large reviewer at a fraction of the cost. Tool-calling agents let language models act through external APIs and are now used in many assistants and automation pipelines. They are costly, because they run a heavy model on every call, even for simple tasks that a small model could handle.",
+      "key_concepts": [
+        "Help Harm",
+        "Large Reviewer",
+        "Step Editor",
+        "Structuring Problem",
+        "Tag Jev Decision-only",
+        "Taskbench Bench"
+      ],
+      "insights": {
+        "problem": "Existing works improve tool planning by adding a large reviewer model that checks every provisional call, or by structuring the problem with graphs and search-based methods.",
+        "approach": "We propose a JEV-based architecture that adds certainty to planning at lower cost.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Help Harm, Large Reviewer.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.17344",
+      "raw_id": "http://arxiv.org/abs/2612.17344v1",
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "authors": [
+        "Md Haider Zama",
+        "David Romero",
+        "Salman Khan",
+        "Ivan Laptev",
+        "Fabio Pizzati"
+      ],
+      "published_date": "2026-12-10T18:59:55Z",
+      "updated_date": "2026-12-10T18:59:55Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher through an exponential moving average of the student to benefit from improved physical plausibility. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.",
+      "url": "https://arxiv.org/abs/2612.17344v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17344v1",
+      "relevance_score": 0.637,
+      "processed_date": "2026-12-12",
+      "summary": "Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models. Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation.",
+      "key_concepts": [
+        "Diffusion Model",
+        "Adapt Pretrained",
+        "Additional Keyframe",
+        "Address Limitation",
+        "Alignment Baselines",
+        "Approaches Address"
+      ],
+      "insights": {
+        "problem": "Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models.",
+        "approach": "Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Diffusion Model, Adapt Pretrained.",
+        "results": "Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.17287",
+      "raw_id": "http://arxiv.org/abs/2612.17287v1",
+      "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+      "authors": [
+        "Masao Someki",
+        "Samuele Cornell",
+        "Kuang-Da Wang",
+        "Shinji Watanabe"
+      ],
+      "published_date": "2026-12-10T18:47:10Z",
+      "updated_date": "2026-12-10T18:47:10Z",
+      "categories": [
+        "cs.CL",
+        "eess.AS"
+      ],
+      "abstract": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by introducing \\textit{A}gentic ASR \\textit{T}uning for Research \\textit{LA}bor \\textit{S}caling (\\textit{ATLAS}), an open-source agent workflow built on ESPnet3 that automates iterative experimentation. Given a natural-language objective and an initial recipe, ATLAS executes experiments and accumulates empirical knowledge to guide subsequent decisions. We evaluate ATLAS in two complementary settings: low-resource ASR tasks on seven languages for assessing the agent's capability to autonomously adapt systems, and the 100-hour subset of LibriSpeech as a controlled setting for analyzing compute and research labor efficiency. We compare against Optuna, a standard hyperparameter-optimization framework, zero-shot multilingual ASR baselines and expert human tuning in terms of ASR performance. Results suggest that autonomous agents can reduce manual trial-and-error in low-resource ASR, approaching strong non-agent performance on most languages while requiring substantially less human effort.",
+      "url": "https://arxiv.org/abs/2612.17287v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17287v1",
+      "relevance_score": 0.637,
+      "processed_date": "2026-12-12",
+      "summary": "We tackle this bottleneck by introducing \\textit{A}gentic ASR \\textit{T}uning for Research \\textit{LA}bor \\textit{S}caling (\\textit{ATLAS}), an open-source agent workflow built on ESPnet3 that automates iterative experimentation. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. Results suggest that autonomous agents can reduce manual trial-and-error in low-resource ASR, approaching strong non-agent performance on most languages while requiring substantially less human effort. Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. Given a natural-language objective and an initial recipe, ATLAS executes experiments and accumulates empirical knowledge to guide subsequent decisions.",
+      "key_concepts": [
+        "Zero-shot",
+        "Research Labor",
+        "Accumulates Empirical",
+        "Adapting Specific",
+        "Agent Capability",
+        "Agent Workflow"
+      ],
+      "insights": {
+        "problem": "We tackle this bottleneck by introducing \\textit{A}gentic ASR \\textit{T}uning for Research \\textit{LA}bor \\textit{S}caling (\\textit{ATLAS}), an open-source agent workflow built on ESPnet3 that automates iterative experimentation.",
+        "approach": "This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Research Labor.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.17230",
+      "raw_id": "http://arxiv.org/abs/2612.17230v1",
+      "title": "Weight Space Misfolding",
+      "authors": [
+        "Chris von Csefalvay",
+        "Pranav Doma",
+        "Achyuthan Unni Krishnan",
+        "Tamas Foldi"
+      ],
+      "published_date": "2026-12-10T18:13:20Z",
+      "updated_date": "2026-12-10T18:13:20Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Weight space editing changes a neural network's knowledge, behaviour and alignment through direct modification of its weights. Model-mediated weight space manipulation, also known as weight space programming or intra-weight injection, has emerged as a capability of advanced frontier models. While it offers benefits for gradient-free adaptation, it also creates an opportunity for one model to induce unauthorised behaviour in another. We call this weight space misfolding, by analogy with protein misfolding in prion disease, and consider both direct interference and hypothetical onward propagation. The asymmetry between an attacker seeking a harmful intervention, who merely needs to generate the payload attack once, and a defender who needs to find that needle in the haystack of weights, creates an impossible choice for the latter: they can either prohibit weight editing altogether, forfeiting its benefits, or be bound to cover the burden and cost. We develop a threat model and a non-exhaustive taxonomy covering factual substitution, capability denial and selective omission, including offensive uses of selective unlearning, then illustrate it on the basis of three selected case studies using the IWIBench interface. We find that while targeted disruption is possible, the limitations in reliability and functional preservation are significant. While the cases explored in this paper do not demonstrate self-propagation or actual offensive capabilities, it is abundantly clear that the building blocks are present and identifiable in frontier models. While these cases by no means directly establish self-propagation, they show why imperfect editing capabilities can still pose a security risk. We examine defensive approaches, including control of the path from authorised editing to deployment, acceptance and recovery requirements and the implications for physical AI.",
+      "url": "https://arxiv.org/abs/2612.17230v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17230v1",
+      "relevance_score": 0.637,
+      "processed_date": "2026-12-12",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates weight space editing changes a neural network's knowledge, behaviour and alignment through direct modification of its weights. Model-mediated weight space manipulation, also known as weight space programming or intra-weight injection, has emerged as a capability of advanced frontier models. While it offers benefits for gradient-free adaptation, it also creates an opportunity for one model to induce unauthorised behaviour in another. We examine defensive approaches, including control of the path from authorised editing to deployment, acceptance and recovery requirements and the implications for physical AI. Weight space editing changes a neural network's knowledge, behaviour and alignment through direct modification of its weights.",
+      "key_concepts": [
+        "Manipulation",
+        "Space Misfolding",
+        "Weight Space",
+        "Space Programming",
+        "Substitution Capability Denial",
+        "Targeted Disruption"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "Model-mediated weight space manipulation, also known as weight space programming or intra-weight injection, has emerged as a capability of advanced frontier models.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Space Misfolding.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "We find that while targeted disruption is possible, the limitations in reliability and functional preservation are significant."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.17229",
+      "raw_id": "http://arxiv.org/abs/2612.17229v1",
+      "title": "A Judge Is All You Need: Adding Control to Editing Models without Paired Data",
+      "authors": [
+        "Chen Liu",
+        "Michael Fischer",
+        "Iliyan Georgiev",
+        "Anna Frühstück",
+        "Tobias Ritschel",
+        "Sam Sartor"
+      ],
+      "published_date": "2026-12-10T18:13:03Z",
+      "updated_date": "2026-12-10T18:13:03Z",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "abstract": "Modern image-editing models produce high-quality results from source images and text prompts, but text alone provides limited control over properties like lighting or pose. Adding such controls typically means training on paired source and edited images, which may not exist or may require expensive, task-specific pipelines. We propose a general framework for adding new control modalities to pre-trained image editing models without paired data. Our key insight is to replace supervision from ground-truth edits with two complementary objectives: a judge that measures whether a generated edit satisfies the target condition, and a distribution-matching regularizer that preserves the pre-trained model's realism. We build our judges on off-the-shelf models (e.g., a pose estimator) and use their predictions to provide differentiable feedback for fine-tuning the editing model. We demonstrate this framework across four distinct control modalities: mask-localized editing, lighting, human pose, and camera viewpoint. On in-the-wild images, our method outperforms task-specific models trained with paired data; applied zero-shot, it performs on par on specialized datasets. A user study confirms that our edits are on par with or preferred over those of task-specific and general-purpose editing baselines.",
+      "url": "https://arxiv.org/abs/2612.17229v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17229v1",
+      "relevance_score": 0.637,
+      "processed_date": "2026-12-12",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates modern image-editing models produce high-quality results from source images and text prompts, but text alone provides limited control over properties like lighting or pose. We propose a general framework for adding new control modalities to pre-trained image editing models without paired data. On in-the-wild images, our method outperforms task-specific models trained with paired data; applied zero-shot, it performs on par on specialized datasets. A user study confirms that our edits are on par with or preferred over those of task-specific and general-purpose editing baselines. Modern image-editing models produce high-quality results from source images and text prompts, but text alone provides limited control over properties like lighting or pose.",
+      "key_concepts": [
+        "Zero-shot",
+        "Adding Controls",
+        "Build Judges",
+        "Camera Viewpoint",
+        "Complementary Objectives",
+        "Condition Distribution-matching"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We propose a general framework for adding new control modalities to pre-trained image editing models without paired data.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Adding Controls.",
+        "results": "On in-the-wild images, our method outperforms task-specific models trained with paired data; applied zero-shot, it performs on par on specialized datasets.",
         "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
         "limitations": "Not specified in the available abstract."
       },
