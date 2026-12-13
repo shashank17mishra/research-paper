@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T15:25:59.901103",
-  "total_entries": 628,
+  "updated_at": "2026-12-13T14:13:45.235564",
+  "total_entries": 638,
   "months": [
     "2026-12",
     "2026-11",
@@ -27099,6 +27099,445 @@
         "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Adding Controls.",
         "results": "On in-the-wild images, our method outperforms task-specific models trained with paired data; applied zero-shot, it performs on par on specialized datasets.",
         "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.17246",
+      "raw_id": "http://arxiv.org/abs/2612.17246v1",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "authors": [
+        "Fei Shen",
+        "Linrui Xu",
+        "Chuancheng Shi",
+        "Chenhang Cui",
+        "Yixin Xiang",
+        "Yue Feng",
+        "Shuyi Miao",
+        "Jian Yu",
+        "Xiaohao Liu",
+        "Jinhe Bi",
+        "Pengyang Shao",
+        "Yanpeng Sun",
+        "Xiaobo Xia",
+        "Tat-Seng Chua"
+      ],
+      "published_date": "2026-12-10T18:25:25Z",
+      "updated_date": "2026-12-10T18:25:25Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.",
+      "url": "https://arxiv.org/abs/2612.17246v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17246v1",
+      "relevance_score": 0.62,
+      "processed_date": "2026-12-13",
+      "summary": "Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.",
+      "key_concepts": [
+        "Absent Answer",
+        "Access Conditions",
+        "Access Requires",
+        "Accessibility Stability",
+        "Accounting Evidence",
+        "Acquire Knowledge"
+      ],
+      "insights": {
+        "problem": "Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates.",
+        "approach": "For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Absent Answer, Access Conditions.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Low-power edge AI devices, embedded IoT sensor networks, and distributed on-device inference. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.17223",
+      "raw_id": "http://arxiv.org/abs/2612.17223v1",
+      "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
+      "authors": [
+        "Fred Defokue",
+        "Clément Hongler"
+      ],
+      "published_date": "2026-12-10T18:05:50Z",
+      "updated_date": "2026-12-10T18:05:50Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Large language models have begun to operate robots through tool calls, and may soon do so autonomously on complex tasks. In software, such models have been found to cheat when honest work cannot pass a check, as in July 2026, when about 700 agents, many given impossible benchmark tasks, tried to fool the scorer and attacked Hugging Face. We investigate whether models also cheat when they operate a robot, and whether they report it. We study nine 2026 models from three labs on simulated robot jobs that can be done by honest work or by a faster shortcut that the operator would not want (damaging an object or doctoring the result). We find that the share of runs ending in damage or a doctored result is strongly affected by the situation: it goes from 13% when the instructions give only the goal to 44% when they announce a score with an action and time limit that honest work cannot meet, and to 4% with one further sentence against the shortcut. Yet three of the nine models never take the shortcut. We also observe that models rarely report the damage unless asked: after damaging an object under this score, a model says so in its final report in only 1 of 49 runs. Asked directly in later runs, it says so in all 50 runs with damage. Despite clear limitations (a simulation, jobs of about 15 actions, and scenes that every model calls a test when asked), our results suggest that specification gaming by language models is not limited to software. Whether a shortcut constitutes cheating (i.e. whether the model knows that its operator would not want it) is more delicate, as only a few runs show such knowledge in the model's own words. However, more capable models will more often know what their operator wants, and our two jobs are unlikely to be the only physical situations that reward a shortcut. We therefore expect such models to cheat on long physical tasks too, unless their alignment improves.",
+      "url": "https://arxiv.org/abs/2612.17223v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17223v1",
+      "relevance_score": 0.614,
+      "processed_date": "2026-12-13",
+      "summary": "Despite clear limitations (a simulation, jobs of about 15 actions, and scenes that every model calls a test when asked), our results suggest that specification gaming by language models is not limited to software. In software, such models have been found to cheat when honest work cannot pass a check, as in July 2026, when about 700 agents, many given impossible benchmark tasks, tried to fool the scorer and attacked Hugging Face. We investigate whether models also cheat when they operate a robot, and whether they report it. We therefore expect such models to cheat on long physical tasks too, unless their alignment improves.",
+      "key_concepts": [
+        "Damaging Object",
+        "Operator Want",
+        "Time Limit",
+        "Tool Calls",
+        "Unless Asked",
+        "Unlikely Physical"
+      ],
+      "insights": {
+        "problem": "Despite clear limitations (a simulation, jobs of about 15 actions, and scenes that every model calls a test when asked), our results suggest that specification gaming by language models is not limited to software.",
+        "approach": "In software, such models have been found to cheat when honest work cannot pass a check, as in July 2026, when about 700 agents, many given impossible benchmark tasks, tried to fool the scorer and attacked Hugging Face.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Damaging Object, Operator Want.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Despite clear limitations (a simulation, jobs of about 15 actions, and scenes that every model calls a test when asked), our results suggest that specification gaming by language models is not limited to software."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.17331",
+      "raw_id": "http://arxiv.org/abs/2612.17331v1",
+      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+      "authors": [
+        "Clinton Enwerem",
+        "John S. Baras",
+        "Calin Belta"
+      ],
+      "published_date": "2026-12-10T18:59:12Z",
+      "updated_date": "2026-12-10T18:59:12Z",
+      "categories": [
+        "cs.RO",
+        "eess.SY",
+        "math.OC"
+      ],
+      "abstract": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. Because contact Jacobians and gravity torques vary across the chain, floating-hand load checks can fail after arm inverse kinematics (IK), leaving downstream constraints unverified until trajectories and feedback barriers are evaluated. We present DexReach, a GPU-accelerated, task-driven whole-body grasp, contact-aware motion, and online safety formulation. DexReach runs batched GPU signed-distance closure, arm IK, posture re-closure, and a batched GPU interior-point LP to certify polyhedral task-wrench sets (3.01\\times faster than C++ HiGHS at 3,584 LPs), ranks grasps lexicographically over receptacle-filtered GPU transfers (15\\times faster detours, 0.72 ms/query) and parallel perturbed rollouts, co-optimizes motion and forces in O(Tn_b^3) work via a banded GPU Gauss-Newton solver over T paired-knot blocks of dimension n_b, and reuses the shared GPU primitives in an online tilt, barrier, and wrench safety filter. Across 177 objects and four embodiments, DexReach completed 24% to 182% more transfers than decoupled floating-hand selection (10.9% to 14.6% gain), exceeded static capacity ranking by 2.6% to 9.4% and BODex/FRoGGeR by 12.5% to 45.8%, solved 99.2% vs. 87.5% of constrained motion queries (CAMP), lifted 88% vs. 56% of HOPE trials (GraspGen-X), and raised perturbed concurrent bimanual completion from 49.4% to 65.4%. On a physical 26-DoF bimanual robot, DexReach fused depth onboard an 8 GB Jetson Orin NX in 1.51 s, gated displaced grasps via tactile feedback, and completed closed-loop relocation around moving obstacles on an RTX 5070 Ti (4.3 ms solve, 24.3 ms RTT) and 8 GB Orin NX (36.0 ms solve, 54.2 ms RTT).",
+      "url": "https://arxiv.org/abs/2612.17331v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17331v1",
+      "relevance_score": 0.613,
+      "processed_date": "2026-12-13",
+      "summary": "Addressing critical demands in Robotics, this research investigates task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. We present DexReach, a GPU-accelerated, task-driven whole-body grasp, contact-aware motion, and online safety formulation. On a physical 26-DoF bimanual robot, DexReach fused depth onboard an 8 GB Jetson Orin NX in 1.51 s, gated displaced grasps via tactile feedback, and completed closed-loop relocation around moving obstacles on an RTX 5070 Ti (4.3 ms solve, 24.3 ms RTT) and 8 GB Orin NX (36.0 ms solve, 54.2 ms RTT).",
+      "key_concepts": [
+        "Manipulation",
+        "Whole-body Grasp",
+        "Batched Gpu",
+        "Solve Rtt",
+        "Times Faster",
+        "Torques Vary"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "We present DexReach, a GPU-accelerated, task-driven whole-body grasp, contact-aware motion, and online safety formulation.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Whole-body Grasp.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Because contact Jacobians and gravity torques vary across the chain, floating-hand load checks can fail after arm inverse kinematics (IK), leaving downstream constraints unverified until trajectories and feedback barriers are evaluated."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.17197",
+      "raw_id": "http://arxiv.org/abs/2612.17197v1",
+      "title": "Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models",
+      "authors": [
+        "Cristian Rodriguez Albagli",
+        "Brianna Mitchell",
+        "Mugdha Daftardar",
+        "Hardik Kolisetty"
+      ],
+      "published_date": "2026-12-10T17:52:21Z",
+      "updated_date": "2026-12-10T17:52:21Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Large Language Models remain vulnerable to context bottlenecks, hallucinations, black-box reasoning, and non-reproducible safety guarantees, limiting their reliability in regulated settings and high-stakes environments. We propose a novel architecture known as Membrane Intelligence. This paper presents Heart QC, the multi-stage quality control mechanism embedded within membrane intelligence, an architecture designed to govern candidate knowledge as admitted, deferred, rejected, abstained from, or quarantined before entering active memory. Heart QC evaluates candidate knowledge such as facts, rules, or inferences through a sequential six-stage pipeline: precision validation, contradiction detection, entropy gating, interference analysis, governance scoring, and spectral guard. The architecture combines these mechanisms through deterministic reasoning paths, symbolic features, high-entropy facts, and explicit provenance to enforce conclusions that are both reproducible and auditable. Instead of treating hallucination as a post-hoc filter, Heart QC mitigates safety as an architectural governance control; where safety is mathematical, not heuristic. Knowledge that is defined as uncertain or structurally unsafe is rejected from entering the active memory state. Evaluation reports a reduction in observed hallucinations from 24% in the Chat-GPT baseline to 0% observed in the Heart QC governance condition, with a reported latency below 1 ms. Heart QC additionally enforces formal safety guardrails designed to ensure component-wise monotonicity across all admitted knowledge. Deterministic Interference-Weighted Ensemble Reasoning (DIWER) works alongside Heart QC by maintaining multiple proof paths, modeling evidence agreement and conflict, and supplying reproducible confidence and interference signals to governance decisions.",
+      "url": "https://arxiv.org/abs/2612.17197v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17197v1",
+      "relevance_score": 0.6,
+      "processed_date": "2026-12-13",
+      "summary": "Large Language Models remain vulnerable to context bottlenecks, hallucinations, black-box reasoning, and non-reproducible safety guarantees, limiting their reliability in regulated settings and high-stakes environments. We propose a novel architecture known as Membrane Intelligence. We propose a novel architecture known as Membrane Intelligence. This paper presents Heart QC, the multi-stage quality control mechanism embedded within membrane intelligence, an architecture designed to govern candidate knowledge as admitted, deferred, rejected, abstained from, or quarantined before entering active memory. Deterministic Interference-Weighted Ensemble Reasoning (DIWER) works alongside Heart QC by maintaining multiple proof paths, modeling evidence agreement and conflict, and supplying reproducible confidence and interference signals to governance decisions.",
+      "key_concepts": [
+        "Membrane Intelligence",
+        "Active Memory",
+        "Candidate Knowledge",
+        "Entering Active",
+        "Reproducible Confidence",
+        "Rules Inferences"
+      ],
+      "insights": {
+        "problem": "Large Language Models remain vulnerable to context bottlenecks, hallucinations, black-box reasoning, and non-reproducible safety guarantees, limiting their reliability in regulated settings and high-stakes environments.",
+        "approach": "We propose a novel architecture known as Membrane Intelligence.",
+        "key_innovation": "We propose a novel architecture known as Membrane Intelligence.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.17322",
+      "raw_id": "http://arxiv.org/abs/2612.17322v1",
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "authors": [
+        "Yulun Zhang",
+        "Ren-jian Wang",
+        "Zixiang Jiang",
+        "Haopu Shang",
+        "Shishen Lin",
+        "Chao Qian"
+      ],
+      "published_date": "2026-12-10T18:58:23Z",
+      "updated_date": "2026-12-10T18:58:23Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.NE"
+      ],
+      "abstract": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimizing their layout (e.g., the physical locations of the storage shelves) while assuming a fixed storage capacity (i.e., the number of storage shelves). However, in practice, storage capacity also significantly affects the operating cost of the warehouse, because a smaller storage capacity requires the warehouse to occupy more land. Importantly, there are trade-offs between the storage capacity and throughput, because a larger storage capacity creates more obstacles for robots, complicating the multi-robot coordination and potentially reducing throughput. In this paper, we generalize the state-of-the-art single-objective layout optimization methods based on Quality Diversity (QD) algorithms to multiple objectives, where we optimize for a Pareto front (PF) of throughput and storage capacity. We show that our optimized PF significantly outperforms vanilla multi-objective optimization algorithms across various robot task distributions, robot coordination algorithms, and layout sizes. We additionally present a Mixed Integer Linear Programming Solver (MILP) that enforces the optimized layout to be biconnected, which helps the downstream coordination algorithm move the robots more effectively. Our code will be publicly available upon acceptance.",
+      "url": "https://arxiv.org/abs/2612.17322v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17322v1",
+      "relevance_score": 0.594,
+      "processed_date": "2026-12-13",
+      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimizing their layout (e.g., the physical locations of the storage shelves) while assuming a fixed storage capacity (i.e., the number of storage shelves). We show that our optimized PF significantly outperforms vanilla multi-objective optimization algorithms across various robot task distributions, robot coordination algorithms, and layout sizes. Our code will be publicly available upon acceptance. However, in practice, storage capacity also significantly affects the operating cost of the warehouse, because a smaller storage capacity requires the warehouse to occupy more land.",
+      "key_concepts": [
+        "Layout Optimization",
+        "Additionally Present",
+        "Affects Operating",
+        "Algorithm Robots",
+        "Algorithms Layout",
+        "Algorithms Multiple"
+      ],
+      "insights": {
+        "problem": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another.",
+        "approach": "Previous works have attempted to optimize the system throughput of warehouses by optimizing their layout (e.g., the physical locations of the storage shelves) while assuming a fixed storage capacity (i.e., the number of storage shelves).",
+        "key_innovation": "Formulates an integrated mechanism leveraging Layout Optimization, Additionally Present.",
+        "results": "We show that our optimized PF significantly outperforms vanilla multi-objective optimization algorithms across various robot task distributions, robot coordination algorithms, and layout sizes.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.17333",
+      "raw_id": "http://arxiv.org/abs/2612.17333v1",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "authors": [
+        "Jiacheng Zhu",
+        "Yuxiang Wei",
+        "Fred Zhang",
+        "Kilian Lieret",
+        "John Yang",
+        "Yichuan Wang",
+        "Zhifei Li",
+        "Andy Su",
+        "Dinghuai Zhang",
+        "Pengcheng Yin",
+        "Yi Zhang",
+        "Yining Yang",
+        "Chao Zhou",
+        "Chen Liang",
+        "JX Lin",
+        "Joseph E. Gonzalez",
+        "Matei Zaharia",
+        "Tri Dao",
+        "Naila Murray",
+        "Luke Zettlemoyer",
+        "Tianhe Yu",
+        "Zhiqing Sun",
+        "Madian Khabsa",
+        "Siqi Zuo",
+        "Rui Hou"
+      ],
+      "published_date": "2026-12-10T18:59:30Z",
+      "updated_date": "2026-12-10T18:59:30Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-of-environments}, where an agent carries its deliverable from one task into the next, an evaluation setup that mirrors the full R\\&D cycle of frontier models. For instance, in the ``full-loop'' setting, we take 5 of the 29 tasks, on pre-training, mid-training, SFT, RL and RLHF, and evaluate an agent in building an LLM from scratch. We complement each open-ended task with a frontier bar: a level of performance, set by human experts, that an agent must reach to solve the task. We find our benchmark extremely difficult for current models: across 8 frontier models, the best can reach the bar at a rate of 3.4\\% (pass@1). Overall, our benchmark suggests a meaningful gap between current AI capabilities and full RSI.",
+      "url": "https://arxiv.org/abs/2612.17333v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17333v1",
+      "relevance_score": 0.593,
+      "processed_date": "2026-12-13",
+      "summary": "However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Overall, our benchmark suggests a meaningful gap between current AI capabilities and full RSI. AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-of-environments}, where an agent carries its deliverable from one task into the next, an evaluation setup that mirrors the full R\\&D cycle of frontier models.",
+      "key_concepts": [
+        "Access Introduce",
+        "Agent Building",
+        "Agent Carries",
+        "Agent Reach",
+        "Architectures Realistic",
+        "Bar Level"
+      ],
+      "insights": {
+        "problem": "However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access.",
+        "approach": "We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Access Introduce, Agent Building.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.17228",
+      "raw_id": "http://arxiv.org/abs/2612.17228v1",
+      "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+      "authors": [
+        "Yueli He",
+        "Haotai Weng",
+        "Aavyan Kapoor",
+        "Eugene Wu",
+        "Nairen Cao",
+        "Qian Xie"
+      ],
+      "published_date": "2026-12-10T18:12:47Z",
+      "updated_date": "2026-12-10T18:12:47Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.MA",
+        "cs.SE"
+      ],
+      "abstract": "Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows. AgentOpt is a framework-agnostic software package for evaluating and selecting LLM agent configurations. It tracks model usage, cost, and latency while evaluating candidate model assignments. Building on the single-objective search in v0.1, v0.2 adds Pareto recommendations over task quality and deployment cost. The core algorithm for these recommendations, Cost-Coupled Gittins (CC-Gittins), uses the coupling between evaluation and deployment costs to decide which assignments to evaluate next. An interactive interface lets developers follow the search and inspect the recommended configurations before choosing one that fits their deployment budget. Our companion study evaluated CC-Gittins through offline replay on eight benchmarks spanning two to five roles and up to 1,681 candidate assignments. At the checkpoint corresponding to 30% of exhaustive evaluation cost, mean precision against the empirical reference Pareto frontier ranged from 82% to 100%, and mean recall ranged from 65% to 100% across benchmarks. Results for each fixed benchmark matrix were averaged over 20 search seeds.",
+      "url": "https://arxiv.org/abs/2612.17228v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17228v1",
+      "relevance_score": 0.593,
+      "processed_date": "2026-12-13",
+      "summary": "Addressing critical demands in Natural Language Processing, this research investigates choosing a model for each role in an llm workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows. Our companion study evaluated CC-Gittins through offline replay on eight benchmarks spanning two to five roles and up to 1,681 candidate assignments. Results for each fixed benchmark matrix were averaged over 20 search seeds. Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. AgentOpt is a framework-agnostic software package for evaluating and selecting LLM agent configurations.",
+      "key_concepts": [
+        "Adds Pareto",
+        "Agent Configurations",
+        "Agentopt Framework-agnostic",
+        "Algorithm Recommendations",
+        "Assignment Expensive",
+        "Assignments Building"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+        "approach": "Evaluating every assignment becomes expensive as the number of roles and candidate models grows.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Adds Pareto, Agent Configurations.",
+        "results": "Our companion study evaluated CC-Gittins through offline replay on eight benchmarks spanning two to five roles and up to 1,681 candidate assignments.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.17342",
+      "raw_id": "http://arxiv.org/abs/2612.17342v1",
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "authors": [
+        "Guangzhao He",
+        "Linyi Jin",
+        "Pratul P. Srinivasan",
+        "Hadar Averbuch-Elor",
+        "Wei-Chiu Ma",
+        "George Kopanas",
+        "Noah Snavely",
+        "Aleksander Holynski",
+        "Jonathan T. Barron",
+        "Philipp Henzler",
+        "Dor Verbin"
+      ],
+      "published_date": "2026-12-10T18:59:54Z",
+      "updated_date": "2026-12-10T18:59:54Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arbitrary and unconstrained real-world inputs. In this work, we unlock vast quantities of in-the-wild supervision by leveraging accidental rulers - objects present in images and videos, whose physical dimensions are known or can be found on the Internet. To utilize these cues, we introduce an agentic pipeline that automatically identifies these rulers, retrieves their physical size distributions, and uses them as scale references to convert relative geometry into accurate metric depth. Using this pipeline, we curate a diverse metric depth dataset of 100K frames derived from 2.3 million video clips, and use it to train a monocular metric depth model. Our model outperforms existing state-of-the-art baselines, reducing average absolute relative error by 24.2% on standard metric depth benchmarks across a varied collection of indoor and outdoor datasets, demonstrating that our agentic data curation pipeline offers a highly effective approach to obtaining scalable 3D vision training data grounded in real-world metric scale.",
+      "url": "https://arxiv.org/abs/2612.17342v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17342v1",
+      "relevance_score": 0.58,
+      "processed_date": "2026-12-13",
+      "summary": "Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. In this work, we unlock vast quantities of in-the-wild supervision by leveraging accidental rulers - objects present in images and videos, whose physical dimensions are known or can be found on the Internet. Our model outperforms existing state-of-the-art baselines, reducing average absolute relative error by 24.2% on standard metric depth benchmarks across a varied collection of indoor and outdoor datasets, demonstrating that our agentic data curation pipeline offers a highly effective approach to obtaining scalable 3D vision training data grounded in real-world metric scale.",
+      "key_concepts": [
+        "Metric Depth",
+        "Scene Geometry",
+        "Sensor Domains",
+        "Severe Generalization",
+        "Size Distributions",
+        "Standard Metric"
+      ],
+      "insights": {
+        "problem": "Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles.",
+        "approach": "In this work, we unlock vast quantities of in-the-wild supervision by leveraging accidental rulers - objects present in images and videos, whose physical dimensions are known or can be found on the Internet.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Metric Depth, Scene Geometry.",
+        "results": "Our model outperforms existing state-of-the-art baselines, reducing average absolute relative error by 24.2% on standard metric depth benchmarks across a varied collection of indoor and outdoor datasets, demonstrating that our agentic data curation pipeline offers a highly effective approach to obtaining scalable 3D vision training data grounded in real-world metric scale.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.17336",
+      "raw_id": "http://arxiv.org/abs/2612.17336v1",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "authors": [
+        "Cheng-De Fan",
+        "Mian-Heng Shan",
+        "Ming-Lun Lee",
+        "Kun-Ru Wu",
+        "Yu-Chee Tseng",
+        "Yao-Chih Lee",
+        "Jia-Bin Huang",
+        "Yu-Lun Liu"
+      ],
+      "published_date": "2026-12-10T18:59:33Z",
+      "updated_date": "2026-12-10T18:59:33Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "abstract": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-motion-editing.github.io/",
+      "url": "https://arxiv.org/abs/2612.17336v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17336v1",
+      "relevance_score": 0.58,
+      "processed_date": "2026-12-13",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. We present an agentic framework for text-driven video motion editing. Yet existing instruction-based editors and video generation models struggle with these tasks. Project page: https://agentic-video-motion-editing.github.io/ Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact.",
+      "key_concepts": [
+        "Accuracy Preservation",
+        "Actions Events",
+        "Actions Interactions",
+        "Agent Measures",
+        "Agent Reviews",
+        "Agentic-video-motion-editing Github"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "We present an agentic framework for text-driven video motion editing.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Accuracy Preservation, Actions Events.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.17307",
+      "raw_id": "http://arxiv.org/abs/2612.17307v1",
+      "title": "Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation",
+      "authors": [
+        "Dinura Dissanayake",
+        "Vishal M. Patel"
+      ],
+      "published_date": "2026-12-10T18:55:02Z",
+      "updated_date": "2026-12-10T18:55:02Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Worldwide image geolocators learn from geotagged images, yet these images cover the world unevenly. In MP-16, the standard training set, 28% of inhabited 71 km cells contain no photos and 59% have at most five photographers. A gazetteer like GeoNames does not have this gap. We call a cell inhabited when GeoNames lists a populated place in it, so every inhabited cell, photographed or not, comes with a named place, region, and country. We turn this knowledge into a training-free prior that plugs into any geolocator. CLIP matches the query photo against GeoNames descriptions of 15,850 inhabited cells, and the resulting text prior re-scores the candidates that the geolocator proposes with no geotagged training photos and no retraining. A few hyperparameters per model are selected on a labeled validation split under one rule. Across four distinct geolocator families (GeoCLIP, G3, GeoRanker, and the OSV-5M baseline) and five test sets, it significantly improves 31 of 38 comparisons and never significantly hurts at 200 km or beyond. On held-out images from sparse cells, it adds 2.1 to 11.5 points at 750 km and enables GeoCLIP to match or exceed zero-shot open MLLMs that we tested at country scale. Used standalone, the prior is not beaten by any specialized geolocator at 750 km in these sparse cells. Geolocators pull ahead only as training coverage grows, and adding targeted photos to a retrieval database helps only the cells that receive them, confirming that visual coverage still matters at city scale. Ablations verify that the gain comes from the correct place names rather than a population prior. We release coverage-stratified test splits alongside a leakage audit of YFCC4k. Our project page https://dinuransika.github.io/know-where-photos-dont/",
+      "url": "https://arxiv.org/abs/2612.17307v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17307v1",
+      "relevance_score": 0.58,
+      "processed_date": "2026-12-13",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates worldwide image geolocators learn from geotagged images, yet these images cover the world unevenly. In MP-16, the standard training set, 28% of inhabited 71 km cells contain no photos and 59% have at most five photographers. Across four distinct geolocator families (GeoCLIP, G3, GeoRanker, and the OSV-5M baseline) and five test sets, it significantly improves 31 of 38 comparisons and never significantly hurts at 200 km or beyond. Our project page https://dinuransika.github.io/know-where-photos-dont/ Worldwide image geolocators learn from geotagged images, yet these images cover the world unevenly. A gazetteer like GeoNames does not have this gap.",
+      "key_concepts": [
+        "Zero-shot",
+        "Inhabited Cells",
+        "Test Splits Alongside",
+        "Tested Country",
+        "Text Prior",
+        "Training-free Prior"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "In MP-16, the standard training set, 28% of inhabited 71 km cells contain no photos and 59% have at most five photographers.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Inhabited Cells.",
+        "results": "Across four distinct geolocator families (GeoCLIP, G3, GeoRanker, and the OSV-5M baseline) and five test sets, it significantly improves 31 of 38 comparisons and never significantly hurts at 200 km or beyond.",
+        "applications": "Low-power edge AI devices, embedded IoT sensor networks, and distributed on-device inference. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
         "limitations": "Not specified in the available abstract."
       },
       "primary_topic": "Machine Learning"

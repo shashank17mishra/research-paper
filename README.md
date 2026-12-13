@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[12 December 2026 Report](reports/2026/12/12/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[13 December 2026 Report](reports/2026/12/13/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/12/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/13/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/12/infographic.png)](reports/2026/12/12/infographic.png)
+[![Daily Infographic](reports/2026/12/13/infographic.png)](reports/2026/12/13/infographic.png)
 
 ---
 
@@ -26,8 +26,8 @@
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
 | **Artificial Intelligence (AI)** | `6` |
-| **Machine Learning (ML)** | `5` |
-| **Robotics** | `2` |
+| **Machine Learning (ML)** | `4` |
+| **Robotics** | `3` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **A Judge Is All You Need: Adding Control to Editing Models without Paired...** | `Machine Learning` | `0.64` | [arXiv](https://arxiv.org/abs/2612.17229v1) |
-| 2 | **Weight Space Misfolding** | `Machine Learning` | `0.64` | [arXiv](https://arxiv.org/abs/2612.17230v1) |
-| 3 | **ATLAS: Agentic ASR Tuning for Research Labor Scaling** | `Artificial Intelligence` | `0.64` | [arXiv](https://arxiv.org/abs/2612.17287v1) |
-| 4 | **SoPhy: Physically Plausible Video Generation via Self-Distillation** | `Machine Learning` | `0.64` | [arXiv](https://arxiv.org/abs/2612.17344v1) |
-| 5 | **Typed Plans, Lightweight Judges: Rethinking Representation and Verificat...** | `Artificial Intelligence` | `0.64` | [arXiv](https://arxiv.org/abs/2612.17231v1) |
+| 1 | **Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation** | `Machine Learning` | `0.58` | [arXiv](https://arxiv.org/abs/2612.17307v1) |
+| 2 | **Agentic Video Motion Editing with Point Tracks** | `Artificial Intelligence` | `0.58` | [arXiv](https://arxiv.org/abs/2612.17336v1) |
+| 3 | **MAGE: Metric Agentic Geometry Estimation using Accidental Rulers** | `Artificial Intelligence` | `0.58` | [arXiv](https://arxiv.org/abs/2612.17342v1) |
+| 4 | **AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Si...** | `Natural Language Processing` | `0.59` | [arXiv](https://arxiv.org/abs/2612.17228v1) |
+| 5 | **Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Mo...** | `Natural Language Processing` | `0.59` | [arXiv](https://arxiv.org/abs/2612.17333v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `628`
-- **Total Operational Runs**: `75 days`
+- **Total Papers Analyzed**: `638`
+- **Total Operational Runs**: `76 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
