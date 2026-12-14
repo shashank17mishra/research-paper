@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "total_papers": 110,
+  "total_papers": 120,
   "papers": [
     {
       "arxiv_id": "2612.02385",
@@ -5073,6 +5073,490 @@
         "results": "Across four distinct geolocator families (GeoCLIP, G3, GeoRanker, and the OSV-5M baseline) and five test sets, it significantly improves 31 of 38 comparisons and never significantly hurts at 200 km or beyond.",
         "applications": "Low-power edge AI devices, embedded IoT sensor networks, and distributed on-device inference. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
         "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.19032",
+      "raw_id": "http://arxiv.org/abs/2612.19032v1",
+      "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+      "authors": [
+        "Juncheng Mu",
+        "Chengyu Bai",
+        "Longfei Li",
+        "Chenxiao Zhang",
+        "Youliang Zhang",
+        "Shaoting Qiao",
+        "Heyuan Yao",
+        "Hao Luo",
+        "Zhilong Zhang",
+        "Guanghao Li",
+        "Shanghang Zhang",
+        "Boyi Li",
+        "Huazhe Xu",
+        "Qian Wang"
+      ],
+      "published_date": "2026-12-11T18:59:17Z",
+      "updated_date": "2026-12-11T18:59:17Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
+      "url": "https://arxiv.org/abs/2612.19032v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19032v1",
+      "relevance_score": 0.813,
+      "processed_date": "2026-12-14",
+      "summary": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data. Yet visual instruction following does not directly translate into effective closed-loop robot control. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models.",
+      "key_concepts": [
+        "Manipulation",
+        "Video Foundation",
+        "Visual Thought",
+        "Instruction Following",
+        "Pretrained Video",
+        "Robot Control"
+      ],
+      "insights": {
+        "problem": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations.",
+        "approach": "We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Video Foundation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.19034",
+      "raw_id": "http://arxiv.org/abs/2612.19034v1",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "authors": [
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "published_date": "2026-12-11T18:59:41Z",
+      "updated_date": "2026-12-11T18:59:41Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "abstract": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.",
+      "url": "https://arxiv.org/abs/2612.19034v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19034v1",
+      "relevance_score": 0.785,
+      "processed_date": "2026-12-14",
+      "summary": "This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention. Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery.",
+      "key_concepts": [
+        "Manipulation",
+        "Execution Feedback",
+        "Substantial Inference",
+        "Subtasks Policy",
+        "Success Points",
+        "Success Signals"
+      ],
+      "insights": {
+        "problem": "This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation.",
+        "approach": "We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Execution Feedback.",
+        "results": "Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.18943",
+      "raw_id": "http://arxiv.org/abs/2612.18943v1",
+      "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+      "authors": [
+        "Shengming Yin",
+        "Zhening Liu",
+        "Ningyuan Tang",
+        "Zekai Zhang",
+        "Yanran Zhang",
+        "Chenyang Zhu",
+        "Kun Yan",
+        "Xiao Xu",
+        "Jiahao Li",
+        "Kaiyuan Gao",
+        "Yuxiang Chen",
+        "Jie Zhang",
+        "Xiaoyue Chen",
+        "Zikai Zhou",
+        "Lihan Jiang",
+        "Donghao Zhou",
+        "Shuo Cao",
+        "Zihao Liu",
+        "Binxuan Zhao",
+        "Jiahao Wang",
+        "Qihang Ai",
+        "Rui Song",
+        "Yitong Wang",
+        "Zhendong Wang",
+        "Yan Shu",
+        "Zhouyang Li",
+        "Niantong Li",
+        "Weixu Qiao",
+        "Guangzheng Hu",
+        "Hu Wei",
+        "Yanan Wang",
+        "Bing Zhao",
+        "Yunfei Mao",
+        "Siyu Wang",
+        "Hongqing Chen",
+        "Chang Si",
+        "Zhixiang Ruan",
+        "Xing Wang",
+        "Langshi Chen",
+        "Man Yuan",
+        "Deqing Li",
+        "Yujia Wu",
+        "Keyue Jiang",
+        "Xingrui Wang",
+        "Kuan Zhou",
+        "Yu Wu",
+        "Hao Meng",
+        "Xiaofei Sun",
+        "Na Ni",
+        "Zenan Liu",
+        "Tingkun Wen",
+        "Xiaoxiao Xu",
+        "Lin Qu",
+        "Dayiheng Liu",
+        "An Yang",
+        "Fei Zong",
+        "Hongzhu Shi",
+        "Hai Xu",
+        "Wei Wang",
+        "Yichang Zhang",
+        "Jiamang Wang",
+        "Lionel M. Ni",
+        "Heung-Yeung Shum",
+        "Bo Zheng",
+        "Chenfei Wu"
+      ],
+      "published_date": "2026-12-11T18:09:33Z",
+      "updated_date": "2026-12-11T18:09:33Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editing, and transparent image generation in a single framework. To support general image generation, we use latent-aligned RGB and RGBA VAEs, allowing a model trained in the RGB latent space to adopt the RGBA decoder without retraining. Building on this alignment, we propose Decoupled RGB--RGBA Post-Training: raster-centric reinforcement learning and transparency-aware continual training proceed separately, and on-policy distillation unifies their capabilities, preserving RGB quality gains without RGBA-specific rewards. For fast inference, we design a hybrid-granularity causal attention: textual tokens follow a token-level causal mask to preserve semantic coherence, while image tokens use a chunk-level causal mask, which allows the input images and editing instructions to be pre-computed once as a static KV cache and reused across all denoising steps, thereby reducing inference latency. For 1024x1024 generation with eight same-resolution reference images, this yields a 6.70x end-to-end speedup over the full-attention baseline. The resulting model delivers strong performance, ranking first among open-source models on both text-to-image and single-image editing in LMArena.",
+      "url": "https://arxiv.org/abs/2612.18943v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18943v1",
+      "relevance_score": 0.751,
+      "processed_date": "2026-12-14",
+      "summary": "Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editing, and transparent image generation in a single framework. For 1024x1024 generation with eight same-resolution reference images, this yields a 6.70x end-to-end speedup over the full-attention baseline. The resulting model delivers strong performance, ranking first among open-source models on both text-to-image and single-image editing in LMArena. Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. This leaves the open-source community in need of a general, fast, and strong foundation model.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Foundation Model",
+        "Image Generation",
+        "Causal Mask",
+        "Generation Single",
+        "Tokens Use"
+      ],
+      "insights": {
+        "problem": "Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy.",
+        "approach": "To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editing, and transparent image generation in a single framework.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Foundation Model.",
+        "results": "For 1024x1024 generation with eight same-resolution reference images, this yields a 6.70x end-to-end speedup over the full-attention baseline.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.18954",
+      "raw_id": "http://arxiv.org/abs/2612.18954v1",
+      "title": "The Scar of RL: Membership Inference Attack for Reasoning Models",
+      "authors": [
+        "Ilia Mahrooghi",
+        "Emmanuel Abbe",
+        "Antoine Bosselut"
+      ],
+      "published_date": "2026-12-11T18:20:30Z",
+      "updated_date": "2026-12-11T18:20:30Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models. However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations. Existing membership inference attacks, developed primarily for pretraining and supervised fine-tuning, typically exploit reduced loss on observed target sequences. However, this principle does not translate directly to RL, where training optimizes rewards over model-generated trajectories rather than computing loss on fixed ground-truth sequences. To adapt membership inference to the RL regime, we examine how RL training leaves traces in generated outputs rather than loss values. We find that RL prompt exposure can leave complementary signals in the model's generated outputs, such as higher confidence in sampled continuations, more consistent solution paths and final answers, more saturated verifier outcomes, and reduced variance across independent rollouts. However, because the magnitude of these signatures varies substantially across model and tasks, no single signal reliably distinguishes seen prompts from unseen ones. In response, we introduce SCAR, which defines 15 measurable signatures of RL exposure, organized into four axes (Self-sharpening, Collapse, Answer saturation, and Rollout-sharpening), and combines them through label-free multi-axis aggregation, avoiding reliance on any single signature. Across eleven unsupervised aggregation rules, combining the four axes consistently improves macro-average performance over individual signatures. Evaluated on the task of prompt membership inference across diverse model-dataset pairs, our strongest aggregation reaches a mean ROC-AUC of 0.764, compared to 0.673 for the strongest individual baseline.",
+      "url": "https://arxiv.org/abs/2612.18954v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18954v1",
+      "relevance_score": 0.694,
+      "processed_date": "2026-12-14",
+      "summary": "However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations. In response, we introduce SCAR, which defines 15 measurable signatures of RL exposure, organized into four axes (Self-sharpening, Collapse, Answer saturation, and Rollout-sharpening), and combines them through label-free multi-axis aggregation, avoiding reliance on any single signature. Existing membership inference attacks, developed primarily for pretraining and supervised fine-tuning, typically exploit reduced loss on observed target sequences. Evaluated on the task of prompt membership inference across diverse model-dataset pairs, our strongest aggregation reaches a mean ROC-AUC of 0.764, compared to 0.673 for the strongest individual baseline.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Membership Inference",
+        "Generated Outputs",
+        "Strongest Individual",
+        "Supervised Fine-tuning",
+        "Target Sequences"
+      ],
+      "insights": {
+        "problem": "However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations.",
+        "approach": "In response, we introduce SCAR, which defines 15 measurable signatures of RL exposure, organized into four axes (Self-sharpening, Collapse, Answer saturation, and Rollout-sharpening), and combines them through label-free multi-axis aggregation, avoiding reliance on any single signature.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Membership Inference.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.18926",
+      "raw_id": "http://arxiv.org/abs/2612.18926v1",
+      "title": "Simulation and Planning of Soft Growing Robots with Movable Objects",
+      "authors": [
+        "Derek D. McTume",
+        "Yitian Gao",
+        "Laura H. Blumenschein",
+        "Zachary Kingston"
+      ],
+      "published_date": "2026-12-11T18:00:49Z",
+      "updated_date": "2026-12-11T18:00:49Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Soft growing robots, also known as vine robots, extend by everting from the tip, which lets them move through confined, cluttered spaces through their compliance. Existing models of vine robots have investigated navigation, where the environment is immovable, but not manipulation, where objects in the scene could be moved. This work first presents a vine simulator, built on an impulse-based contact formulation, in which rigid objects move according to their mass, inertia, and Coulomb friction in reponse to the vine's actuation. Second, building on this simulator, we propose an extension to prior GPU-parallel kinodynamic planning-as-design approaches to consider the pose of movable objects as well as multiple deployments, enabling multi-step manipulation planning. We demonstrate both the accuracy of our simulator against real trials and the effectiveness of our solver across simulated block puzzles. We release our implementation as open source.",
+      "url": "https://arxiv.org/abs/2612.18926v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18926v1",
+      "relevance_score": 0.694,
+      "processed_date": "2026-12-14",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates soft growing robots, also known as vine robots, extend by everting from the tip, which lets them move through confined, cluttered spaces through their compliance. Second, building on this simulator, we propose an extension to prior GPU-parallel kinodynamic planning-as-design approaches to consider the pose of movable objects as well as multiple deployments, enabling multi-step manipulation planning. This work first presents a vine simulator, built on an impulse-based contact formulation, in which rigid objects move according to their mass, inertia, and Coulomb friction in reponse to the vine's actuation. We release our implementation as open source.",
+      "key_concepts": [
+        "Manipulation",
+        "According Mass",
+        "Accuracy Simulator",
+        "Approaches Consider",
+        "Block Puzzles",
+        "Building Simulator"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "Second, building on this simulator, we propose an extension to prior GPU-parallel kinodynamic planning-as-design approaches to consider the pose of movable objects as well as multiple deployments, enabling multi-step manipulation planning.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, According Mass.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.19022",
+      "raw_id": "http://arxiv.org/abs/2612.19022v1",
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "authors": [
+        "Guoyue Xu",
+        "Renzheng Zhang",
+        "Yuhan Liu",
+        "Sobin Alosious",
+        "Mengzhao Jia",
+        "Zehong Wang",
+        "Qian Ouyang",
+        "Yanfang Ye",
+        "Meng Jiang",
+        "Tengfei Luo"
+      ],
+      "published_date": "2026-12-11T18:57:36Z",
+      "updated_date": "2026-12-11T18:57:36Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do. In each round, the agent defines a candidate polymer family with a substructure query and selects a batch of polymers ranked by a graph neural network (GNN) trained on MD data. It then revises its search from categorical MD outcomes, which indicate whether each result is above, near, or below a set target. We ran two independent campaigns, each with four thermal-conductivity targets from 0.45 to 0.60 W/(m K) and a budget of 80 MD evaluations. The agent cleared all four targets with 27 and 30 evaluations, respectively. In the first campaign, it explored aramids in all three rounds, and 12 of its 27 candidates were at or above 0.45 W/(m K), whereas none of 30 randomly selected polymers was. In the second, it explored para-aramids for three rounds without clearing 0.50 W/(m K), then switched to rigid-rod polyimides and cleared the remaining targets in one round. As a control for this switch, we continued down the GNN ranking of the para-aramid family without the agent. None of the 26 further candidates cleared the 0.55 W/(m K) target. Because the harness recorded each query, batch, and rationale before MD, the record shows how the agent made these search decisions.",
+      "url": "https://arxiv.org/abs/2612.19022v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19022v1",
+      "relevance_score": 0.687,
+      "processed_date": "2026-12-14",
+      "summary": "Addressing critical demands in Natural Language Processing, this research investigates polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 w/(m k). Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Because the harness recorded each query, batch, and rationale before MD, the record shows how the agent made these search decisions.",
+      "key_concepts": [
+        "Graph Neural Network",
+        "Large Language Model",
+        "Polymer Family",
+        "Starts Search",
+        "Structure-property Relationships",
+        "Substructure Query"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+        "approach": "Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Graph Neural Network, Large Language Model.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.18862",
+      "raw_id": "http://arxiv.org/abs/2612.18862v1",
+      "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
+      "authors": [
+        "Théo Danielou",
+        "Antoine Saporta",
+        "Pierre Manceron",
+        "Corentin Dancette"
+      ],
+      "published_date": "2026-12-11T17:15:46Z",
+      "updated_date": "2026-12-11T17:15:46Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "In medical imaging, text-prompted 3D segmentation models and 3D vision--language models (VLMs) promise natural-language interaction for radiologists, yet their benchmarks name organs or lesion classes or use whole reports, so whether they use anything beyond a class name remains untested. We test this with prompts that differ only in the location they state, following radiological conventions. LesionCompass converts lesion segmentation datasets into prompts and questions built so that each designates exactly its target lesions, and a model ignoring the location is penalized. Applied to AbdomenAtlas 3.0 and LIDC-IDRI, it yields LesionLoc-BodyCT: 4,257 CT scans, 14,737 lesions across five thoracic and abdominal organs, 60,877 text--mask pairs and 37,167 questions. Zero-shot, most dedicated models we tested fail to use the stated location, whereas a frontier LLM agent can, and training on LesionLoc-BodyCT partly closes this gap. LesionCompass' code and LesionLoc-BodyCT's data are publicly available at https://github.com/raidium-med/LesionCompass.",
+      "url": "https://arxiv.org/abs/2612.18862v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18862v1",
+      "relevance_score": 0.686,
+      "processed_date": "2026-12-14",
+      "summary": "Addressing critical demands in Computer Vision, this research investigates in medical imaging, text-prompted 3d segmentation models and 3d vision--language models (vlms) promise natural-language interaction for radiologists, yet their benchmarks name organs or lesion classes or use whole reports, so whether they use anything beyond a class name remains untested. We test this with prompts that differ only in the location they state, following radiological conventions. LesionCompass converts lesion segmentation datasets into prompts and questions built so that each designates exactly its target lesions, and a model ignoring the location is penalized. LesionCompass' code and LesionLoc-BodyCT's data are publicly available at https://github.com/raidium-med/LesionCompass.",
+      "key_concepts": [
+        "Zero-shot",
+        "Abdomenatlas Lidc-idri",
+        "Abdominal Organs",
+        "Applied Abdomenatlas",
+        "Available Https",
+        "Built Designates"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Computer Vision and existing computational workflows.",
+        "approach": "We test this with prompts that differ only in the location they state, following radiological conventions.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Abdomenatlas Lidc-idri.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Computer Vision"
+    },
+    {
+      "arxiv_id": "2612.18985",
+      "raw_id": "http://arxiv.org/abs/2612.18985v1",
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "authors": [
+        "Weiyang Jin",
+        "Haoyu Wu",
+        "Songchun Zhang",
+        "Jun-hao Zhuang",
+        "Yaowei Li",
+        "Zihan Su",
+        "Yuming Li",
+        "Haoran Li",
+        "Xinyu Lian",
+        "Xiaoxiao Ma",
+        "Sihan Xu",
+        "Shuai Liu",
+        "Haoyang Huang",
+        "Zeyue Xue",
+        "Nan Duan",
+        "Xihui Liu"
+      ],
+      "published_date": "2026-12-11T18:42:05Z",
+      "updated_date": "2026-12-11T18:42:05Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines conditioned on text and an initial frame. In ERWBench's motion-focused evaluation, it outperforms DreamDojo with an Overall score of 75.32 versus 58.79. To probe action following, we hold or reverse the commanded trajectory and generate counterfactual futures from the same initial frame. During continued world-action pretraining at a fixed update count, expanding Mixture-H from 10k to 982k distinct windows monotonically reduces held-out action loss from 0.02561 to 0.00781. In a RoboTwin fine-tuning pilot, replacing 20% of simulator head views raises clean Elo by +52 over simulator-only training, whereas larger quotas hurt clean performance despite gains under randomization. Together, these results point to a single world model as a data platform for both pretraining and task fine-tuning.",
+      "url": "https://arxiv.org/abs/2612.18985v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18985v1",
+      "relevance_score": 0.665,
+      "processed_date": "2026-12-14",
+      "summary": "In a RoboTwin fine-tuning pilot, replacing 20% of simulator head views raises clean Elo by +52 over simulator-only training, whereas larger quotas hurt clean performance despite gains under randomization. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. In ERWBench's motion-focused evaluation, it outperforms DreamDojo with an Overall score of 75.32 versus 58.79. Together, these results point to a single world model as a data platform for both pretraining and task fine-tuning. A realistic robot video does not tell a learner which actions were commanded or whether task success was verified.",
+      "key_concepts": [
+        "World Model",
+        "Action-conditioned Video",
+        "Achieves Higher",
+        "Action Following",
+        "Action Loss",
+        "Actions Commanded"
+      ],
+      "insights": {
+        "problem": "In a RoboTwin fine-tuning pilot, replacing 20% of simulator head views raises clean Elo by +52 over simulator-only training, whereas larger quotas hurt clean performance despite gains under randomization.",
+        "approach": "We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms.",
+        "key_innovation": "Formulates an integrated mechanism leveraging World Model, Action-conditioned Video.",
+        "results": "In ERWBench's motion-focused evaluation, it outperforms DreamDojo with an Overall score of 75.32 versus 58.79.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.18902",
+      "raw_id": "http://arxiv.org/abs/2612.18902v1",
+      "title": "Mobility-Aware Dependent Task Offloading in Edge Computing: A Digital Twin-Assisted Reinforcement Learning Approach",
+      "authors": [
+        "Xiangchun Chen",
+        "Jiannong Cao",
+        "Yuvraj Sahni",
+        "Mingjin Zhang",
+        "Zhixuan Liang",
+        "Lei Yang"
+      ],
+      "published_date": "2026-12-11T17:41:48Z",
+      "updated_date": "2026-12-11T17:41:48Z",
+      "categories": [
+        "cs.DC"
+      ],
+      "abstract": "Collaborative edge computing (CEC) has emerged as a promising paradigm, enabling edge nodes to collaborate and execute tasks from end devices. Task offloading is a fundamental problem in CEC that decides when and where tasks are executed upon the arrival of tasks. However, the mobility of users often results in unstable connections, leading to network failures and resource underutilization. Existing works have not adequately addressed joint mobility-aware dependent task offloading and network flow scheduling, resulting in network congestion and suboptimal performance. To address this, we formulate an online joint mobility-aware dependent task offloading and bandwidth allocation problem, to improve the quality of service by reducing task completion time and energy consumption. We introduce a Mobility-aware Digital Twin-assisted Deep Reinforcement Learning (MDT-DRL) algorithm. Our digital twin model equips the reinforcement learning process by providing future states of mobile users, enabling efficient offloading plans for adapting to the mobile CEC system. Experimental results on real-world and synthetic datasets show that MDT-DRL surpasses state-of-the-art baselines on average task completion time and energy consumption.",
+      "url": "https://arxiv.org/abs/2612.18902v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18902v1",
+      "relevance_score": 0.665,
+      "processed_date": "2026-12-14",
+      "summary": "Task offloading is a fundamental problem in CEC that decides when and where tasks are executed upon the arrival of tasks. To address this, we formulate an online joint mobility-aware dependent task offloading and bandwidth allocation problem, to improve the quality of service by reducing task completion time and energy consumption. Experimental results on real-world and synthetic datasets show that MDT-DRL surpasses state-of-the-art baselines on average task completion time and energy consumption. Collaborative edge computing (CEC) has emerged as a promising paradigm, enabling edge nodes to collaborate and execute tasks from end devices. However, the mobility of users often results in unstable connections, leading to network failures and resource underutilization.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Edge Computing",
+        "Mobility-aware Dependent",
+        "Algorithm Digital",
+        "Bandwidth Allocation",
+        "Cec Decides"
+      ],
+      "insights": {
+        "problem": "Task offloading is a fundamental problem in CEC that decides when and where tasks are executed upon the arrival of tasks.",
+        "approach": "To address this, we formulate an online joint mobility-aware dependent task offloading and bandwidth allocation problem, to improve the quality of service by reducing task completion time and energy consumption.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Edge Computing.",
+        "results": "Experimental results on real-world and synthetic datasets show that MDT-DRL surpasses state-of-the-art baselines on average task completion time and energy consumption.",
+        "applications": "Low-power edge AI devices, embedded IoT sensor networks, and distributed on-device inference.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.18893",
+      "raw_id": "http://arxiv.org/abs/2612.18893v1",
+      "title": "Dynamic Task Offloading in Edge Computing Based on Dependency-Aware Reinforcement Learning",
+      "authors": [
+        "Xiangchun Chen",
+        "Jiannong Cao",
+        "Yuvraj Sahni",
+        "Shan Jiang",
+        "Zhixuan Liang"
+      ],
+      "published_date": "2026-12-11T17:36:10Z",
+      "updated_date": "2026-12-11T17:36:10Z",
+      "categories": [
+        "cs.DC"
+      ],
+      "abstract": "Collaborative edge computing (CEC) is an emerging computing paradigm in which edge nodes collaborate to perform tasks from end devices. Task offloading decides when and at which edge node tasks are executed. Most existing studies assume task profiles and network conditions are known in advance, which can hardly adapt to dynamic real-world computation environments. Some learning-based methods use online task offloading without considering task dependency and network flow scheduling, leading to underutilized resources and flow congestion. We study Online Dependent Task Offloading (ODTO) in CEC, jointly optimizing network flow scheduling to optimize quality of service by reducing task completion time and energy consumption. The challenge of ODTO lies in how to offload dependent tasks and schedule network flows in dynamic networks. We model ODTO as the Markov Decision Process (MDP) and propose an Asynchronous Deep Progressive Reinforcement Learning (ADPRL) approach that optimize offloading and bandwidth decisions. We design a novel dependency-aware reward mechanism to address task dependency and dynamic network. Extensive experiments on Alibaba cluster trace dataset and synthetic dataset indicate that our algorithm outperforms heuristic and learning-based methods in average task completion time and energy consumption.",
+      "url": "https://arxiv.org/abs/2612.18893v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18893v1",
+      "relevance_score": 0.665,
+      "processed_date": "2026-12-14",
+      "summary": "The challenge of ODTO lies in how to offload dependent tasks and schedule network flows in dynamic networks. We design a novel dependency-aware reward mechanism to address task dependency and dynamic network. We design a novel dependency-aware reward mechanism to address task dependency and dynamic network. Extensive experiments on Alibaba cluster trace dataset and synthetic dataset indicate that our algorithm outperforms heuristic and learning-based methods in average task completion time and energy consumption. Collaborative edge computing (CEC) is an emerging computing paradigm in which edge nodes collaborate to perform tasks from end devices. Task offloading decides when and at which edge node tasks are executed.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Edge Computing",
+        "Adapt Dynamic",
+        "Algorithm Outperforms",
+        "Asynchronous Deep",
+        "Bandwidth Decisions"
+      ],
+      "insights": {
+        "problem": "The challenge of ODTO lies in how to offload dependent tasks and schedule network flows in dynamic networks.",
+        "approach": "We design a novel dependency-aware reward mechanism to address task dependency and dynamic network.",
+        "key_innovation": "We design a novel dependency-aware reward mechanism to address task dependency and dynamic network.",
+        "results": "Extensive experiments on Alibaba cluster trace dataset and synthetic dataset indicate that our algorithm outperforms heuristic and learning-based methods in average task completion time and energy consumption.",
+        "applications": "Low-power edge AI devices, embedded IoT sensor networks, and distributed on-device inference.",
+        "limitations": "Most existing studies assume task profiles and network conditions are known in advance, which can hardly adapt to dynamic real-world computation environments."
       },
       "primary_topic": "Machine Learning"
     }

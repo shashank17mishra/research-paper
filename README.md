@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[13 December 2026 Report](reports/2026/12/13/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[14 December 2026 Report](reports/2026/12/14/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/13/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/14/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/13/infographic.png)](reports/2026/12/13/infographic.png)
+[![Daily Infographic](reports/2026/12/14/infographic.png)](reports/2026/12/14/infographic.png)
 
 ---
 
@@ -25,10 +25,10 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `6` |
-| **Machine Learning (ML)** | `4` |
+| **Artificial Intelligence (AI)** | `4` |
+| **Machine Learning (ML)** | `5` |
 | **Robotics** | `3` |
-| **IoT & Edge AI** | `0` |
+| **IoT & Edge AI** | `2` |
 
 ---
 
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation** | `Machine Learning` | `0.58` | [arXiv](https://arxiv.org/abs/2612.17307v1) |
-| 2 | **Agentic Video Motion Editing with Point Tracks** | `Artificial Intelligence` | `0.58` | [arXiv](https://arxiv.org/abs/2612.17336v1) |
-| 3 | **MAGE: Metric Agentic Geometry Estimation using Accidental Rulers** | `Artificial Intelligence` | `0.58` | [arXiv](https://arxiv.org/abs/2612.17342v1) |
-| 4 | **AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Si...** | `Natural Language Processing` | `0.59` | [arXiv](https://arxiv.org/abs/2612.17228v1) |
-| 5 | **Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Mo...** | `Natural Language Processing` | `0.59` | [arXiv](https://arxiv.org/abs/2612.17333v1) |
+| 1 | **Dynamic Task Offloading in Edge Computing Based on Dependency-Aware Rein...** | `Machine Learning` | `0.67` | [arXiv](https://arxiv.org/abs/2612.18893v1) |
+| 2 | **Mobility-Aware Dependent Task Offloading in Edge Computing: A Digital Tw...** | `Machine Learning` | `0.67` | [arXiv](https://arxiv.org/abs/2612.18902v1) |
+| 3 | **Action-Conditioned Video World Model as a Generalist Robotic Data Platform** | `Machine Learning` | `0.67` | [arXiv](https://arxiv.org/abs/2612.18985v1) |
+| 4 | **LesionCompass: Probing Location Understanding in Text-Prompted 3D Medica...** | `Computer Vision` | `0.69` | [arXiv](https://arxiv.org/abs/2612.18862v1) |
+| 5 | **PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecula...** | `Natural Language Processing` | `0.69` | [arXiv](https://arxiv.org/abs/2612.19022v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `638`
-- **Total Operational Runs**: `76 days`
+- **Total Papers Analyzed**: `648`
+- **Total Operational Runs**: `77 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
