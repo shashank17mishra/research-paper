@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[14 December 2026 Report](reports/2026/12/14/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[15 December 2026 Report](reports/2026/12/15/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/14/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/15/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/14/infographic.png)](reports/2026/12/14/infographic.png)
+[![Daily Infographic](reports/2026/12/15/infographic.png)](reports/2026/12/15/infographic.png)
 
 ---
 
@@ -25,10 +25,10 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `4` |
-| **Machine Learning (ML)** | `5` |
-| **Robotics** | `3` |
-| **IoT & Edge AI** | `2` |
+| **Artificial Intelligence (AI)** | `1` |
+| **Machine Learning (ML)** | `1` |
+| **Robotics** | `9` |
+| **IoT & Edge AI** | `0` |
 
 ---
 
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Dynamic Task Offloading in Edge Computing Based on Dependency-Aware Rein...** | `Machine Learning` | `0.67` | [arXiv](https://arxiv.org/abs/2612.18893v1) |
-| 2 | **Mobility-Aware Dependent Task Offloading in Edge Computing: A Digital Tw...** | `Machine Learning` | `0.67` | [arXiv](https://arxiv.org/abs/2612.18902v1) |
-| 3 | **Action-Conditioned Video World Model as a Generalist Robotic Data Platform** | `Machine Learning` | `0.67` | [arXiv](https://arxiv.org/abs/2612.18985v1) |
-| 4 | **LesionCompass: Probing Location Understanding in Text-Prompted 3D Medica...** | `Computer Vision` | `0.69` | [arXiv](https://arxiv.org/abs/2612.18862v1) |
-| 5 | **PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecula...** | `Natural Language Processing` | `0.69` | [arXiv](https://arxiv.org/abs/2612.19022v1) |
+| 1 | **Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation** | `Robotics` | `0.73` | [arXiv](https://arxiv.org/abs/2612.22905v1) |
+| 2 | **Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Ma...** | `Robotics` | `0.73` | [arXiv](https://arxiv.org/abs/2612.22942v1) |
+| 3 | **Surround: Camera-Controllable 360° Video Generation from Sparse Views vi...** | `Machine Learning` | `0.73` | [arXiv](https://arxiv.org/abs/2612.22924v1) |
+| 4 | **Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-...** | `Robotics` | `0.75` | [arXiv](https://arxiv.org/abs/2612.22832v1) |
+| 5 | **ImPress: Imitation Learning from VR Human Demonstrations via Contact Pre...** | `Robotics` | `0.75` | [arXiv](https://arxiv.org/abs/2612.22931v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `648`
-- **Total Operational Runs**: `77 days`
+- **Total Papers Analyzed**: `658`
+- **Total Operational Runs**: `78 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
