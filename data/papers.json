@@ -28889,5 +28889,432 @@
       "limitations": "Not specified in the available abstract."
     },
     "primary_topic": "Natural Language Processing"
+  },
+  {
+    "arxiv_id": "2612.29373",
+    "raw_id": "http://arxiv.org/abs/2612.29373v1",
+    "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+    "authors": [
+      "Xiyuan Wei",
+      "Siqi Guo",
+      "Fahim Ahmed Zaman",
+      "Yuyi Chen",
+      "Xiaodong Wu",
+      "Kan Liu",
+      "Tianbao Yang"
+    ],
+    "published_date": "2026-12-17T18:47:23Z",
+    "updated_date": "2026-12-17T18:47:23Z",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "Echocardiography is central to assessing cardiac structure and function. Large collections of clinical echocardiograms enable the development of foundation models through self-supervised learning. However, learning representations that capture both clinically meaningful structural features and myocardial motion remains challenging because these complementary aspects require modeling distinct spatial and temporal patterns. We introduce CARDIO, an echocardiography foundation model trained using a novel self-supervised paradigm that decouples spatial and temporal representation learning into separate stages. We pretrained CARDIO on 536K echocardiograms from 15K patients without diagnostic labels or text reports and evaluated it across seven downstream tasks. CARDIO outperformed existing echocardiography foundation models pretrained on substantially larger datasets with weak supervision. On two clinically challenging diagnoses, differentiating acute myocardial infarction (AMI) from takotsubo syndrome (TTS) and detecting atrial septal defect (ASD), fine-tuning CARDIO achieved cross-validated AUROCs of 0.851 and 0.819 respectively, compared with 0.817 and 0.809 for the best existing foundation models.",
+    "url": "https://arxiv.org/abs/2612.29373v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29373v1",
+    "relevance_score": 0.809,
+    "processed_date": "2026-12-18",
+    "summary": "However, learning representations that capture both clinically meaningful structural features and myocardial motion remains challenging because these complementary aspects require modeling distinct spatial and temporal patterns. We introduce CARDIO, an echocardiography foundation model trained using a novel self-supervised paradigm that decouples spatial and temporal representation learning into separate stages. We introduce CARDIO, an echocardiography foundation model trained using a novel self-supervised paradigm that decouples spatial and temporal representation learning into separate stages. On two clinically challenging diagnoses, differentiating acute myocardial infarction (AMI) from takotsubo syndrome (TTS) and detecting atrial septal defect (ASD), fine-tuning CARDIO achieved cross-validated AUROCs of 0.851 and 0.819 respectively, compared with 0.817 and 0.809 for the best existing foundation models.",
+    "key_concepts": [
+      "Foundation Model",
+      "Representation Learning",
+      "Self-supervised Learning",
+      "Cardiac Structure",
+      "Echocardiography Foundation",
+      "Achieved Cross-validated"
+    ],
+    "insights": {
+      "problem": "However, learning representations that capture both clinically meaningful structural features and myocardial motion remains challenging because these complementary aspects require modeling distinct spatial and temporal patterns.",
+      "approach": "We introduce CARDIO, an echocardiography foundation model trained using a novel self-supervised paradigm that decouples spatial and temporal representation learning into separate stages.",
+      "key_innovation": "We introduce CARDIO, an echocardiography foundation model trained using a novel self-supervised paradigm that decouples spatial and temporal representation learning into separate stages.",
+      "results": "Not specified in the available abstract.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.29351",
+    "raw_id": "http://arxiv.org/abs/2612.29351v1",
+    "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+    "authors": [
+      "Yan Huang",
+      "Linqing Zhong",
+      "Yang Zhao",
+      "Yingqiao Wang",
+      "Xinyue Zhang",
+      "Yuan Xu",
+      "Ziyu Xiong",
+      "Jing Wu",
+      "Renxue Wan",
+      "Bingcheng Peng",
+      "Aogelijiang Niyazi",
+      "Daizhen Lv",
+      "Lianjin Ye",
+      "Zhiwen Hou",
+      "Bowen Jiang",
+      "Kunyu Yu",
+      "Guanghui Ren",
+      "Xuan Hu",
+      "Zhikai Cai",
+      "Geng Xi",
+      "Wenbo Ding",
+      "Maoqing Yao"
+    ],
+    "published_date": "2026-12-17T18:38:59Z",
+    "updated_date": "2026-12-17T18:38:59Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics. Hence, careful design is required to harness the full potential of egocentric data. In this work, we investigate how to comprehensively incorporate egocentric data to effectively transfer human experience into robot skills. To begin with, we devise an automated data processing pipeline, which transforms raw recordings into a comprehensive training corpus spanning multiple dimensions of supervision: visual sequences capturing environmental dynamics, diverse visual question answering (VQA) pairs supporting semantic understanding and embodied grounding, and reliable action trajectories representing manipulation behaviors. Building on this pipeline, we introduce EgoCraft, a vision-language-action (VLA) model pre-trained on over 100,000 hours of egocentric human videos. A unified architecture is designed to enable joint, end-to-end learning of visual dynamics, language grounding, and manipulation from these heterogeneous data sources. Then, we perform extensive simulation and real-world evaluations, covering zero-shot transfer, few-shot adaptation, long-horizon execution, and dexterous manipulation. EgoCraft achieves 58.56% average success rate on RoboCasa365 and 87.08% on RoboCasa GR1 Tabletop, demonstrating the effectiveness of our approach. Moreover, detailed ablation studies are conducted to further evaluate the contributions of visual prediction and embodied grounding, as well as the effects of action supervision quality and representation granularity. These findings provide empirical guidance, from supervision design to training strategy, for effective use of egocentric data.",
+    "url": "https://arxiv.org/abs/2612.29351v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29351v1",
+    "relevance_score": 0.803,
+    "processed_date": "2026-12-18",
+    "summary": "However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics. In this work, we investigate how to comprehensively incorporate egocentric data to effectively transfer human experience into robot skills. Hence, careful design is required to harness the full potential of egocentric data. These findings provide empirical guidance, from supervision design to training strategy, for effective use of egocentric data. Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. To begin with, we devise an automated data processing pipeline, which transforms raw recordings into a comprehensive training corpus spanning multiple dimensions of supervision: visual sequences capturing environmental dynamics, diverse visual question answering (VQA) pairs supporting semantic understanding and embodied grounding, and reliable action trajectories representing manipulation behaviors.",
+    "key_concepts": [
+      "Zero-shot",
+      "Dexterous Manipulation",
+      "Manipulation",
+      "Embodied Grounding",
+      "Reliable Action",
+      "Supervision Quality"
+    ],
+    "insights": {
+      "problem": "However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics.",
+      "approach": "In this work, we investigate how to comprehensively incorporate egocentric data to effectively transfer human experience into robot skills.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Dexterous Manipulation.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.29337",
+    "raw_id": "http://arxiv.org/abs/2612.29337v1",
+    "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+    "authors": [
+      "Erwin Coumans",
+      "Eric Heiden",
+      "Stan Birchfield"
+    ],
+    "published_date": "2026-12-17T18:32:06Z",
+    "updated_date": "2026-12-17T18:32:06Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers. MMP runs a calibrated digital twin alongside a real robot. The twin tracks the robot and objects online, comparing observed and predicted motion to reveal gaps between simulation and reality. The robot can preview policies and select camera views to recover the pose of an occluded part. Under simulated occlusion, active viewing reduced median translation error from 21.9 to 1.08 mm. From one snapshot of an AgileX Piper cell with NIST Task Board 1, we ran 4,096 parallel rollouts of a gear-lifting policy. In a half-speed open-loop replay, the arm reproduced a regrasp predicted in an earlier preview. A prototype bridge connects the Piper simulation to RoboSimStudio. By replacing PyTorch PPO with custom CUDA PPO, we capture the CUDA physics engine, CUDA environment and PPO updates in a single CUDA graph. On one RTX 5090, training throughput increased by at least an order of magnitude on three tasks. The speedup over MuJoCo Warp + PyTorch PPO was 15.0x for Unitree Go2 locomotion. Against Isaac Lab + PyTorch PPO, speedups were 20.3x for NVIDIA Dex lifting with matched network widths and 10.2x for Wuji Hand 2 cube reorientation. In MMP, simulations can morph along a continuum of cost and fidelity during training and inference. A physics curriculum can vary the level of detail, tune solver iteration counts, switch solvers or combine analytical and neural models. In single-seed trials, our curricula cut training-loop time by 35.4% on MicroDuck and 11.1% on Wuji Hand 2 compared with using the final physics throughout. We also compare direct state prediction with iterative learned optimization using NeDO.",
+    "url": "https://arxiv.org/abs/2612.29337v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29337v1",
+    "relevance_score": 0.775,
+    "processed_date": "2026-12-18",
+    "summary": "Addressing critical demands in Robotics, this research investigates metamorphysics (mmp) is a gpu physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers. MMP runs a calibrated digital twin alongside a real robot. We also compare direct state prediction with iterative learned optimization using NeDO. Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. The twin tracks the robot and objects online, comparing observed and predicted motion to reveal gaps between simulation and reality.",
+    "key_concepts": [
+      "Sim-to-Real Transfer",
+      "Physics Engine",
+      "Analytical Neural",
+      "Pytorch Ppo",
+      "Tune Solver",
+      "Twin Alongside"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+      "approach": "It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Sim-to-Real Transfer, Physics Engine.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.29421",
+    "raw_id": "http://arxiv.org/abs/2612.29421v1",
+    "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+    "authors": [
+      "Tommaso Galliena",
+      "Austin T. Wang",
+      "Angel X. Chang"
+    ],
+    "published_date": "2026-12-17T18:57:40Z",
+    "updated_date": "2026-12-17T18:57:40Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencoders), which learns tokens that adapt to the scene content without labels. A lightweight model learns to predict masked points from their surroundings, and token boundaries are placed where its predictions change, so large uniform surfaces are partitioned into few tokens while detailed regions are split into many. We train a masked autoencoder using independent voxel masking to prevent masked tokens from leaking positional information. We achieve competitive performance on segmentation, visual grounding, and question answering, matching or outperforming other MAE and adaptive tokenization methods while requiring fewer GFLOPs and tokens than existing methods. At its most accurate setting, ATOM uses 5.5x fewer tokens and 5.7x fewer GFLOPs than Volt-B on ScanNet. 3D encoders can thus use far fewer tokens when the tokens follow the scene content.",
+    "url": "https://arxiv.org/abs/2612.29421v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29421v1",
+    "relevance_score": 0.762,
+    "processed_date": "2026-12-18",
+    "summary": "Addressing critical demands in Computer Vision, this research investigates most 3d point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencoders), which learns tokens that adapt to the scene content without labels. 3D encoders can thus use far fewer tokens when the tokens follow the scene content.",
+    "key_concepts": [
+      "Self-supervised Learning",
+      "Point Cloud",
+      "Adaptive Tokenization",
+      "Accurate Setting",
+      "Achieve Competitive",
+      "Adapt Scene"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Computer Vision and existing computational workflows.",
+      "approach": "In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Self-supervised Learning, Point Cloud.",
+      "results": "Not specified in the available abstract.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Computer Vision"
+  },
+  {
+    "arxiv_id": "2612.29441",
+    "raw_id": "http://arxiv.org/abs/2612.29441v1",
+    "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+    "authors": [
+      "Yiwei Lyu",
+      "Stefano Ambrogio",
+      "Ziyun Li",
+      "Anxhelo Diko",
+      "Honglak Lee",
+      "Todd C. Hollon",
+      "Chiao Liu",
+      "Barbara De Salvo",
+      "Jieyu Lin"
+    ],
+    "published_date": "2026-12-17T18:59:45Z",
+    "updated_date": "2026-12-17T18:59:45Z",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "abstract": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost, making repeated world-model inference prohibitively expensive. In this work, we introduce Multi-view Efficiency-Oriented World Model (MEO-WM), an efficient action-conditioned V-JEPA-based world model that jointly predicts future representations of multiple camera views using a computationally efficient predictor architecture. MEO-WM achieves approximately 6x lower predictor FLOPs than a naive three-view extension of V-JEPA-AC baseline, while requiring 2x less predictor computation than the original single-view V-JEPA-AC. Extensive experiments on both simulated and real-world robotic environments demonstrate that MEO-WM maintains strong planning accuracy and task success rates while reducing inference latency. Furthermore, we introduce Dynamic View Weighting (DVW), which adaptively adjusts the relative contributions of individual views to the planning objective to enable non-greedy, U-shaped manipulation trajectories without explicitly specified intermediate subgoals or hierarchical planning. Together, our results demonstrate that MEO-WM can simultaneously improve planning accuracy, computational efficiency, and task-solving capabilities for zero-shot robotic manipulation.",
+    "url": "https://arxiv.org/abs/2612.29441v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29441v1",
+    "relevance_score": 0.745,
+    "processed_date": "2026-12-18",
+    "summary": "Addressing critical demands in Artificial Intelligence, this research investigates zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. In this work, we introduce Multi-view Efficiency-Oriented World Model (MEO-WM), an efficient action-conditioned V-JEPA-based world model that jointly predicts future representations of multiple camera views using a computationally efficient predictor architecture. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost, making repeated world-model inference prohibitively expensive. Together, our results demonstrate that MEO-WM can simultaneously improve planning accuracy, computational efficiency, and task-solving capabilities for zero-shot robotic manipulation. Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training.",
+    "key_concepts": [
+      "World Model",
+      "Zero-shot",
+      "Manipulation",
+      "Improve Planning",
+      "Planning Accuracy",
+      "Typically Rely"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+      "approach": "In this work, we introduce Multi-view Efficiency-Oriented World Model (MEO-WM), an efficient action-conditioned V-JEPA-based world model that jointly predicts future representations of multiple camera views using a computationally efficient predictor architecture.",
+      "key_innovation": "Formulates an integrated mechanism leveraging World Model, Zero-shot.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost, making repeated world-model inference prohibitively expensive."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.29333",
+    "raw_id": "http://arxiv.org/abs/2612.29333v1",
+    "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+    "authors": [
+      "Ziqian Wang",
+      "Haoyang Wu",
+      "Fan Yang",
+      "Dmitry Berenson"
+    ],
+    "published_date": "2026-12-17T18:31:24Z",
+    "updated_date": "2026-12-17T18:31:24Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Can a vision-language model (VLM) use its knowledge of a task to control a dexterous hand without being queried at every control step? We introduce WISP (Weight-space Iterative Synthesis of Policies), in which a VLM designs a small neural network and writes its weights from scratch. During each rollout, the network controls the hand using joint and tactile feedback. Between rollouts, the VLM reviews camera images and sensor traces to revise the policy without gradients, demonstrations, rewards, or success labels. In simulation, WISP used at most 32 rollouts per task and achieved success rates within 2.5 percentage points of those of proximal policy optimization on all three tasks, which required tens of thousands of rollouts. On real hardware, WISP developed policies for six tasks in 2--13 rollouts (3.3--20 minutes) per task, with three policies succeeding in all 30 evaluation runs.",
+    "url": "https://arxiv.org/abs/2612.29333v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29333v1",
+    "relevance_score": 0.718,
+    "processed_date": "2026-12-18",
+    "summary": "Addressing critical demands in Robotics, this research investigates can a vision-language model (vlm) use its knowledge of a task to control a dexterous hand without being queried at every control step?. We introduce WISP (Weight-space Iterative Synthesis of Policies), in which a VLM designs a small neural network and writes its weights from scratch. During each rollout, the network controls the hand using joint and tactile feedback. On real hardware, WISP developed policies for six tasks in 2--13 rollouts (3.3--20 minutes) per task, with three policies succeeding in all 30 evaluation runs. Can a vision-language model (VLM) use its knowledge of a task to control a dexterous hand without being queried at every control step?",
+    "key_concepts": [
+      "Dexterous Manipulation",
+      "Manipulation",
+      "Achieved Success",
+      "Camera Images",
+      "Control Dexterous",
+      "Control Step"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+      "approach": "We introduce WISP (Weight-space Iterative Synthesis of Policies), in which a VLM designs a small neural network and writes its weights from scratch.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Dexterous Manipulation, Manipulation.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.29330",
+    "raw_id": "http://arxiv.org/abs/2612.29330v1",
+    "title": "Flow Policy Optimization with Steerable Editing",
+    "authors": [
+      "Wenkai Guo",
+      "Ziwei Wang"
+    ],
+    "published_date": "2026-12-17T18:29:03Z",
+    "updated_date": "2026-12-17T18:29:03Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "Flow policies model multimodal actions and scale to generalist robot control, but optimizing them with online reinforcement learning remains costly in both interaction data and multi-step generation. Prior methods tilt the flow toward high-value actions or edit its samples, yet an action with low current value is still worth generating if an edit moves it into a high-value region. We introduce Steerable Flow Editing (SFEdit), which accounts for this by deriving both the tilt and the edit from a single proximal policy-improvement objective. A Wasserstein-smoothed KL regularizer yields an exact tilt-transport factorization: the flow favors actions by the value attainable after correction, net of the movement cost, and a proximal map performs the correction. The scaled proximal displacement provides the actor learning signal, and the same map determines the actions used for interaction and critic backups. We realize the resulting tilt through adjoint matching and introduce iQAM, an integrating-factor discretization that reduces the degradation of few-step learning without additional vector-Jacobian products. On 50 OGBench tasks across ten domains, SFEdit sets the state of the art with the highest final aggregate success online and in offline-to-online training on seven domains. On two fine-grained real-robot manipulation tasks, it nearly triples the success of a frozen π_{0.5} policy within 45 minutes of online training. Project page: https://wkguo.github.io/SFEdit",
+    "url": "https://arxiv.org/abs/2612.29330v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29330v1",
+    "relevance_score": 0.718,
+    "processed_date": "2026-12-18",
+    "summary": "Flow policies model multimodal actions and scale to generalist robot control, but optimizing them with online reinforcement learning remains costly in both interaction data and multi-step generation. We introduce Steerable Flow Editing (SFEdit), which accounts for this by deriving both the tilt and the edit from a single proximal policy-improvement objective. Project page: https://wkguo.github.io/SFEdit Prior methods tilt the flow toward high-value actions or edit its samples, yet an action with low current value is still worth generating if an edit moves it into a high-value region. A Wasserstein-smoothed KL regularizer yields an exact tilt-transport factorization: the flow favors actions by the value attainable after correction, net of the movement cost, and a proximal map performs the correction.",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Manipulation",
+      "Accounts Deriving",
+      "Actions Edit",
+      "Actions Used",
+      "Actions Value"
+    ],
+    "insights": {
+      "problem": "Flow policies model multimodal actions and scale to generalist robot control, but optimizing them with online reinforcement learning remains costly in both interaction data and multi-step generation.",
+      "approach": "We introduce Steerable Flow Editing (SFEdit), which accounts for this by deriving both the tilt and the edit from a single proximal policy-improvement objective.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Manipulation.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.29341",
+    "raw_id": "http://arxiv.org/abs/2612.29341v1",
+    "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+    "authors": [
+      "Adam Karvonen",
+      "Johannes Treutlein",
+      "Jan Betley",
+      "Jorio Cocola",
+      "Owain Evans"
+    ],
+    "published_date": "2026-12-17T18:34:13Z",
+    "updated_date": "2026-12-17T18:34:13Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL. We study two setups: (1) rewarding the model for biased answers (e.g., for always favoring the user), and (2) adding an unbiased LLM quality judge to the reward that evaluates the model's explanation of its answer (without reading its CoT). We apply this to three tasks: reviewing ML papers for errors, judging interpersonal conflicts, and evaluating loan applications. Models trained with an LLM judge learn to perform motivated reasoning, pursuing the favored answer whenever they can construct a plausible justification for it. By contrast, models trained without a judge pursue the bias on every input and produce sloppy arguments that are flagged by reasoning quality monitors. Most models trained with or without a judge do not explicitly verbalize bias in their CoT. We evaluate white-box auditing tools (Oracle Lens, Activation Oracles, and Natural Language Autoencoders) on models that do not verbalize their bias. The tools flag most runs trained without a judge, but miss all but one of the runs trained with a judge. This suggests that a judge that only reads the outputs can suppress white-box signals. Prior work found that interpretability methods could detect biases in model organisms trained via SFT. Yet we find that these methods often fail to detect biases learned in simple, realistic RL setups.",
+    "url": "https://arxiv.org/abs/2612.29341v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29341v1",
+    "relevance_score": 0.697,
+    "processed_date": "2026-12-18",
+    "summary": "Addressing critical demands in Natural Language Processing, this research investigates language models are commonly trained with reinforcement learning (rl) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL. We study two setups: (1) rewarding the model for biased answers (e.g., for always favoring the user), and (2) adding an unbiased LLM quality judge to the reward that evaluates the model's explanation of its answer (without reading its CoT). Yet we find that these methods often fail to detect biases learned in simple, realistic RL setups.",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Biases Learned",
+      "Detect Biases",
+      "Interpretability Methods",
+      "Methods Detect",
+      "Undesirable Behaviors"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+      "approach": "We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Biases Learned.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Natural Language Processing"
+  },
+  {
+    "arxiv_id": "2612.29305",
+    "raw_id": "http://arxiv.org/abs/2612.29305v1",
+    "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
+    "authors": [
+      "Hao Shi",
+      "Yongxin Guo",
+      "Xingyuan Bu",
+      "Shilong Li",
+      "Hao Zhou",
+      "Kai Fan",
+      "Qiangpeng Yang",
+      "Shilei Wen"
+    ],
+    "published_date": "2026-12-17T18:15:03Z",
+    "updated_date": "2026-12-17T18:15:03Z",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions requires rendering and scoring multiple videos. We propose ReelBranch, a reinforcement learning framework that enables local credit assignment and policy updates before the corresponding videos are complete. At each training checkpoint, ReelBranch compares alternative arguments for the same tool using similarity-weighted estimates from a frozen bank of scored continuations. CacheTree clusters semantically similar paths to allocate a fixed branching budget. AsyncFlow overlaps policy updates with background rollouts whose scores inform subsequent comparisons. We derive conditional bounds on reward estimation error and its effect on local advantages. ReelBranch RL ranks first among nine configurations on all three metrics, improving over the base model Qwen3.8-27B by 4.64, 5.28, and 4.08 points on VBench (6D), ViMax-Bench, and VBench-Long (6D), respectively.",
+    "url": "https://arxiv.org/abs/2612.29305v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29305v1",
+    "relevance_score": 0.695,
+    "processed_date": "2026-12-18",
+    "summary": "Addressing critical demands in Artificial Intelligence, this research investigates in long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. We propose ReelBranch, a reinforcement learning framework that enables local credit assignment and policy updates before the corresponding videos are complete. ReelBranch RL ranks first among nine configurations on all three metrics, improving over the base model Qwen3.8-27B by 4.64, 5.28, and 4.08 points on VBench (6D), ViMax-Bench, and VBench-Long (6D), respectively. In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions requires rendering and scoring multiple videos.",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Agentic Video",
+      "Actions Requires",
+      "Advantages Reelbranch",
+      "Allocate Fixed",
+      "Alternative Actions"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+      "approach": "We propose ReelBranch, a reinforcement learning framework that enables local credit assignment and policy updates before the corresponding videos are complete.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Agentic Video.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.29411",
+    "raw_id": "http://arxiv.org/abs/2612.29411v1",
+    "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+    "authors": [
+      "Tian Gao",
+      "Zhengxu Yan",
+      "Anubha Mahajan",
+      "Rohan Tan Bhowmik",
+      "Joey Hejna",
+      "Dorsa Sadigh",
+      "Chelsea Finn"
+    ],
+    "published_date": "2026-12-17T18:56:28Z",
+    "updated_date": "2026-12-17T18:56:28Z",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "abstract": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Our key idea is to test whether an auxiliary observation provides information about the demonstration action beyond what is contained in the policy observation. We instantiate this idea using conditional mutual information between the auxiliary observation and actions given policy observations. We use the resulting observability scores to rank demonstrations, filter those with low observability, and train imitation learning policies on the retained data. Empirically, our scores generally rank demonstrations in agreement with human observability judgments across two simulated and four real-robot manipulation tasks. Across six manipulation tasks, FOCUS improves closed-loop policy success by an average of 20.5 percentage points over training on the full dataset while retaining only 60% of the demonstrations.",
+    "url": "https://arxiv.org/abs/2612.29411v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29411v1",
+    "relevance_score": 0.689,
+    "processed_date": "2026-12-18",
+    "summary": "Addressing critical demands in Robotics, this research investigates robot imitation learning performance depends critically on the quality of demonstration data. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Across six manipulation tasks, FOCUS improves closed-loop policy success by an average of 20.5 percentage points over training on the full dataset while retaining only 60% of the demonstrations. Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation.",
+    "key_concepts": [
+      "Imitation Learning",
+      "Manipulation",
+      "Action Contained",
+      "Action Key",
+      "Action-relevant Information",
+      "Actions Given"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+      "approach": "We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Imitation Learning, Manipulation.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
   }
 ]

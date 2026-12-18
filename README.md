@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[17 December 2026 Report](reports/2026/12/17/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[18 December 2026 Report](reports/2026/12/18/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/17/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/18/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/17/infographic.png)](reports/2026/12/17/infographic.png)
+[![Daily Infographic](reports/2026/12/18/infographic.png)](reports/2026/12/18/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `6` |
-| **Machine Learning (ML)** | `4` |
-| **Robotics** | `4` |
+| **Artificial Intelligence (AI)** | `5` |
+| **Machine Learning (ML)** | `3` |
+| **Robotics** | `6` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietname...** | `Natural Language Processing` | `0.69` | [arXiv](https://arxiv.org/abs/2612.27085v1) |
-| 2 | **Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness fo...** | `Natural Language Processing` | `0.70` | [arXiv](https://arxiv.org/abs/2612.27098v1) |
-| 3 | **MOSAIC: Benchmarking Late-Bound Robotic Manipulation** | `Robotics` | `0.71` | [arXiv](https://arxiv.org/abs/2612.27226v1) |
-| 4 | **Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Sy...** | `Artificial Intelligence` | `0.72` | [arXiv](https://arxiv.org/abs/2612.27056v1) |
-| 5 | **SSUP3R: Geometric 3D Vision That Surpasses Its Supervision** | `Machine Learning` | `0.72` | [arXiv](https://arxiv.org/abs/2612.27153v1) |
+| 1 | **What Your Policy Cannot See: Robot Data Curation via Observability Estim...** | `Robotics` | `0.69` | [arXiv](https://arxiv.org/abs/2612.29411v1) |
+| 2 | **ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Genera...** | `Artificial Intelligence` | `0.69` | [arXiv](https://arxiv.org/abs/2612.29305v1) |
+| 3 | **To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Bias...** | `Natural Language Processing` | `0.70` | [arXiv](https://arxiv.org/abs/2612.29341v1) |
+| 4 | **Flow Policy Optimization with Steerable Editing** | `Robotics` | `0.72` | [arXiv](https://arxiv.org/abs/2612.29330v1) |
+| 5 | **WISP: Dexterous Manipulation Policies from Scratch via Weight Space Prog...** | `Robotics` | `0.72` | [arXiv](https://arxiv.org/abs/2612.29333v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `668`
-- **Total Operational Runs**: `79 days`
+- **Total Papers Analyzed**: `678`
+- **Total Operational Runs**: `80 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
