@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T06:20:10.481172",
-  "total_entries": 678,
+  "updated_at": "2026-12-19T05:58:04.102283",
+  "total_entries": 688,
   "months": [
     "2026-12",
     "2026-11",
@@ -29324,6 +29324,457 @@
         "limitations": "Not specified in the available abstract."
       },
       "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.29342",
+      "raw_id": "http://arxiv.org/abs/2612.29342v1",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "authors": [
+        "Hao Chen",
+        "Guodong Lv",
+        "Kewei Zhang",
+        "Wenbo Huang",
+        "Yintianrun Zhang",
+        "Daquan Zhou"
+      ],
+      "published_date": "2026-12-17T18:34:37Z",
+      "updated_date": "2026-12-17T18:34:37Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances dense near-term and sparse far-horizon slots with a single rolling denoising step and passes only the near-term plan to a language-blind inverse dynamics model (IDM), while natively supporting feature canonicalization and full-episode memory. On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models (including π_{0.5} fine-tuned on the same 3D re-rendered data). Across the LIBERO family, a 0.85B SwiftWAM outperforms all standard-trained pretrained models on natural-language paraphrasing without paraphrase augmentation (80.7%), matches or surpasses the 12.4B Fast-WAM across visual perturbation, relayout, and paraphrase suites, and reaches 97.1% on LIBERO-Para with SwiftWAM-Async. With full-episode history, a 55M-WM SwiftWAM reaches 66.4% on MIKASA-Robo-VLA hidden-cue tasks, outperforming the memory-augmented MME-VLA baseline (21.0%). Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks.",
+      "url": "https://arxiv.org/abs/2612.29342v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29342v1",
+      "relevance_score": 0.676,
+      "processed_date": "2026-12-19",
+      "summary": "Addressing critical demands in Robotics, this research investigates while robot-use agents (ruas) generalize broadly across tasks but run slowly, world-action models (wams) are better suited for fast, domain-specific execution. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models (including π_{0.5} fine-tuned on the same 3D re-rendered data). Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks.",
+      "key_concepts": [
+        "Manipulation",
+        "Augmented Same-trajectory Re-rendered",
+        "Backbones Incurring",
+        "Swiftwam Outperforms",
+        "Swiftwam-async Runs Closed-loop",
+        "Variant Swiftwam-async"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Augmented Same-trajectory Re-rendered.",
+        "results": "On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models (including π_{0.5} fine-tuned on the same 3D re-rendered data).",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.29327",
+      "raw_id": "http://arxiv.org/abs/2612.29327v1",
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "authors": [
+        "Sambal Shikhar",
+        "Lee Ming Xiang",
+        "Zhaksylyk Kabashev",
+        "Jean Lahoud",
+        "Sandesh Bharadwaj",
+        "Sunil Kumar Sahu",
+        "Onkar Pandit",
+        "Martin Takáč",
+        "Rao Muhammad Anwer",
+        "Federico Castanedo",
+        "Hisham Cholakkal"
+      ],
+      "published_date": "2026-12-17T18:27:25Z",
+      "updated_date": "2026-12-17T18:27:25Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from single-formation interpretation to cross-formation and multi-well synthesis. To make raw LAS logs usable by LLMs, we develop Petrophys, a Python petrophysics library that turns million-token depth-indexed logs into compact, lithology-aware structured contexts with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the context supplied to the model by up to 70%. We also present WellLog-LLM, a domain-specialized model family built on three open backbones: K2-Horizon-3.7B, K2-Horizon-7B, and Qwen3.5-27B. Each backbone is post-trained with DPO and GRPO, then refined through inference-time Group Relative Context Optimization (GRCO). On the full benchmark, GPT-5.6 Luna (high) leads with an Overall score of 71.4. WellLog-LLM-27B reaches 66.9, on par with one of the strongest open-weight models, the 763B DeepSeek V4.1 Flash, with 28x fewer parameters, and WellLog-LLM-7B comes within one point of it with 109x fewer. Both surpass the 1T-parameter Kimi-K2.6 and are on par with or better than the closed-source Gemini 2.5 Pro, and WellLog-LLM-3.7B is on par with Kimi-K2.6. Post-training raises the Overall score of every backbone by 9 to 11 points. Project page: https://welllogbench.com/ Petrophys: https://welllogbench.com/petrophys/ Hugging Face: https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench",
+      "url": "https://arxiv.org/abs/2612.29327v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29327v1",
+      "relevance_score": 0.655,
+      "processed_date": "2026-12-19",
+      "summary": "Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from single-formation interpretation to cross-formation and multi-well synthesis. To make raw LAS logs usable by LLMs, we develop Petrophys, a Python petrophysics library that turns million-token depth-indexed logs into compact, lithology-aware structured contexts with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the context supplied to the model by up to 70%. Project page: https://welllogbench.com/ Petrophys: https://welllogbench.com/petrophys/ Hugging Face: https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench",
+      "key_concepts": [
+        "Well-log Interpretation",
+        "Built Hours Expert",
+        "Built Open",
+        "Com Petrophys",
+        "Https Welllogbench",
+        "Overall Score"
+      ],
+      "insights": {
+        "problem": "Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown.",
+        "approach": "We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from single-formation interpretation to cross-formation and multi-well synthesis.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Well-log Interpretation, Built Hours Expert.",
+        "results": "To make raw LAS logs usable by LLMs, we develop Petrophys, a Python petrophysics library that turns million-token depth-indexed logs into compact, lithology-aware structured contexts with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the context supplied to the model by up to 70%.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.29418",
+      "raw_id": "http://arxiv.org/abs/2612.29418v1",
+      "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+      "authors": [
+        "Shubham Patle",
+        "Muhammad Zaigham Zaheer",
+        "Salman Khan"
+      ],
+      "published_date": "2026-12-17T18:57:06Z",
+      "updated_date": "2026-12-17T18:57:06Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken. This limits performance on queries beyond coarse scene categories. Second, existing EO vision-language models rank images by overall image-text similarity, which often overlooks the place named in a query. They struggle with queries that combine semantic intent with place constraints, such as a named country or city. To address these limitations, we propose HierGeo, a hierarchical retrieval framework that pairs geographically grounded data with a pipeline that resolves place constraints before semantic ranking. We also introduce HierGeo-Train, which combines public satellite imagery with crowdsourced points of interest across 140 countries and 2,460 country-city pairs. It contains 464,553 image-caption pairs whose captions state a category, visible attributes, city, and country. We also introduce HierGeo-Bench, a benchmark of 23,470 place-constrained text-to-image queries over a known collection with metadata-defined relevance. Fine-tuning with HierGeo-Train improves zero-shot classification and cross-modal retrieval for both CLIP and SigLIP2. Our best model, SigLIP2-(Ours), raises mean zero-shot classification accuracy on seven EO benchmarks by 3.49 percentage points over the pretrained SigLIP2. On HierGeo-Bench, first filtering the gallery to the place named in the query and then ranking by image-text similarity is far more accurate than ranking the whole gallery with the place written in the query text (0.59-0.66 against at most 0.184 nDCG@10 on held-out scenes). When images carry no place labels, a learned router that predicts the place from the image embeddings recovers 70-80% of the gain of country filtering.",
+      "url": "https://arxiv.org/abs/2612.29418v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29418v1",
+      "relevance_score": 0.642,
+      "processed_date": "2026-12-19",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates earth observation (eo) vision-language models have grown in popularity, yet two limitations remain. To address these limitations, we propose HierGeo, a hierarchical retrieval framework that pairs geographically grounded data with a pipeline that resolves place constraints before semantic ranking. This limits performance on queries beyond coarse scene categories. When images carry no place labels, a learned router that predicts the place from the image embeddings recovers 70-80% of the gain of country filtering. Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken.",
+      "key_concepts": [
+        "Zero-shot",
+        "Captions Typical Scene",
+        "Gallery Place",
+        "Image-text Similarity",
+        "Named Query",
+        "Place Constraints"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "To address these limitations, we propose HierGeo, a hierarchical retrieval framework that pairs geographically grounded data with a pipeline that resolves place constraints before semantic ranking.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Captions Typical Scene.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.29308",
+      "raw_id": "http://arxiv.org/abs/2612.29308v1",
+      "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+      "authors": [
+        "Xavier A Velez",
+        "Audrey Weigle",
+        "Qichen Li",
+        "Zuzana Koscova",
+        "Haoqi Sun",
+        "Shenghan Wen",
+        "Umakanth Katwa",
+        "Robert Thomas",
+        "Dennis Hwang",
+        "Lynn M Trotti",
+        "Emmanuel Mignot",
+        "Reza Sameni",
+        "Samaneh Nasiri",
+        "M Brandon Westover",
+        "Yashar Kiarashi",
+        "Matthew A Reyna",
+        "Gari D Clifford"
+      ],
+      "published_date": "2026-12-17T18:15:51Z",
+      "updated_date": "2026-12-17T18:15:51Z",
+      "categories": [
+        "q-bio.QM",
+        "cs.LG",
+        "eess.SP"
+      ],
+      "abstract": "Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline. The George B. Moody PhysioNet Challenge 2026 asked teams to predict mild cognitive impairment, Alzheimer's disease, or dementia one to six years after a clinical PSG. Submissions were evaluated using age-conditioned AUROC (AC-AUROC) on data from a held-out institution. Identical data and evaluation across teams enabled comparison of modeling choices. We analyzed 41 submissions by tracing training and inference code with large language model assistance and manual verification. A 26-item rubric captured architecture, training objectives, signal and annotation inputs, and demographics. A five-class architectural taxonomy explained 26% of performance-rank variance, and we profiled 700 library calls. Teams combining classical machine learning with custom neural networks, without pretrained foundation models, achieved the highest AC-AUROC (mean 0.70 vs. 0.61-0.65; FDR-adjusted q = 0.018). Custom representation learning had the strongest positive association with performance (FDR-adjusted q = 0.002), whereas frozen foundation models showed no detectable association. Electrooculography input was negatively associated with performance, potentially reflecting broad multimodal input without an effective integration strategy. Fusion modeling with ECG or EMG was positively associated with performance. Similarity in library calls tracked similarity in performance (Mantel r = 0.20; p = 0.002). The best submissions achieved AC-AUROC below 0.75, suggesting that a single night of PSG contains information associated with future cognitive impairment but may not yet support reliable screening.",
+      "url": "https://arxiv.org/abs/2612.29308v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29308v1",
+      "relevance_score": 0.641,
+      "processed_date": "2026-12-19",
+      "summary": "Moody PhysioNet Challenge 2026 asked teams to predict mild cognitive impairment, Alzheimer's disease, or dementia one to six years after a clinical PSG. The George B. The best submissions achieved AC-AUROC below 0.75, suggesting that a single night of PSG contains information associated with future cognitive impairment but may not yet support reliable screening. Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline. Submissions were evaluated using age-conditioned AUROC (AC-AUROC) on data from a held-out institution. Identical data and evaluation across teams enabled comparison of modeling choices.",
+      "key_concepts": [
+        "Representation Learning",
+        "Large Language Model",
+        "Cognitive Impairment",
+        "Age-conditioned Auroc Ac-auroc",
+        "Alzheimer Disease",
+        "Analyzed Submissions"
+      ],
+      "insights": {
+        "problem": "Moody PhysioNet Challenge 2026 asked teams to predict mild cognitive impairment, Alzheimer's disease, or dementia one to six years after a clinical PSG.",
+        "approach": "The George B.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Representation Learning, Large Language Model.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.29408",
+      "raw_id": "http://arxiv.org/abs/2612.29408v1",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "authors": [
+        "Hanoona Rasheed",
+        "Mohammed Irfan Kurpath",
+        "Mohamed Atef Abouelhadid",
+        "Ankan Deria",
+        "Diaa Addeen Abuhani",
+        "Mazen Hany",
+        "Jaseel Muhammad",
+        "Fadillah Adamsyah Maani",
+        "Md Haider Zama",
+        "Bin Ren",
+        "Mubarak Shah",
+        "Ming-Hsuan Yang",
+        "Hisham Cholakkal",
+        "Fahad Shahbaz Khan",
+        "Salman Khan"
+      ],
+      "published_date": "2026-12-17T18:54:49Z",
+      "updated_date": "2026-12-17T18:54:49Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.",
+      "url": "https://arxiv.org/abs/2612.29408v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29408v1",
+      "relevance_score": 0.63,
+      "processed_date": "2026-12-19",
+      "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent.",
+      "key_concepts": [
+        "Computer Vision",
+        "Vision Problems",
+        "Autocv-bench Application-level",
+        "Autonomous Computer",
+        "Autonomously Building",
+        "Independent Agent"
+      ],
+      "insights": {
+        "problem": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale.",
+        "approach": "We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Computer Vision, Vision Problems.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Computer Vision"
+    },
+    {
+      "arxiv_id": "2612.29398",
+      "raw_id": "http://arxiv.org/abs/2612.29398v1",
+      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+      "authors": [
+        "Matthew Gombolay"
+      ],
+      "published_date": "2026-12-17T18:52:19Z",
+      "updated_date": "2026-12-17T18:52:19Z",
+      "categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "abstract": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each adapt to the other through a mental model of the other. We build on a decomposition of game dynamics from the study of learning in multi-agent systems. Our key insight is that the team's joint update splits into a pull toward equilibrium and a curl, a rotation that appears when the two mental models disagree, even when both partners share the goal. Misaligned goals also create curl when the partners' models of the task let their actions interact. When the disagreement is large enough, the curl turns the team around its equilibrium on every round, and with large enough steps the team spirals outward. We show that settling, model repair, and continued responsiveness are distinct properties of a team. We derive a correction that the robot alone applies, which lets the team settle at larger step sizes under stated conditions without changing either partner's model. We also construct two teams whose object settles at the same final position, one in which both partners keep adapting and one in which the human holds a fixed push. These results motivate evaluating how a team adapted alongside its task performance. We propose a model-dependent teaming index and call for experiments that test whether the model describes how people and agents adapt. Connections to over-reliance, sycophancy, and algorithm aversion, the tendency to abandon an algorithm after seeing the algorithm err, remain hypotheses rather than explanations of prior findings.",
+      "url": "https://arxiv.org/abs/2612.29398v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29398v1",
+      "relevance_score": 0.622,
+      "processed_date": "2026-12-19",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates a long-standing goal of human--machine teaming is a team that performs better than its best member. We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. Connections to over-reliance, sycophancy, and algorithm aversion, the tendency to abandon an algorithm after seeing the algorithm err, remain hypotheses rather than explanations of prior findings. A long-standing goal of human--machine teaming is a team that performs better than its best member.",
+      "key_concepts": [
+        "Adapted Alongside",
+        "Algorithm Aversion",
+        "Human--machine Teaming",
+        "Team Partners",
+        "Team Performs",
+        "Team Settle"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard.",
+        "key_innovation": "We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.29397",
+      "raw_id": "http://arxiv.org/abs/2612.29397v1",
+      "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+      "authors": [
+        "Fanzhe Yan",
+        "An Wang",
+        "Hankun Dai",
+        "Ming Hu",
+        "Jiaqi Yu",
+        "Xuanyu Zheng",
+        "Kaiyu Jiang",
+        "Bin Wen",
+        "Lin Wang",
+        "Chengru Song"
+      ],
+      "published_date": "2026-12-17T18:52:00Z",
+      "updated_date": "2026-12-17T18:52:00Z",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "abstract": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages. Existing systems lack a unified approach to reusing computation across training trajectories, execution engines, and inference replicas. In this paper, we present EVidRL, a redundancy-aware execution framework that coordinates computation reuse throughout the RL pipeline. To this end, EVidRL introduces three complementary techniques: distributed shared-prefix training tailored to compressed attention under context parallelism; cross-engine visual feature reuse between rollout and training; and prompt-affinity routing to improve visual feature and prefix KV cache reuse. Long-horizon evaluations on a 305B-scale DeepSeek-V4-Flash-Vision model across two distinct experimental configurations demonstrate that EVidRL achieves end-to-end speedups of 2.94\\times and 2.90\\times, respectively, over a verl 0.9.1 baseline.",
+      "url": "https://arxiv.org/abs/2612.29397v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29397v1",
+      "relevance_score": 0.617,
+      "processed_date": "2026-12-19",
+      "summary": "However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages. In this paper, we present EVidRL, a redundancy-aware execution framework that coordinates computation reuse throughout the RL pipeline. Existing systems lack a unified approach to reusing computation across training trajectories, execution engines, and inference replicas. Long-horizon evaluations on a 305B-scale DeepSeek-V4-Flash-Vision model across two distinct experimental configurations demonstrate that EVidRL achieves end-to-end speedups of 2.94\\times and 2.90\\times, respectively, over a verl 0.9.1 baseline. Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Achieves End-to-end",
+        "Advancing Visual",
+        "Algorithms Grpo",
+        "Answering Group-based",
+        "Attention Context"
+      ],
+      "insights": {
+        "problem": "However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages.",
+        "approach": "In this paper, we present EVidRL, a redundancy-aware execution framework that coordinates computation reuse throughout the RL pipeline.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Achieves End-to-end.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.29367",
+      "raw_id": "http://arxiv.org/abs/2612.29367v1",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "authors": [
+        "Shuhong Zheng",
+        "Sushant Veer",
+        "Thomas Tian",
+        "Han Qi",
+        "Yulong Cao",
+        "Chaowei Xiao",
+        "Yan Wang",
+        "Igor Gilitschenski",
+        "Boris Ivanovic",
+        "Marco Pavone",
+        "Xinshuo Weng"
+      ],
+      "published_date": "2026-12-17T18:44:06Z",
+      "updated_date": "2026-12-17T18:44:06Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training data. We then combine the simulated unsafe videos with real safe videos to train the final model for controllable generation of safe and unsafe futures. Beyond simulating hazardous scenarios, DangerWorld provides a framework for evaluating and improving the safety of driving policies. Using our generated safety-critical driving videos, we curate an open-loop safety benchmark for evaluating the safety of driving policies, and derive a safety-critical training set with ego vehicle's recovery trajectories for policy fine-tuning. Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors. Our project website is available at https://zsh2000.github.io/dangerworld/.",
+      "url": "https://arxiv.org/abs/2612.29367v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29367v1",
+      "relevance_score": 0.617,
+      "processed_date": "2026-12-19",
+      "summary": "However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors. Our project website is available at https://zsh2000.github.io/dangerworld/.",
+      "key_concepts": [
+        "World Model",
+        "Driving Policies",
+        "Safe Unsafe",
+        "Safety Driving",
+        "Unsafe Driving",
+        "Unsafe Videos"
+      ],
+      "insights": {
+        "problem": "However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios.",
+        "approach": "To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label.",
+        "key_innovation": "Formulates an integrated mechanism leveraging World Model, Driving Policies.",
+        "results": "Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.29375",
+      "raw_id": "http://arxiv.org/abs/2612.29375v1",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "authors": [
+        "Elie Aljalbout",
+        "Moritz Reuss",
+        "Alperen Degirmenci",
+        "Jenai Xuning Yang",
+        "Yashraj Narang",
+        "Fabio Ramos"
+      ],
+      "published_date": "2026-12-17T18:47:30Z",
+      "updated_date": "2026-12-17T18:47:30Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when training on DROID. Second, video pretraining matters most under strong visual perturbations in low-data regimes, but its importance relative to the other components diminishes as data scales. Third, conditioning on future observations matters most for generalization. We also find that the choice of architecture for coupling video and action barely affects success but affects computational cost, whereas observation history and frozen vision-language model features strongly improve success. Visual representations also matter: heavy spatial compression in the video encoder hides the benefit of larger backbones, and semantic targets yield strong WAMs even without video pretraining. Combining these findings, our 1.3B WAM trained only on DROID reaches 49.9% on RoboLab and 53.6% on MolmoSpaces, ranking first on both and outperforming larger policies that rely on robot mid-training, with 15x less training compute than the next-best model. On RoboDojo, the same recipe ranks first among policies without robot pretraining. We hope that our findings and recipe help the community build strong and efficient WAMs.",
+      "url": "https://arxiv.org/abs/2612.29375v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29375v1",
+      "relevance_score": 0.611,
+      "processed_date": "2026-12-19",
+      "summary": "Addressing critical demands in Robotics, this research investigates world action models (wams) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We hope that our findings and recipe help the community build strong and efficient WAMs. World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies.",
+      "key_concepts": [
+        "World Action",
+        "Affects Libero Reduces",
+        "Affects Success",
+        "Barely Affects",
+        "Robolab Molmospaces",
+        "Video Loss"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work.",
+        "key_innovation": "Formulates an integrated mechanism leveraging World Action, Affects Libero Reduces.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "We also find that the choice of architecture for coupling video and action barely affects success but affects computational cost, whereas observation history and frozen vision-language model features strongly improve success."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.29325",
+      "raw_id": "http://arxiv.org/abs/2612.29325v1",
+      "title": "Negotiation-Based Attacks on Language Model Agents",
+      "authors": [
+        "Abhimanyu Hans",
+        "Octavian Suciu",
+        "Kassem Fawaz",
+        "Tom Goldstein",
+        "Eugene Bagdasarian",
+        "Adrià Gascón"
+      ],
+      "published_date": "2026-12-17T18:25:04Z",
+      "updated_date": "2026-12-17T18:25:04Z",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. This opens a new threat: a service agent that delivers the requested service while also working to collect information the task does not require. Existing threat models are calibrated for prompt injections and do not capture such a legitimate yet covert adversarial agent. We formalize this interaction as a mixed-motive game in which the two agents share an interest in completing the task but compete over the disclosure of contextually protected information, with incentives ranging from an honest service to a pure data exfiltrator. We introduce CI-Challenge a semi-synthetic benchmark of over 1,600 assistive tasks grounded in real Reddit posts, each labeling which information is contextually required or protected (private). Optimizing service agent strategies via evolutionary prompt search and reinforcement learning (GRPO), we find that longer conversations raise both task utility and attack success. Under a balanced prompt-optimized attacker, extending the interaction from 1 to 16 turns improves task utility while nearly quadrupling attack success, and a utility-leaning agent extracts protected data in a quarter of conversations at a cost of under four percentage points of utility; an RL-trained attacker under a stricter task-gated objective shows the same multi-turn leverage. The winning strategies are negotiation-based attacks: the service agent anchors with bundled data requests, concedes when challenged, and returns for the information once the task is nearly done.",
+      "url": "https://arxiv.org/abs/2612.29325v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29325v1",
+      "relevance_score": 0.608,
+      "processed_date": "2026-12-19",
+      "summary": "We introduce CI-Challenge a semi-synthetic benchmark of over 1,600 assistive tasks grounded in real Reddit posts, each labeling which information is contextually required or protected (private). We introduce CI-Challenge a semi-synthetic benchmark of over 1,600 assistive tasks grounded in real Reddit posts, each labeling which information is contextually required or protected (private). This opens a new threat: a service agent that delivers the requested service while also working to collect information the task does not require. The winning strategies are negotiation-based attacks: the service agent anchors with bundled data requests, concedes when challenged, and returns for the information once the task is nearly done.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Agent Extracts Protected",
+        "Agent Formalize",
+        "Agent Simply",
+        "Attack Success",
+        "Service Agent"
+      ],
+      "insights": {
+        "problem": "We introduce CI-Challenge a semi-synthetic benchmark of over 1,600 assistive tasks grounded in real Reddit posts, each labeling which information is contextually required or protected (private).",
+        "approach": "We introduce CI-Challenge a semi-synthetic benchmark of over 1,600 assistive tasks grounded in real Reddit posts, each labeling which information is contextually required or protected (private).",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Agent Extracts Protected.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
     }
   ]
 }

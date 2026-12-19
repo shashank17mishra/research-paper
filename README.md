@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[18 December 2026 Report](reports/2026/12/18/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[19 December 2026 Report](reports/2026/12/19/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/18/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/19/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/18/infographic.png)](reports/2026/12/18/infographic.png)
+[![Daily Infographic](reports/2026/12/19/infographic.png)](reports/2026/12/19/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `5` |
-| **Machine Learning (ML)** | `3` |
-| **Robotics** | `6` |
+| **Artificial Intelligence (AI)** | `6` |
+| **Machine Learning (ML)** | `7` |
+| **Robotics** | `3` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **What Your Policy Cannot See: Robot Data Curation via Observability Estim...** | `Robotics` | `0.69` | [arXiv](https://arxiv.org/abs/2612.29411v1) |
-| 2 | **ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Genera...** | `Artificial Intelligence` | `0.69` | [arXiv](https://arxiv.org/abs/2612.29305v1) |
-| 3 | **To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Bias...** | `Natural Language Processing` | `0.70` | [arXiv](https://arxiv.org/abs/2612.29341v1) |
-| 4 | **Flow Policy Optimization with Steerable Editing** | `Robotics` | `0.72` | [arXiv](https://arxiv.org/abs/2612.29330v1) |
-| 5 | **WISP: Dexterous Manipulation Policies from Scratch via Weight Space Prog...** | `Robotics` | `0.72` | [arXiv](https://arxiv.org/abs/2612.29333v1) |
+| 1 | **Negotiation-Based Attacks on Language Model Agents** | `Machine Learning` | `0.61` | [arXiv](https://arxiv.org/abs/2612.29325v1) |
+| 2 | **WAMology: What Matters in World Action Modeling** | `Robotics` | `0.61` | [arXiv](https://arxiv.org/abs/2612.29375v1) |
+| 3 | **DangerWorld for Safer Policy: Learning Safety-critical World Models for ...** | `Machine Learning` | `0.62` | [arXiv](https://arxiv.org/abs/2612.29367v1) |
+| 4 | **EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage ...** | `Machine Learning` | `0.62` | [arXiv](https://arxiv.org/abs/2612.29397v1) |
+| 5 | **Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt** | `Artificial Intelligence` | `0.62` | [arXiv](https://arxiv.org/abs/2612.29398v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `678`
-- **Total Operational Runs**: `80 days`
+- **Total Papers Analyzed**: `688`
+- **Total Operational Runs**: `81 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
