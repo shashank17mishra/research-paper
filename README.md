@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[19 December 2026 Report](reports/2026/12/19/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[20 December 2026 Report](reports/2026/12/20/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/19/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/20/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/19/infographic.png)](reports/2026/12/19/infographic.png)
+[![Daily Infographic](reports/2026/12/20/infographic.png)](reports/2026/12/20/infographic.png)
 
 ---
 
@@ -25,10 +25,10 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `6` |
-| **Machine Learning (ML)** | `7` |
-| **Robotics** | `3` |
-| **IoT & Edge AI** | `0` |
+| **Artificial Intelligence (AI)** | `4` |
+| **Machine Learning (ML)** | `9` |
+| **Robotics** | `0` |
+| **IoT & Edge AI** | `2` |
 
 ---
 
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Negotiation-Based Attacks on Language Model Agents** | `Machine Learning` | `0.61` | [arXiv](https://arxiv.org/abs/2612.29325v1) |
-| 2 | **WAMology: What Matters in World Action Modeling** | `Robotics` | `0.61` | [arXiv](https://arxiv.org/abs/2612.29375v1) |
-| 3 | **DangerWorld for Safer Policy: Learning Safety-critical World Models for ...** | `Machine Learning` | `0.62` | [arXiv](https://arxiv.org/abs/2612.29367v1) |
-| 4 | **EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage ...** | `Machine Learning` | `0.62` | [arXiv](https://arxiv.org/abs/2612.29397v1) |
-| 5 | **Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt** | `Artificial Intelligence` | `0.62` | [arXiv](https://arxiv.org/abs/2612.29398v1) |
+| 1 | **In-Context Learning as a Rehearsal of Recovery for Depth Pruning** | `Machine Learning` | `0.56` | [arXiv](https://arxiv.org/abs/2612.29360v1) |
+| 2 | **Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Ag...** | `Natural Language Processing` | `0.56` | [arXiv](https://arxiv.org/abs/2612.29390v1) |
+| 3 | **CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfu...** | `Artificial Intelligence` | `0.56` | [arXiv](https://arxiv.org/abs/2612.29399v1) |
+| 4 | **CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Soc...** | `Machine Learning` | `0.56` | [arXiv](https://arxiv.org/abs/2612.29413v1) |
+| 5 | **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Sp...** | `Natural Language Processing` | `0.56` | [arXiv](https://arxiv.org/abs/2612.29415v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `688`
-- **Total Operational Runs**: `81 days`
+- **Total Papers Analyzed**: `698`
+- **Total Operational Runs**: `82 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
