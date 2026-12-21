@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "total_papers": 170,
+  "total_papers": 180,
   "papers": [
     {
       "arxiv_id": "2612.02385",
@@ -7705,6 +7705,443 @@
         "limitations": "Not specified in the available abstract."
       },
       "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.31359",
+      "raw_id": "http://arxiv.org/abs/2612.31359v1",
+      "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+      "authors": [
+        "Yifan Lin",
+        "Bowen Li",
+        "Ziyong Ma",
+        "Patrick Yin",
+        "Wenshan Wang",
+        "Sebastian Scherer"
+      ],
+      "published_date": "2026-12-18T18:58:48Z",
+      "updated_date": "2026-12-18T18:58:48Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, the benefit of diverse resets depends on the range of intermediate interactions the robot can sustain as the policy takes control. We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references. At its core, agentic reset synthesis uses a coding agent to generate and validate forceful resets across the task's operating envelope. Each reset restores actuator targets and low-level controller history alongside the physical state of the robot and scene, preserving the effort needed to sustain load-bearing contacts. From these states, the policy explores in Cartesian space using a frozen behavior foundation model as a balance prior. Across diverse humanoid loco-manipulation tasks, we train policies with a shared reward. We evaluate ResetBot against baselines and study its learning dynamics. We further assessed sim-to-real transfer of the learned policy on a physical humanoid.",
+      "url": "https://arxiv.org/abs/2612.31359v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31359v1",
+      "relevance_score": 0.825,
+      "processed_date": "2026-12-21",
+      "summary": "Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We further assessed sim-to-real transfer of the learned policy on a physical humanoid. Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, the benefit of diverse resets depends on the range of intermediate interactions the robot can sustain as the policy takes control.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Sim-to-Real Transfer",
+        "Foundation Model",
+        "Manipulation",
+        "Actuator Targets",
+        "Agent Generate"
+      ],
+      "insights": {
+        "problem": "Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated.",
+        "approach": "We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Sim-to-Real Transfer.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.31362",
+      "raw_id": "http://arxiv.org/abs/2612.31362v1",
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "authors": [
+        "Shengqiong Wu",
+        "Yu Zhao",
+        "Tianjie Ju",
+        "Jundong Xu",
+        "Bobo Li",
+        "Jingkang Yang",
+        "Shulin Tian",
+        "Daoan Zhang",
+        "Yanguang Zhao",
+        "Xuan Ju",
+        "Haoyu Zhao",
+        "Yuchen Zhou",
+        "Xiangtai Li",
+        "Zhedong Zheng",
+        "Joy Hsu",
+        "Xin Kong",
+        "Ruining Li",
+        "Cheng Zhang",
+        "Chengzu Li",
+        "Jiafei Duan",
+        "Yu Bryan Zhou",
+        "Kenneth Li",
+        "Chuanxia Zheng",
+        "Lei Cui",
+        "Furu Wei",
+        "Elisa Ricci",
+        "Nanyun Peng",
+        "Paul Pu Liang",
+        "Ziwei Liu",
+        "Heng Ji",
+        "Steven K. Feiner",
+        "Kai-Wei Chang",
+        "Jianfei Cai",
+        "Jiebo Luo",
+        "Yong Jae Lee",
+        "Nicu Sebe",
+        "Andrew J. Davison",
+        "Ming-Hsuan Yang",
+        "Hao Fei"
+      ],
+      "published_date": "2026-12-18T18:59:52Z",
+      "updated_date": "2026-12-18T18:59:52Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatially Aware Representation, where we study representations across single modalities (2D, 3D, 4D, language, audio, etc.) and their cross-modal alignment. Part III follows the full pipeline from Perception to Generation, including perception (e.g., detection, segmentation), reasoning (e.g., symbolic, geometric, LLM-driven), and generation (e.g., scene, video, world synthesis). Part IV turns to Applications, spanning embodied agents, virtual/augmented realities, geo-spatial systems, biomedical domains, intelligent assistants, and further fields such as construction, sports, and cultural heritage. Finally, Part V, Discussions and Futures, examines what spatial intelligence requires and discusses research gaps, benchmarking, and directions for real-world deployment. By synthesizing principles from AI, cognitive science, and spatial computing, this handbook aims to serve as both a reference for researchers and a practical guide for developers. We hope it inspires work toward building agents and systems that are spatially aware, robustly generalizable, and deeply grounded in real-world interactions.",
+      "url": "https://arxiv.org/abs/2612.31362v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31362v1",
+      "relevance_score": 0.819,
+      "processed_date": "2026-12-21",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates the pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward artificial general intelligence (agi). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We hope it inspires work toward building agents and systems that are spatially aware, robustly generalizable, and deeply grounded in real-world interactions.",
+      "key_concepts": [
+        "Spatial Intelligence",
+        "Spatially Aware",
+        "Sports Cultural",
+        "Symbolic Geometric",
+        "Synthesis Turns",
+        "Synthesizing Principles"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Spatial Intelligence, Spatially Aware.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.31345",
+      "raw_id": "http://arxiv.org/abs/2612.31345v1",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "authors": [
+        "Rui Li",
+        "Zexin He",
+        "Chengkai Jin",
+        "Zhi Hou",
+        "Xingang Pan"
+      ],
+      "published_date": "2026-12-18T18:53:37Z",
+      "updated_date": "2026-12-18T18:53:37Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF^2T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF^2T guides the agent on both where to explore, by resuming exploration from the turn at the root of the failure, and how to explore, by leveraging reflections from an audit agent to discover more promising solutions. This enables more effective and targeted learning from failures. Trained with LIBERO assets in pure simulation with a single Franka arm, AuroRUA generalizes effectively to real-world unseen objects and tasks, using previously unseen AgileX Piper single-arm and bimanual setups. Quantitatively, AuroRUA achieves an 80.9% success rate on all four suites of LIBERO-PRO, with better generalization on ManiSkill3 than prior methods. Additionally, AuroRUA executes 5-50\\times faster than prior methods with extensive reasoning.",
+      "url": "https://arxiv.org/abs/2612.31345v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31345v1",
+      "relevance_score": 0.769,
+      "processed_date": "2026-12-21",
+      "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. Additionally, AuroRUA executes 5-50\\times faster than prior methods with extensive reasoning. We further propose reflective fine-tuning (ReF^2T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF^2T guides the agent on both where to explore, by resuming exploration from the turn at the root of the failure, and how to explore, by leveraging reflections from an audit agent to discover more promising solutions.",
+      "key_concepts": [
+        "Manipulation",
+        "Robot-use Agent",
+        "Achieves Success",
+        "Additionally Aurorua",
+        "Agent Discover",
+        "Agent Explore"
+      ],
+      "insights": {
+        "problem": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question.",
+        "approach": "To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Robot-use Agent.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.31328",
+      "raw_id": "http://arxiv.org/abs/2612.31328v1",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "authors": [
+        "Ethan Mendes",
+        "Syrine Belakaria",
+        "Alan Ritter",
+        "Jennifer Neville",
+        "Jihoon Tack"
+      ],
+      "published_date": "2026-12-18T18:47:47Z",
+      "updated_date": "2026-12-18T18:47:47Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward the policy for identifying them in a single response. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL. More importantly, SOLO achieves large gains on tasks harder than those seen in training and transfers to a new task in the same environment, where behavior cloning collapses, suggesting that learning to reason about environment dynamics helps agents generalize beyond their training data. Finally, being on-policy, SOLO avoids the forgetting of behavior cloning when learning new domains sequentially.",
+      "url": "https://arxiv.org/abs/2612.31328v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31328v1",
+      "relevance_score": 0.735,
+      "processed_date": "2026-12-21",
+      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL. Finally, being on-policy, SOLO avoids the forgetting of behavior cloning when learning new domains sequentially. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Large Language Model",
+        "Achieves Large",
+        "Actions Observations",
+        "Actions Play",
+        "Alternatives Reward"
+      ],
+      "insights": {
+        "problem": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck.",
+        "approach": "We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Large Language Model.",
+        "results": "Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.31139",
+      "raw_id": "http://arxiv.org/abs/2612.31139v1",
+      "title": "PolyClone: Probe-Anchored Multi-Domain Model Extraction",
+      "authors": [
+        "Jeonghyun Lee",
+        "Seungjin Ryu"
+      ],
+      "published_date": "2026-12-18T16:48:57Z",
+      "updated_date": "2026-12-18T16:48:57Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "The value of a large language model (LLM) lies in its breadth: one model translates, summarizes, writes code, and answers expert questions. Research on model extraction, however, still targets one domain at a time. This lags behind practice and understates the threat: an adversary wants an LLM's combined ability across many domains, not its performance on a single task. We present PolyClone, to our knowledge the first LLM extraction method that covers several domains under a single query budget. PolyClone works under a realistic threat model: the adversary holds only a few in-domain inputs per domain, the probes, and draws all other queries from a public out-of-domain pool. It is a framework that comprises a query selection rule and a training method, designed for multi-domain extraction. Its selection rule lets all domains choose one common set of pool queries that resemble their probes, so that a query that several domains need is bought once and no domain is neglected. Its training replays the few probes and keeps the student from overfitting to their labels. With 14 domains and three students, PolyClone raises agreement with the teacher, GPT-4o-mini, from 0.544 to 0.654. This gain is 1.8\\times that of plain fine-tuning under the same budget and more than 4\\times that of the best prior extraction method.",
+      "url": "https://arxiv.org/abs/2612.31139v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31139v1",
+      "relevance_score": 0.69,
+      "processed_date": "2026-12-21",
+      "summary": "Research on model extraction, however, still targets one domain at a time. We present PolyClone, to our knowledge the first LLM extraction method that covers several domains under a single query budget. This lags behind practice and understates the threat: an adversary wants an LLM's combined ability across many domains, not its performance on a single task. This gain is 1.8\\times that of plain fine-tuning under the same budget and more than 4\\times that of the best prior extraction method. The value of a large language model (LLM) lies in its breadth: one model translates, summarizes, writes code, and answers expert questions.",
+      "key_concepts": [
+        "Large Language Model",
+        "Adversary Holds",
+        "Adversary Wants",
+        "Agreement Teacher",
+        "Answers Expert",
+        "Best Prior"
+      ],
+      "insights": {
+        "problem": "Research on model extraction, however, still targets one domain at a time.",
+        "approach": "We present PolyClone, to our knowledge the first LLM extraction method that covers several domains under a single query budget.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Adversary Holds.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.31142",
+      "raw_id": "http://arxiv.org/abs/2612.31142v1",
+      "title": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+      "authors": [
+        "Kuo-cheng Wu",
+        "Zexin Wei",
+        "Zijie Qiu",
+        "Tan Lee",
+        "Shuquan Ye",
+        "Zhihui Wang"
+      ],
+      "published_date": "2026-12-18T16:50:59Z",
+      "updated_date": "2026-12-18T16:50:59Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "physics.chem-ph"
+      ],
+      "abstract": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecular photophysics, where multiple mechanisms often coexist and a structural motif can make a mechanism plausible without establishing it. We introduce PhotoMechBench, 120 human-verified cases in which a system receives only a SMILES string, ranks three of 11 mechanism families, and justifies each with evidence. Mechanism recovery is scored against source-reported annotations, evidence support with mechanism-specific criteria (MechRubric), and both jointly with ES-nDCG@3. Neither chemistry-specialized models nor tool-augmented LLMs reliably outperform direct reasoning. We propose MechCAL, a planner-centered multi-agent loop that targets evidence gaps, collects structural and computational evidence, and audits each claim. Across three backbones, MechCAL improves ES-nDCG@3 by 40.4%-77.8% and Recall@3 by 31.1%-44.4% over direct reasoning.",
+      "url": "https://arxiv.org/abs/2612.31142v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31142v1",
+      "relevance_score": 0.684,
+      "processed_date": "2026-12-21",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates llm agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We introduce PhotoMechBench, 120 human-verified cases in which a system receives only a SMILES string, ranks three of 11 mechanism families, and justifies each with evidence. Across three backbones, MechCAL improves ES-nDCG@3 by 40.4%-77.8% and Recall@3 by 31.1%-44.4% over direct reasoning. LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them.",
+      "key_concepts": [
+        "Annotations Evidence",
+        "Answers Evidence",
+        "Audits Claim",
+        "Backbones Mechcal",
+        "Behavior Typically",
+        "Cases Receives"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "We introduce PhotoMechBench, 120 human-verified cases in which a system receives only a SMILES string, ranks three of 11 mechanism families, and justifies each with evidence.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Annotations Evidence, Answers Evidence.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.31283",
+      "raw_id": "http://arxiv.org/abs/2612.31283v1",
+      "title": "Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds",
+      "authors": [
+        "Jahan Zeb Gul"
+      ],
+      "published_date": "2026-12-18T18:24:23Z",
+      "updated_date": "2026-12-18T18:24:23Z",
+      "categories": [
+        "cs.RO",
+        "eess.SY"
+      ],
+      "abstract": "Discrete collision checks can miss contact during a soft robot's motion. We couple a fitted tensor Bernstein shape map with smooth activation planning and an interval bound over continuous time and every segment of its predicted polygonal body. Coefficient differences bound shape derivatives; temporal control hulls and subdivision bound swept motion. The independently fitted map predicts 100 centerline nodes from three activations. A degree-11 temporal polynomial imposes zero endpoint velocity and acceleration, giving commands that join constant holds with C^2 continuity. On 20,000 held-out archive configurations, coordinate RMSE is 0.0112 mm. Across 96 generated evaluation scenes, refinement reduces median paired jerk by 49.66% relative to the same unrefined polynomial (95% bootstrap interval 47.70-51.76%) and removes 28 sampled collisions. A waypoint-preserving C^2 spline has no sampled collisions but misses the 0.5 mm clearance target in five scenes. The interval rule accepts all 96 refined candidates. Margin/depth tests distinguish candidate clearance from bound conservatism. A separate 96-query bank tests held-out endpoint connections. Median end-to-end sequential planning takes 2.00 s (p95 2.13 s), placing the method in the offline or quasi-static planning regime. The condition covers the learned static polygon. Physical safety requires additional bounds on geometry, radius and tracking error.",
+      "url": "https://arxiv.org/abs/2612.31283v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31283v1",
+      "relevance_score": 0.629,
+      "processed_date": "2026-12-21",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates discrete collision checks can miss contact during a soft robot's motion. We couple a fitted tensor Bernstein shape map with smooth activation planning and an interval bound over continuous time and every segment of its predicted polygonal body. Coefficient differences bound shape derivatives; temporal control hulls and subdivision bound swept motion. Physical safety requires additional bounds on geometry, radius and tracking error. Discrete collision checks can miss contact during a soft robot's motion. The independently fitted map predicts 100 centerline nodes from three activations. A degree-11 temporal polynomial imposes zero endpoint velocity and acceleration, giving commands that join constant holds with C^2 continuity.",
+      "key_concepts": [
+        "Sampled Collisions",
+        "Subdivision Bound Swept",
+        "Swept Motion",
+        "Takes Placing",
+        "Target Scenes",
+        "Temporal Control"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "We couple a fitted tensor Bernstein shape map with smooth activation planning and an interval bound over continuous time and every segment of its predicted polygonal body.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Sampled Collisions, Subdivision Bound Swept.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.31221",
+      "raw_id": "http://arxiv.org/abs/2612.31221v1",
+      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+      "authors": [
+        "Florian Hönicke",
+        "Saba Sturua",
+        "Quentin Herreros",
+        "Michael Günther",
+        "Andreas Koukounas",
+        "Georgios Mastrapas",
+        "Mohammad Kalim Akram",
+        "Maximilian Werk",
+        "Han Xiao"
+      ],
+      "published_date": "2026-12-18T17:48:26Z",
+      "updated_date": "2026-12-18T17:48:26Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingual v2, MIEB, MAEB, MVEB and MMEB-V3). We extend jina-embeddings-v5-omni through staged continued training while mitigating forgetting of existing capabilities. Whereas v5-omni trains only modality projectors, we further train the projectors, introduce LoRA adapters into the vision and audio encoders, and adapt the text task LoRAs. Document-selective self-distillation preserves visual document retrieval, and supervised and label-anchored contrastive losses improve classification. We also expand the scale and diversity of the multimodal training data. Relative to v5-omni, the five-benchmark mean increases by 5.3 points on jina-embeddings-v5.1-omni-nano and 3.3 points on jina-embeddings-v5.1-omni-small, led by video (+12.0 and +8.4), while multilingual text and visual document retrieval performance are maintained. Merging the task adapters retains the exact model architecture of v5-omni, and the embeddings support Matryoshka truncation and low-bit quantization.",
+      "url": "https://arxiv.org/abs/2612.31221v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31221v1",
+      "relevance_score": 0.629,
+      "processed_date": "2026-12-21",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates we introduce jina-embeddings-v5.1-omni-nano (0.95b parameters) and jina-embeddings-v5.1-omni-small (1.56b), two omni-modal embedding models for text, image, documents, video and audio. We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We extend jina-embeddings-v5-omni through staged continued training while mitigating forgetting of existing capabilities. Merging the task adapters retains the exact model architecture of v5-omni, and the embeddings support Matryoshka truncation and low-bit quantization. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingual v2, MIEB, MAEB, MVEB and MMEB-V3).",
+      "key_concepts": [
+        "Quantization",
+        "Adapt Text",
+        "Adapters Retains",
+        "Adapters Vision",
+        "Audio Encoders",
+        "Audio Evaluate"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Quantization, Adapt Text.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.31126",
+      "raw_id": "http://arxiv.org/abs/2612.31126v1",
+      "title": "A VLM and SAM 3 Pipeline for the VistaQA Zero-Shot Grounding Challenge",
+      "authors": [
+        "Beomjin Ahn"
+      ],
+      "published_date": "2026-12-18T16:44:47Z",
+      "updated_date": "2026-12-18T16:44:47Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "VistaQA asks a vision-language system to answer a free-form question and to segment the pixels that support the answer. Its GROVE metric takes the per-sample geometric mean of answer correctness and mask quality, so that neither can compensate for the other. We describe our system submitted to the VistaQA Zero-Shot Grounding Challenge at the VLM4RWD workshop. A single reasoning call to Gemini 4 Argon checks the question's premise, answers, and boxes the evidence its answer refers to. SAM 3 turns the boxes into instance masks, and a failed premise returns an empty mask set. On the 1,157 VistaQA samples the system reaches a GROVE score of 80.61 at epsilon = 0.1, against 45.53 for the strongest published baseline, and leads at all three floors used by the benchmark.",
+      "url": "https://arxiv.org/abs/2612.31126v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31126v1",
+      "relevance_score": 0.628,
+      "processed_date": "2026-12-21",
+      "summary": "We describe our system submitted to the VistaQA Zero-Shot Grounding Challenge at the VLM4RWD workshop. Its GROVE metric takes the per-sample geometric mean of answer correctness and mask quality, so that neither can compensate for the other. On the 1,157 VistaQA samples the system reaches a GROVE score of 80.61 at epsilon = 0.1, against 45.53 for the strongest published baseline, and leads at all three floors used by the benchmark. VistaQA asks a vision-language system to answer a free-form question and to segment the pixels that support the answer. A single reasoning call to Gemini 4 Argon checks the question's premise, answers, and boxes the evidence its answer refers to.",
+      "key_concepts": [
+        "Zero-shot",
+        "Answer Correctness",
+        "Answer Free-form",
+        "Answer Grove",
+        "Answer Refers",
+        "Answers Boxes"
+      ],
+      "insights": {
+        "problem": "We describe our system submitted to the VistaQA Zero-Shot Grounding Challenge at the VLM4RWD workshop.",
+        "approach": "Its GROVE metric takes the per-sample geometric mean of answer correctness and mask quality, so that neither can compensate for the other.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Answer Correctness.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.31127",
+      "raw_id": "http://arxiv.org/abs/2612.31127v1",
+      "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+      "authors": [
+        "Haijiang Liu",
+        "Chao Gao",
+        "Muzhi Zhou",
+        "Daniel Hershcovich",
+        "Jinguang Gu"
+      ],
+      "published_date": "2026-12-18T16:44:57Z",
+      "updated_date": "2026-12-18T16:44:57Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "abstract": "As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical for equitable social simulation. However, current LLMs underperform on distributional prediction in non-WEIRD (Western, Educated, Industrialized, Rich, Democratic) countries because they lack verifiable cultural grounding and coherent rationales that connect context to predictions. We introduce Cultural Synthesis (CulturalSynth), a coupled knowledge--reasoning system that combines structured cultural knowledge distillation with preference-guided rationale synthesis to bridge this gap. CulturalSynth distills external knowledge into eight sociologically grounded cultural perspectives, generates preference-filtered chain-of-thought rationales, and releases CulturalSynth-WVS, a simulatable dataset of 15,040 culturally grounded country-question pairs covering 65 countries, augmented with post-hoc rationales for reproducible cross-cultural social simulation. Models fine-tuned on CulturalSynth-WVS achieve over 30% relative gains in 1-Jensen--Shannon divergence (1-JSD) and earth mover's distance (EMD), together with a 32% reduction in worst-case cross-cluster dispersion (the performance gap between the best- and worst-performing country clusters) on the World Values Survey, with transferable gains on Hofstede's Values Survey Module. Robustness check reveals a residual cultural/equity contribution of +0.09 to +0.13 in 1-JSD, confirming that the proposed pipeline contributes measurable equity value.",
+      "url": "https://arxiv.org/abs/2612.31127v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31127v1",
+      "relevance_score": 0.615,
+      "processed_date": "2026-12-21",
+      "summary": "However, current LLMs underperform on distributional prediction in non-WEIRD (Western, Educated, Industrialized, Rich, Democratic) countries because they lack verifiable cultural grounding and coherent rationales that connect context to predictions. We introduce Cultural Synthesis (CulturalSynth), a coupled knowledge--reasoning system that combines structured cultural knowledge distillation with preference-guided rationale synthesis to bridge this gap. As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical for equitable social simulation. CulturalSynth distills external knowledge into eight sociologically grounded cultural perspectives, generates preference-filtered chain-of-thought rationales, and releases CulturalSynth-WVS, a simulatable dataset of 15,040 culturally grounded country-question pairs covering 65 countries, augmented with post-hoc rationales for reproducible cross-cultural social simulation.",
+      "key_concepts": [
+        "Knowledge Distillation",
+        "Achieve Relative",
+        "Augmented Post-hoc",
+        "Balanced Cross-cultural",
+        "Best Worst-performing",
+        "Bridge Gap"
+      ],
+      "insights": {
+        "problem": "However, current LLMs underperform on distributional prediction in non-WEIRD (Western, Educated, Industrialized, Rich, Democratic) countries because they lack verifiable cultural grounding and coherent rationales that connect context to predictions.",
+        "approach": "We introduce Cultural Synthesis (CulturalSynth), a coupled knowledge--reasoning system that combines structured cultural knowledge distillation with preference-guided rationale synthesis to bridge this gap.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Knowledge Distillation, Achieve Relative.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
     }
   ]
 }

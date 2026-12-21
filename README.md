@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[20 December 2026 Report](reports/2026/12/20/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[21 December 2026 Report](reports/2026/12/21/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/20/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/21/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/20/infographic.png)](reports/2026/12/20/infographic.png)
+[![Daily Infographic](reports/2026/12/21/infographic.png)](reports/2026/12/21/infographic.png)
 
 ---
 
@@ -25,10 +25,10 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `4` |
-| **Machine Learning (ML)** | `9` |
-| **Robotics** | `0` |
-| **IoT & Edge AI** | `2` |
+| **Artificial Intelligence (AI)** | `6` |
+| **Machine Learning (ML)** | `3` |
+| **Robotics** | `3` |
+| **IoT & Edge AI** | `0` |
 
 ---
 
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **In-Context Learning as a Rehearsal of Recovery for Depth Pruning** | `Machine Learning` | `0.56` | [arXiv](https://arxiv.org/abs/2612.29360v1) |
-| 2 | **Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Ag...** | `Natural Language Processing` | `0.56` | [arXiv](https://arxiv.org/abs/2612.29390v1) |
-| 3 | **CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfu...** | `Artificial Intelligence` | `0.56` | [arXiv](https://arxiv.org/abs/2612.29399v1) |
-| 4 | **CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Soc...** | `Machine Learning` | `0.56` | [arXiv](https://arxiv.org/abs/2612.29413v1) |
-| 5 | **DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Sp...** | `Natural Language Processing` | `0.56` | [arXiv](https://arxiv.org/abs/2612.29415v1) |
+| 1 | **CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural ...** | `Artificial Intelligence` | `0.61` | [arXiv](https://arxiv.org/abs/2612.31127v1) |
+| 2 | **A VLM and SAM 3 Pipeline for the VistaQA Zero-Shot Grounding Challenge** | `Machine Learning` | `0.63` | [arXiv](https://arxiv.org/abs/2612.31126v1) |
+| 3 | **jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities** | `Machine Learning` | `0.63` | [arXiv](https://arxiv.org/abs/2612.31221v1) |
+| 4 | **Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clea...** | `Artificial Intelligence` | `0.63` | [arXiv](https://arxiv.org/abs/2612.31283v1) |
+| 5 | **Evidence-Guided Scientific Agents for Molecular Photophysics** | `Artificial Intelligence` | `0.68` | [arXiv](https://arxiv.org/abs/2612.31142v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `698`
-- **Total Operational Runs**: `82 days`
+- **Total Papers Analyzed**: `708`
+- **Total Operational Runs**: `83 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
