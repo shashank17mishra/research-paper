@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[21 December 2026 Report](reports/2026/12/21/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[22 December 2026 Report](reports/2026/12/22/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/21/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/22/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/21/infographic.png)](reports/2026/12/21/infographic.png)
+[![Daily Infographic](reports/2026/12/22/infographic.png)](reports/2026/12/22/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `6` |
-| **Machine Learning (ML)** | `3` |
-| **Robotics** | `3` |
+| **Artificial Intelligence (AI)** | `4` |
+| **Machine Learning (ML)** | `4` |
+| **Robotics** | `4` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural ...** | `Artificial Intelligence` | `0.61` | [arXiv](https://arxiv.org/abs/2612.31127v1) |
-| 2 | **A VLM and SAM 3 Pipeline for the VistaQA Zero-Shot Grounding Challenge** | `Machine Learning` | `0.63` | [arXiv](https://arxiv.org/abs/2612.31126v1) |
-| 3 | **jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities** | `Machine Learning` | `0.63` | [arXiv](https://arxiv.org/abs/2612.31221v1) |
-| 4 | **Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clea...** | `Artificial Intelligence` | `0.63` | [arXiv](https://arxiv.org/abs/2612.31283v1) |
-| 5 | **Evidence-Guided Scientific Agents for Molecular Photophysics** | `Artificial Intelligence` | `0.68` | [arXiv](https://arxiv.org/abs/2612.31142v1) |
+| 1 | **Guideline Induction from Disagreement for Hate Speech Classification** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.34692v1) |
+| 2 | **UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation** | `Robotics` | `0.71` | [arXiv](https://arxiv.org/abs/2612.34636v1) |
+| 3 | **Conditional Gains from Large Language Model Responses in Estimating Depr...** | `Natural Language Processing` | `0.71` | [arXiv](https://arxiv.org/abs/2612.34799v1) |
+| 4 | **SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference...** | `Artificial Intelligence` | `0.72` | [arXiv](https://arxiv.org/abs/2612.34791v1) |
+| 5 | **Third-Person Imitation without Paired Data via Grounded Subtasks and a S...** | `Robotics` | `0.73` | [arXiv](https://arxiv.org/abs/2612.34746v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `708`
-- **Total Operational Runs**: `83 days`
+- **Total Papers Analyzed**: `718`
+- **Total Operational Runs**: `84 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 

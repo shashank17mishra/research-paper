@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T06:58:48.367065",
-  "total_entries": 708,
+  "updated_at": "2026-12-22T07:22:31.716118",
+  "total_entries": 718,
   "months": [
     "2026-12",
     "2026-11",
@@ -30608,6 +30608,419 @@
         "limitations": "Not specified in the available abstract."
       },
       "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.34800",
+      "raw_id": "http://arxiv.org/abs/2612.34800v1",
+      "title": "FS-Nav: A Parallel Fast-Slow Dual-System Framework for Large-Model-Based Zero-Shot Object Navigation",
+      "authors": [
+        "Enze Zhu",
+        "Xiaoxuan Liu",
+        "Zhan Chen",
+        "Xuyang Li",
+        "Peirong Zhang",
+        "Yihao Zhao",
+        "Liheng Zhong",
+        "Lei Wang"
+      ],
+      "published_date": "2026-12-21T13:46:09Z",
+      "updated_date": "2026-12-21T13:46:09Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Zero-Shot Object Navigation (ZSON) requires embodied agents to locate goal objects in unfamiliar environments without task-specific training. Existing Large-Model-based (LM-based) ZSON methods can incorporate high-level understanding through commonsense reasoning, but their accuracy gains and practical utility are often offset by high latency. To reconcile this long-standing conflict, we propose FS-Nav, a Fast-Slow dual-system Navigation framework inspired by the dual-process theory of human cognition. This framework decouples the ZSON process into two parallel systems: a fast System 1 for LM-free task execution, and a slow System 2 for LM-based scene reasoning. Specifically, we design an Asynchronous and Efficient Scene Graph (AESG) construction approach that enables asynchronous scene context processing in System 2, thereby facilitating effective collaboration between the dual systems despite their different operating rhythms. We further devise a Mode-Adaptive Coordinator (MAC) to adaptively regulate the interaction mode between the dual systems, balancing navigation accuracy and execution efficiency. Extensive experiments across the MP3D, HM3D, and RoboTHOR benchmarks demonstrate that FS-Nav achieves the strongest ZSON performance while maintaining high practical efficiency.",
+      "url": "https://arxiv.org/abs/2612.34800v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34800v1",
+      "relevance_score": 0.775,
+      "processed_date": "2026-12-22",
+      "summary": "Specifically, we design an Asynchronous and Efficient Scene Graph (AESG) construction approach that enables asynchronous scene context processing in System 2, thereby facilitating effective collaboration between the dual systems despite their different operating rhythms. To reconcile this long-standing conflict, we propose FS-Nav, a Fast-Slow dual-system Navigation framework inspired by the dual-process theory of human cognition. Extensive experiments across the MP3D, HM3D, and RoboTHOR benchmarks demonstrate that FS-Nav achieves the strongest ZSON performance while maintaining high practical efficiency. Zero-Shot Object Navigation (ZSON) requires embodied agents to locate goal objects in unfamiliar environments without task-specific training. Existing Large-Model-based (LM-based) ZSON methods can incorporate high-level understanding through commonsense reasoning, but their accuracy gains and practical utility are often offset by high latency.",
+      "key_concepts": [
+        "Zero-shot",
+        "Accuracy Execution",
+        "Accuracy Gains",
+        "Achieves Strongest",
+        "Adaptively Regulate",
+        "Aesg Construction"
+      ],
+      "insights": {
+        "problem": "Specifically, we design an Asynchronous and Efficient Scene Graph (AESG) construction approach that enables asynchronous scene context processing in System 2, thereby facilitating effective collaboration between the dual systems despite their different operating rhythms.",
+        "approach": "To reconcile this long-standing conflict, we propose FS-Nav, a Fast-Slow dual-system Navigation framework inspired by the dual-process theory of human cognition.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Accuracy Execution.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.34804",
+      "raw_id": "http://arxiv.org/abs/2612.34804v1",
+      "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
+      "authors": [
+        "Hyojun Ahn",
+        "Emily Jimin Roh",
+        "Hyowoon Seo",
+        "Buru Chang",
+        "Soyi Jung",
+        "Joongheon Kim"
+      ],
+      "published_date": "2026-12-21T13:47:39Z",
+      "updated_date": "2026-12-21T13:47:39Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "abstract": "Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, yet reinforcement-learning controllers for agentic RAG take no such target. We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which updates a Lagrangian cost weight from overrun across queries at deployment through a Lyapunov queue. Trained offline with implicit Q-learning on a classroom tutor's logs from roughly 1,500 undergraduates, one checkpoint per seed keeps the five-seed mean held-out cost below five budgets from 500 to 1,300 units. Without the update, a matched weight-conditioned policy with a multiplier calibrated on training queries overruns 600 and 700 by 9% on a later-term, student-disjoint split, and a safety margin chosen on one shift overruns another, while the update holds both budgets. Tighter budgets are overrun where the logs rarely answer early; adding early answers lowers the lowest cost from 398 to 314 units. At 700 ORACLE needs 40% less measured serving time than the strongest cost-blind baseline, with audited completeness 1.3 points lower and 6.7 lower at 450. At 600 and 700 the GPT-4o judge used as its reward scores it 0.18 above a per-budget cost-tuned Search-R1 at lower cost.",
+      "url": "https://arxiv.org/abs/2612.34804v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34804v1",
+      "relevance_score": 0.771,
+      "processed_date": "2026-12-22",
+      "summary": "Addressing critical demands in Natural Language Processing, this research investigates operators of agentic retrieval-augmented generation (rag) tutors need to set an average serving-cost target per query, yet reinforcement-learning controllers for agentic rag take no such target. We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which updates a Lagrangian cost weight from overrun across queries at deployment through a Lyapunov queue. Trained offline with implicit Q-learning on a classroom tutor's logs from roughly 1,500 undergraduates, one checkpoint per seed keeps the five-seed mean held-out cost below five budgets from 500 to 1,300 units. At 600 and 700 the GPT-4o judge used as its reward scores it 0.18 above a per-budget cost-tuned Search-R1 at lower cost.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Retrieval-augmented Generation",
+        "Agentic RAG",
+        "Adding Early",
+        "Agentic Retrieval-augmented",
+        "Answer Early"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+        "approach": "We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which updates a Lagrangian cost weight from overrun across queries at deployment through a Lyapunov queue.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Retrieval-augmented Generation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.34760",
+      "raw_id": "http://arxiv.org/abs/2612.34760v1",
+      "title": "Formal Theorem Proving with Lean World Models",
+      "authors": [
+        "Lazar Milikic",
+        "Etienne Bamas",
+        "Vladyslav Shashkov",
+        "Rares-Darius Buhai",
+        "Radu Vintan",
+        "Ola Svensson",
+        "Emmanuel Abbe",
+        "Viktor Kunčak"
+      ],
+      "published_date": "2026-12-21T13:25:31Z",
+      "updated_date": "2026-12-21T13:25:31Z",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Most recent neural provers write a whole formal proof before Lean checks it, so they run open-loop: without intermediate observations, a wrong assumption about the proof state can derail the attempt. Many also use informal reasoning distilled from larger, more expensive models before writing Lean proofs. We propose to train a \\emph{Lean world model}, where the prover predicts Lean's goal states and error messages alongside its proof steps, learning explicit \\emph{Lean-level reasoning} from Lean's feedback rather than from a large LLM teacher. Because it predicts errors, it can repair a proof within the same response, using the failed attempt and its predicted diagnosis. We train 4B and 8B Qwen3 models by supervised fine-tuning on feedback-annotated proofs followed by reinforcement learning (GRPO), and compare them with a standard prover trained through the same stages on targets without Lean annotations. After GRPO, the 8B world-model prover reaches 75.54\\% mean pass@32 on miniF2F and 16.35\\% on ProofNet, against 70.36\\% and 13.93\\% for the standard prover. Without informal reasoning, the world-model prover nearly matches the standard prover with distilled reasoning on miniF2F and leads it on ProofNet. As a bonus, the world-model prover can spot many of its own mistakes before Lean checks its proofs. It flags 70.6\\% of attempts that Lean rejects on miniF2F (98.5\\% precision) and 58.7\\% on ProofNet (100\\% precision). We release the data and models on Hugging Face and the code on GitHub.",
+      "url": "https://arxiv.org/abs/2612.34760v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34760v1",
+      "relevance_score": 0.758,
+      "processed_date": "2026-12-22",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates most recent neural provers write a whole formal proof before lean checks it, so they run open-loop: without intermediate observations, a wrong assumption about the proof state can derail the attempt. We propose to train a \\emph{Lean world model}, where the prover predicts Lean's goal states and error messages alongside its proof steps, learning explicit \\emph{Lean-level reasoning} from Lean's feedback rather than from a large LLM teacher. We release the data and models on Hugging Face and the code on GitHub. Most recent neural provers write a whole formal proof before Lean checks it, so they run open-loop: without intermediate observations, a wrong assumption about the proof state can derail the attempt.",
+      "key_concepts": [
+        "World Model",
+        "Reinforcement Learning",
+        "Alongside Proof",
+        "Annotations Grpo",
+        "Assumption Proof",
+        "Attempt Use"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "We propose to train a \\emph{Lean world model}, where the prover predicts Lean's goal states and error messages alongside its proof steps, learning explicit \\emph{Lean-level reasoning} from Lean's feedback rather than from a large LLM teacher.",
+        "key_innovation": "Formulates an integrated mechanism leveraging World Model, Reinforcement Learning.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.34667",
+      "raw_id": "http://arxiv.org/abs/2612.34667v1",
+      "title": "Angular Low-Frequency Modeling and Action Refinement for General Vision-and-Language Navigation",
+      "authors": [
+        "Xiangzhu Kong",
+        "Shaokun Wang",
+        "Peng Zhang",
+        "Yiming Nie",
+        "Weili Guan"
+      ],
+      "published_date": "2026-12-21T12:33:56Z",
+      "updated_date": "2026-12-21T12:33:56Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Vision-and-language navigation (VLN) requires agents to ground language instructions in visual observations and make sequential navigation decisions in unseen environments. However, generalization across diverse scenes, instruction styles, and tasks, as well as sim-to-real transfer, remains challenging. We therefore propose FLARE-Nav, a Frequency-Guided Learning and Action REfinement method for General VLN, and evaluate it across these four dimensions. First, to improve spatial understanding for generalization, we introduce an \\textbf{angular low-frequency spatial representation} of panoramic observations and incorporate it into world-model training via \\textbf{frequency-guided spatial representation learning}. Second, we design \\textbf{Spatio-Temporal Action Refinement (STAR)}, which integrates the predicted spatial representation with navigation history to refine navigation decisions through stopping adjustment, candidate assessment, and on-demand resampling. Experiments demonstrate that FLARE-Nav achieves the best overall performance across the four generalization dimensions, with a notable 4.18 percentage point improvement in SPL over Memoir on the GSA-R2R N-Basic split. Behavioral analyses further show that it effectively mitigates directional selection and stopping decision errors.",
+      "url": "https://arxiv.org/abs/2612.34667v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34667v1",
+      "relevance_score": 0.754,
+      "processed_date": "2026-12-22",
+      "summary": "However, generalization across diverse scenes, instruction styles, and tasks, as well as sim-to-real transfer, remains challenging. First, to improve spatial understanding for generalization, we introduce an \\textbf{angular low-frequency spatial representation} of panoramic observations and incorporate it into world-model training via \\textbf{frequency-guided spatial representation learning}. Experiments demonstrate that FLARE-Nav achieves the best overall performance across the four generalization dimensions, with a notable 4.18 percentage point improvement in SPL over Memoir on the GSA-R2R N-Basic split. Behavioral analyses further show that it effectively mitigates directional selection and stopping decision errors. Vision-and-language navigation (VLN) requires agents to ground language instructions in visual observations and make sequential navigation decisions in unseen environments.",
+      "key_concepts": [
+        "Sim-to-Real Transfer",
+        "Representation Learning",
+        "Action Refinement",
+        "Angular Low-frequency",
+        "Achieves Best",
+        "Adjustment Candidate"
+      ],
+      "insights": {
+        "problem": "However, generalization across diverse scenes, instruction styles, and tasks, as well as sim-to-real transfer, remains challenging.",
+        "approach": "First, to improve spatial understanding for generalization, we introduce an \\textbf{angular low-frequency spatial representation} of panoramic observations and incorporate it into world-model training via \\textbf{frequency-guided spatial representation learning}.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Sim-to-Real Transfer, Representation Learning.",
+        "results": "Experiments demonstrate that FLARE-Nav achieves the best overall performance across the four generalization dimensions, with a notable 4.18 percentage point improvement in SPL over Memoir on the GSA-R2R N-Basic split.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.34730",
+      "raw_id": "http://arxiv.org/abs/2612.34730v1",
+      "title": "Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models",
+      "authors": [
+        "Xiang Chen",
+        "Zhiwen Tang",
+        "Jiahui Wang",
+        "Hao Peng",
+        "Kun Yue"
+      ],
+      "published_date": "2026-12-21T13:07:44Z",
+      "updated_date": "2026-12-21T13:07:44Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "Multi-domain graph pre-training is essential for developing graph foundation models (GFMs) capable of cross-domain generalization. Previous works primarily focus on designing adaptation strategies to mitigate distribution shifts across graph domains, but overlook the sensitivity of feature transformation layers in the shared graph neural network (GNN) encoder to inconsistent coordinate semantics, as well as the generalization potential of graph propagation. To investigate these issues, we revisit the standard text-free GFM pipeline of feature alignment, graph encoding, and pre-training objectives. We find that (i) feature dimensional alignment alone cannot guarantee consistent coordinate semantics across domains; (ii) a neighboring subgraph discrimination objective can induce two-hop structural affinity without encoder-side propagation; and (iii) removing propagation layers during source pre-training improves transfer performance. Motivated by these insights, we propose DISPEL, a GFM based on the Discretize First, Propagate Later strategy. Specifically, DISPEL maps continuous multi-domain graph features into discrete tokens via vector quantization to establish a unified binary interface across diverse domains, and defers GNN propagation to downstream target-graph adaptation without explicit message passing during pre-training. Theoretical analysis shows that this asymmetric encoder design effectively controls the propagation of source graph structural perturbations, thereby tightening the target-domain risk bound. Extensive experiments demonstrate that DISPEL consistently outperforms state-of-the-art GFM baselines across diverse few-shot tasks with favorable scalability. The code is available at https://github.com/chenx-hi/DISPEL/.",
+      "url": "https://arxiv.org/abs/2612.34730v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34730v1",
+      "relevance_score": 0.74,
+      "processed_date": "2026-12-22",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates multi-domain graph pre-training is essential for developing graph foundation models (gfms) capable of cross-domain generalization. Motivated by these insights, we propose DISPEL, a GFM based on the Discretize First, Propagate Later strategy. Extensive experiments demonstrate that DISPEL consistently outperforms state-of-the-art GFM baselines across diverse few-shot tasks with favorable scalability. The code is available at https://github.com/chenx-hi/DISPEL/. Multi-domain graph pre-training is essential for developing graph foundation models (GFMs) capable of cross-domain generalization. Previous works primarily focus on designing adaptation strategies to mitigate distribution shifts across graph domains, but overlook the sensitivity of feature transformation layers in the shared graph neural network (GNN) encoder to inconsistent coordinate semantics, as well as the generalization potential of graph propagation.",
+      "key_concepts": [
+        "Graph Neural Network",
+        "Quantization",
+        "Multi-domain Graph",
+        "Alignment Guarantee Consistent",
+        "Asymmetric Encoder",
+        "Available Https"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "Motivated by these insights, we propose DISPEL, a GFM based on the Discretize First, Propagate Later strategy.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Graph Neural Network, Quantization.",
+        "results": "Extensive experiments demonstrate that DISPEL consistently outperforms state-of-the-art GFM baselines across diverse few-shot tasks with favorable scalability.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.34746",
+      "raw_id": "http://arxiv.org/abs/2612.34746v1",
+      "title": "Third-Person Imitation without Paired Data via Grounded Subtasks and a Stage-Level World Model",
+      "authors": [
+        "Zihao Wang",
+        "Chuanyi Zhang",
+        "Wenxin Fang",
+        "Junming Zhang"
+      ],
+      "published_date": "2026-12-21T13:17:58Z",
+      "updated_date": "2026-12-21T13:17:58Z",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "abstract": "Recent third-person imitation methods for multi-stage robot manipulation often rely on paired demonstrator and robot data, which are costly to collect for each new demonstrator and camera. While a multimodal large language model (MLLM) can generate a language plan from the demonstration video without such data, the plan lacks the precise positions needed to distinguish similar objects and to determine where each object is placed. To address both of these limitations, we propose the Semantic-Stage Bridged World Model (SSB-WM), a framework that imitates a task from a single demonstration video by reproducing the state change of each manipulation stage. At the core of SSB-WM is a stage-level world model that imagines the robot's scene after each state change. The imagined scene serves as the subgoal of a goal-conditioned policy. Since the world model needs nothing from the video except the state changes, SSB-WM is trained only on the robot's own data and requires no paired data. We further design a parser that converts each state change in the video into a subtask grounded in the robot's scene, without using a large language model. To the best of our knowledge, SSB-WM is the first framework that uses a stage-level world model trained only on the robot's own data to imitate third-person videos. On unseen LIBERO-10 tasks demonstrated by four robot arms, SSB-WM achieves over twice the success rate of a language-plan baseline and outperforms MimicPlay and UniSkill. SSB-WM retains 95% of its success rate when the demonstrator or the camera changes, while the language-plan baseline retains only 80%. SSB-WM also completes over three times as many tasks as the language-plan baseline when imitating the real-world human videos of the WatchAct benchmark. Ablation studies show that the subgoals imagined by the world model generalize better to unseen scenes than subgoals from other sources.",
+      "url": "https://arxiv.org/abs/2612.34746v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34746v1",
+      "relevance_score": 0.735,
+      "processed_date": "2026-12-22",
+      "summary": "Recent third-person imitation methods for multi-stage robot manipulation often rely on paired demonstrator and robot data, which are costly to collect for each new demonstrator and camera. To address both of these limitations, we propose the Semantic-Stage Bridged World Model (SSB-WM), a framework that imitates a task from a single demonstration video by reproducing the state change of each manipulation stage. On unseen LIBERO-10 tasks demonstrated by four robot arms, SSB-WM achieves over twice the success rate of a language-plan baseline and outperforms MimicPlay and UniSkill. Ablation studies show that the subgoals imagined by the world model generalize better to unseen scenes than subgoals from other sources.",
+      "key_concepts": [
+        "World Model",
+        "Large Language Model",
+        "Manipulation",
+        "Stage-level World",
+        "Demonstration Video",
+        "Demonstrator Camera"
+      ],
+      "insights": {
+        "problem": "Recent third-person imitation methods for multi-stage robot manipulation often rely on paired demonstrator and robot data, which are costly to collect for each new demonstrator and camera.",
+        "approach": "To address both of these limitations, we propose the Semantic-Stage Bridged World Model (SSB-WM), a framework that imitates a task from a single demonstration video by reproducing the state change of each manipulation stage.",
+        "key_innovation": "Formulates an integrated mechanism leveraging World Model, Large Language Model.",
+        "results": "On unseen LIBERO-10 tasks demonstrated by four robot arms, SSB-WM achieves over twice the success rate of a language-plan baseline and outperforms MimicPlay and UniSkill.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "To address both of these limitations, we propose the Semantic-Stage Bridged World Model (SSB-WM), a framework that imitates a task from a single demonstration video by reproducing the state change of each manipulation stage."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.34791",
+      "raw_id": "http://arxiv.org/abs/2612.34791v1",
+      "title": "SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization",
+      "authors": [
+        "Lubingzhi Guo",
+        "Zixuan Yi",
+        "Javier Sanz-Cruzado",
+        "Richard McCreadie"
+      ],
+      "published_date": "2026-12-21T13:39:03Z",
+      "updated_date": "2026-12-21T13:39:03Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Universal Information Extraction (UIE) systems translate free text into structured knowledge automatically given a set of target information types to look for. They are an important foundational technology for the construction of knowledge bases and are increasingly relevant to agentic AI to extract key facts from long contexts. Developing UIE systems is training-intensive; generative models learn from large UIE datasets to increase the range of information types they can accurately recognise. However, it is now common for UIE models be asked to extract content for ad-hoc tasks for which no training data exists. In this paper, we argue that stacking more training datasets is not the only answer; models can learn how to reason more effectively about unseen tasks, and we introduce a new learning framework, SAMPO (Self-Adaptive Reasoning via Masked Preference Optimization), to do this. SAMPO supervises the reasoning process directly using self-generated reasoning traces; it learns how to adapt the reasoning trajectory and stopping criteria per example, a capability that we show transfers to unseen schemas at inference time. Through extensive experiments over 26 zero-shot UIE benchmarks, we show that SAMPO increases extraction effectiveness by a statistically significant margin over the strongest baseline, while also reducing thinking tokens (cost) by 26% on average, balancing extraction effectiveness with computational efficiency on unseen extraction tasks.",
+      "url": "https://arxiv.org/abs/2612.34791v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34791v1",
+      "relevance_score": 0.721,
+      "processed_date": "2026-12-22",
+      "summary": "However, it is now common for UIE models be asked to extract content for ad-hoc tasks for which no training data exists. In this paper, we argue that stacking more training datasets is not the only answer; models can learn how to reason more effectively about unseen tasks, and we introduce a new learning framework, SAMPO (Self-Adaptive Reasoning via Masked Preference Optimization), to do this. Developing UIE systems is training-intensive; generative models learn from large UIE datasets to increase the range of information types they can accurately recognise. Through extensive experiments over 26 zero-shot UIE benchmarks, we show that SAMPO increases extraction effectiveness by a statistically significant margin over the strongest baseline, while also reducing thinking tokens (cost) by 26% on average, balancing extraction effectiveness with computational efficiency on unseen extraction tasks.",
+      "key_concepts": [
+        "Zero-shot",
+        "Accurately Recognise",
+        "Adapt Reasoning",
+        "Argue Stacking",
+        "Asked Extract",
+        "Balancing Extraction"
+      ],
+      "insights": {
+        "problem": "However, it is now common for UIE models be asked to extract content for ad-hoc tasks for which no training data exists.",
+        "approach": "In this paper, we argue that stacking more training datasets is not the only answer; models can learn how to reason more effectively about unseen tasks, and we introduce a new learning framework, SAMPO (Self-Adaptive Reasoning via Masked Preference Optimization), to do this.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Accurately Recognise.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.34799",
+      "raw_id": "http://arxiv.org/abs/2612.34799v1",
+      "title": "Conditional Gains from Large Language Model Responses in Estimating Depressive Symptoms among Older Adults",
+      "authors": [
+        "Namwoo Kim",
+        "Yoonjin Yoon"
+      ],
+      "published_date": "2026-12-21T13:46:03Z",
+      "updated_date": "2026-12-21T13:46:03Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "As populations age, understanding how depressive symptoms vary across demographic subgroups is increasingly important for public health planning, yet collecting sufficient survey data remains costly and time-consuming. We examined whether and under what conditions large language model (LLM)-generated responses are useful as predictors in survey-based estimation. Using a large health survey of older adults in Korea, we generated PHQ-9 responses from individual demographic and health profiles and evaluated models fitted to repeatedly drawn survey samples against distributions observed in the full dataset. Despite substantial biases in generated responses, their use as predictors reduced estimation errors, although the magnitude of these reductions varied across estimation methods and diminished with increasing sample size. When fitted to the observed responses of 200 sampled respondents, a model using LLM-derived predictors yielded 26.6\\% lower mean absolute error in prevalence estimation than an established survey estimation method fitted to the same respondents. Providing individual-level health information to LLMs reduced prevalence estimation errors by 25.9\\% compared with using demographic information alone. When only demographic attributes were available, modeling them directly sometimes yielded more accurate estimates. Similar patterns emerged in two additional surveys involving a different screening instrument and a different country.",
+      "url": "https://arxiv.org/abs/2612.34799v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34799v1",
+      "relevance_score": 0.714,
+      "processed_date": "2026-12-22",
+      "summary": "As populations age, understanding how depressive symptoms vary across demographic subgroups is increasingly important for public health planning, yet collecting sufficient survey data remains costly and time-consuming. We examined whether and under what conditions large language model (LLM)-generated responses are useful as predictors in survey-based estimation. Using a large health survey of older adults in Korea, we generated PHQ-9 responses from individual demographic and health profiles and evaluated models fitted to repeatedly drawn survey samples against distributions observed in the full dataset. Similar patterns emerged in two additional surveys involving a different screening instrument and a different country. Despite substantial biases in generated responses, their use as predictors reduced estimation errors, although the magnitude of these reductions varied across estimation methods and diminished with increasing sample size.",
+      "key_concepts": [
+        "Large Language Model",
+        "Absolute Error",
+        "Accurate Estimates",
+        "Additional Surveys",
+        "Adults Korea",
+        "Age Understanding"
+      ],
+      "insights": {
+        "problem": "As populations age, understanding how depressive symptoms vary across demographic subgroups is increasingly important for public health planning, yet collecting sufficient survey data remains costly and time-consuming.",
+        "approach": "We examined whether and under what conditions large language model (LLM)-generated responses are useful as predictors in survey-based estimation.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Absolute Error.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.34636",
+      "raw_id": "http://arxiv.org/abs/2612.34636v1",
+      "title": "UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation",
+      "authors": [
+        "Zehui Zhao",
+        "Jiajun Hu",
+        "Hongxi Wang",
+        "Yudong Fan",
+        "Zewei Zhang",
+        "Hongming Chen",
+        "Zhuoran Li",
+        "Liang Pan",
+        "Heming Wang",
+        "Jia Pan",
+        "Tingxiang Fan",
+        "Maiyue Chen"
+      ],
+      "published_date": "2026-12-21T12:16:35Z",
+      "updated_date": "2026-12-21T12:16:35Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "Humanoid loco-manipulation policy learning faces a dynamics alignment problem: recovering the commands from heterogeneous demonstrations, that make a behavior foundation model (BFM) physically reproduce paired vision-motion data is hard. Because a floating-base humanoid is governed by its BFM's closed-loop dynamics rather than kinematic targets, centimeter-scale drift breaks world-frame visual-contact consistency, and each BFM upgrade strands prior teleoperation commands. Existing methods invert BFM dynamics via costly per-demonstration simulator search, scaling poorly with dataset size and yielding inconsistent supervision. We propose Universal Dynamics Alignment (UDA), which amortizes this search into a feed-forward model mapping world-frame body trajectories to native BFM commands in a single simulated rollout. Requiring neither command-labeled demonstrations nor interface-specific assumptions, UDA resolves inverse-problem ill-posedness by training on dynamics-consistent references regularized toward a BFM-native motion prior. By decoupling demonstrations from the controller that executes them, UDA lets humanoid data accumulate across heterogeneous sources and persist across generations of BFMs.",
+      "url": "https://arxiv.org/abs/2612.34636v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34636v1",
+      "relevance_score": 0.714,
+      "processed_date": "2026-12-22",
+      "summary": "Humanoid loco-manipulation policy learning faces a dynamics alignment problem: recovering the commands from heterogeneous demonstrations, that make a behavior foundation model (BFM) physically reproduce paired vision-motion data is hard. We propose Universal Dynamics Alignment (UDA), which amortizes this search into a feed-forward model mapping world-frame body trajectories to native BFM commands in a single simulated rollout. Existing methods invert BFM dynamics via costly per-demonstration simulator search, scaling poorly with dataset size and yielding inconsistent supervision. By decoupling demonstrations from the controller that executes them, UDA lets humanoid data accumulate across heterogeneous sources and persist across generations of BFMs. Because a floating-base humanoid is governed by its BFM's closed-loop dynamics rather than kinematic targets, centimeter-scale drift breaks world-frame visual-contact consistency, and each BFM upgrade strands prior teleoperation commands.",
+      "key_concepts": [
+        "Foundation Model",
+        "Manipulation",
+        "Dynamics Alignment",
+        "Accumulate Heterogeneous",
+        "Alignment Problem",
+        "Alignment Uda"
+      ],
+      "insights": {
+        "problem": "Humanoid loco-manipulation policy learning faces a dynamics alignment problem: recovering the commands from heterogeneous demonstrations, that make a behavior foundation model (BFM) physically reproduce paired vision-motion data is hard.",
+        "approach": "We propose Universal Dynamics Alignment (UDA), which amortizes this search into a feed-forward model mapping world-frame body trajectories to native BFM commands in a single simulated rollout.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Foundation Model, Manipulation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.34692",
+      "raw_id": "http://arxiv.org/abs/2612.34692v1",
+      "title": "Guideline Induction from Disagreement for Hate Speech Classification",
+      "authors": [
+        "Paloma Piot",
+        "Eliseo Bao",
+        "Javier Parapar"
+      ],
+      "published_date": "2026-12-21T12:47:47Z",
+      "updated_date": "2026-12-21T12:47:47Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Large language models (LLMs) can classify hate speech when prompted with a general definition. However, such definitions provide limited guidance for borderline posts on which annotators may disagree. To address this, we propose guideline induction, a method that derives example-grounded classification criteria from annotated posts and uses them in the prompts of LLM classifiers for hate speech classification. We investigate (a) how the choice of induction posts (disagreement, unanimous, or randomly sampled posts) and (b) how the annotation information provided to the guideline writer, including (i) aggregate labels, (ii) individual annotator votes, (iii) target groups, and (iv) annotator demographics, affect the effectiveness of the resulting guidelines. Our results show that induced guidelines improve over zero-shot prompting with a generic hate speech definition. Disagreement posts provide the strongest 80-shot demonstrations, while guidelines induced from these posts and enriched with target-group information perform best for most classifiers. The guidelines also transfer across datasets and platforms and require fewer prompt tokens than few-shot demonstrations, enabling faster inference. Overall, these findings support annotator disagreement as a valuable source for inducing explicit classification criteria that improve hate speech classification across models and datasets, although not in every annotation context.",
+      "url": "https://arxiv.org/abs/2612.34692v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34692v1",
+      "relevance_score": 0.7,
+      "processed_date": "2026-12-22",
+      "summary": "However, such definitions provide limited guidance for borderline posts on which annotators may disagree. To address this, we propose guideline induction, a method that derives example-grounded classification criteria from annotated posts and uses them in the prompts of LLM classifiers for hate speech classification. Our results show that induced guidelines improve over zero-shot prompting with a generic hate speech definition. Overall, these findings support annotator disagreement as a valuable source for inducing explicit classification criteria that improve hate speech classification across models and datasets, although not in every annotation context. Large language models (LLMs) can classify hate speech when prompted with a general definition.",
+      "key_concepts": [
+        "Zero-shot",
+        "Hate Speech",
+        "Speech Classification",
+        "Affect Effectiveness",
+        "Aggregate Labels",
+        "Annotated Posts"
+      ],
+      "insights": {
+        "problem": "However, such definitions provide limited guidance for borderline posts on which annotators may disagree.",
+        "approach": "To address this, we propose guideline induction, a method that derives example-grounded classification criteria from annotated posts and uses them in the prompts of LLM classifiers for hate speech classification.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Hate Speech.",
+        "results": "Our results show that induced guidelines improve over zero-shot prompting with a generic hate speech definition.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
     }
   ]
 }
