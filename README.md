@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[22 December 2026 Report](reports/2026/12/22/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[23 December 2026 Report](reports/2026/12/23/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/22/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/23/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/22/infographic.png)](reports/2026/12/22/infographic.png)
+[![Daily Infographic](reports/2026/12/23/infographic.png)](reports/2026/12/23/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `4` |
-| **Machine Learning (ML)** | `4` |
-| **Robotics** | `4` |
+| **Artificial Intelligence (AI)** | `7` |
+| **Machine Learning (ML)** | `5` |
+| **Robotics** | `6` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Guideline Induction from Disagreement for Hate Speech Classification** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.34692v1) |
-| 2 | **UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation** | `Robotics` | `0.71` | [arXiv](https://arxiv.org/abs/2612.34636v1) |
-| 3 | **Conditional Gains from Large Language Model Responses in Estimating Depr...** | `Natural Language Processing` | `0.71` | [arXiv](https://arxiv.org/abs/2612.34799v1) |
-| 4 | **SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference...** | `Artificial Intelligence` | `0.72` | [arXiv](https://arxiv.org/abs/2612.34791v1) |
-| 5 | **Third-Person Imitation without Paired Data via Grounded Subtasks and a S...** | `Robotics` | `0.73` | [arXiv](https://arxiv.org/abs/2612.34746v1) |
+| 1 | **Ordered Action Transport for Generative Robot Policies** | `Robotics` | `0.71` | [arXiv](https://arxiv.org/abs/2612.37738v1) |
+| 2 | **Close encounters: decentralized multi-agent policy learning for contact-...** | `Artificial Intelligence` | `0.71` | [arXiv](https://arxiv.org/abs/2612.37736v1) |
+| 3 | **Frontier Models are Strong Closed-Loop Drivers** | `Artificial Intelligence` | `0.72` | [arXiv](https://arxiv.org/abs/2612.37685v1) |
+| 4 | **AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Infe...** | `Artificial Intelligence` | `0.74` | [arXiv](https://arxiv.org/abs/2612.37607v1) |
+| 5 | **Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents** | `Machine Learning` | `0.76` | [arXiv](https://arxiv.org/abs/2612.37536v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `718`
-- **Total Operational Runs**: `84 days`
+- **Total Papers Analyzed**: `728`
+- **Total Operational Runs**: `85 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
