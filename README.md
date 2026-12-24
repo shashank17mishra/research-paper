@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[23 December 2026 Report](reports/2026/12/23/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[24 December 2026 Report](reports/2026/12/24/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/23/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/24/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/23/infographic.png)](reports/2026/12/23/infographic.png)
+[![Daily Infographic](reports/2026/12/24/infographic.png)](reports/2026/12/24/infographic.png)
 
 ---
 
@@ -27,8 +27,8 @@
 | **Papers Analyzed Today** | `10` |
 | **Artificial Intelligence (AI)** | `7` |
 | **Machine Learning (ML)** | `5` |
-| **Robotics** | `6` |
-| **IoT & Edge AI** | `0` |
+| **Robotics** | `3` |
+| **IoT & Edge AI** | `1` |
 
 ---
 
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Ordered Action Transport for Generative Robot Policies** | `Robotics` | `0.71` | [arXiv](https://arxiv.org/abs/2612.37738v1) |
-| 2 | **Close encounters: decentralized multi-agent policy learning for contact-...** | `Artificial Intelligence` | `0.71` | [arXiv](https://arxiv.org/abs/2612.37736v1) |
-| 3 | **Frontier Models are Strong Closed-Loop Drivers** | `Artificial Intelligence` | `0.72` | [arXiv](https://arxiv.org/abs/2612.37685v1) |
-| 4 | **AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Infe...** | `Artificial Intelligence` | `0.74` | [arXiv](https://arxiv.org/abs/2612.37607v1) |
-| 5 | **Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents** | `Machine Learning` | `0.76` | [arXiv](https://arxiv.org/abs/2612.37536v1) |
+| 1 | **A harness for evaluating coding agents that build surrogate models** | `Artificial Intelligence` | `0.70` | [arXiv](https://arxiv.org/abs/2612.39727v1) |
+| 2 | **Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness** | `Artificial Intelligence` | `0.70` | [arXiv](https://arxiv.org/abs/2612.39594v1) |
+| 3 | **Less Precision, Less Forgetting: How Weight Precision Shapes Skill Reten...** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.39602v1) |
+| 4 | **Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs** | `Artificial Intelligence` | `0.70` | [arXiv](https://arxiv.org/abs/2612.39604v1) |
+| 5 | **SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models** | `Natural Language Processing` | `0.72` | [arXiv](https://arxiv.org/abs/2612.39601v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `728`
-- **Total Operational Runs**: `85 days`
+- **Total Papers Analyzed**: `738`
+- **Total Operational Runs**: `86 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 

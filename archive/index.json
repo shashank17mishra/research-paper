@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T06:56:28.341748",
-  "total_entries": 728,
+  "updated_at": "2026-12-24T07:09:03.654416",
+  "total_entries": 738,
   "months": [
     "2026-12",
     "2026-11",
@@ -31461,6 +31461,426 @@
         "limitations": "Not specified in the available abstract."
       },
       "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.39639",
+      "raw_id": "http://arxiv.org/abs/2612.39639v1",
+      "title": "TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation",
+      "authors": [
+        "Xingting Li",
+        "Yifan Han",
+        "Yue Yuan",
+        "Wei Hou",
+        "Han Liu",
+        "Congsheng Xu",
+        "Chuqiao Lyu",
+        "Shoujie Li",
+        "Wenbo Ding"
+      ],
+      "published_date": "2026-12-23T18:05:30Z",
+      "updated_date": "2026-12-23T18:05:30Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Contact-rich dexterous manipulation requires accurate geometric alignment and fine-grained multi-finger force regulation, yet single-view 3D policies suffer from hand self-occlusion and lack direct contact feedback. Existing visual-tactile methods often omit full 3D hand morphology or pool visual and tactile features globally, failing to link fingertip forces with local object geometry. We present TacSpace, a language-conditioned, hand-anchored 3D visual-tactile policy framework. Using forward kinematics, TacSpace samples the articulated hand surface into both the RGB-D scene cloud and three-axis fingertip tactile cloud in a shared robot-base frame, completing occluded hand geometry while establishing shared 3D anchors for spatially aligned scene and tactile encoding. It then fuses language, robot state, and global observations into a base condition to query local visual-tactile features at these anchors, and injects the retrieved features via a gated residual into flow-matching action generation, coupling finger-level contact feedback with nearby object surfaces. Across six real-world contact-rich tasks, a single multi-task TacSpace policy achieves a 77.8% mean success rate, outperforming the strongest baseline by 13.4 percentage points and generalizing across zero-shot and few-shot out-of-distribution variations. Ablations and counterfactual analyses confirm higher 3D hand-target accuracy and stable contact-phase predictions under occlusion. Project page and videos are available at https://tacspace2026.github.io.",
+      "url": "https://arxiv.org/abs/2612.39639v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39639v1",
+      "relevance_score": 0.782,
+      "processed_date": "2026-12-24",
+      "summary": "Contact-rich dexterous manipulation requires accurate geometric alignment and fine-grained multi-finger force regulation, yet single-view 3D policies suffer from hand self-occlusion and lack direct contact feedback. We present TacSpace, a language-conditioned, hand-anchored 3D visual-tactile policy framework. Project page and videos are available at https://tacspace2026.github.io. Existing visual-tactile methods often omit full 3D hand morphology or pool visual and tactile features globally, failing to link fingertip forces with local object geometry. Using forward kinematics, TacSpace samples the articulated hand surface into both the RGB-D scene cloud and three-axis fingertip tactile cloud in a shared robot-base frame, completing occluded hand geometry while establishing shared 3D anchors for spatially aligned scene and tactile encoding.",
+      "key_concepts": [
+        "Zero-shot",
+        "Dexterous Manipulation",
+        "Manipulation",
+        "Contact Feedback",
+        "Stable Contact-phase",
+        "State Global"
+      ],
+      "insights": {
+        "problem": "Contact-rich dexterous manipulation requires accurate geometric alignment and fine-grained multi-finger force regulation, yet single-view 3D policies suffer from hand self-occlusion and lack direct contact feedback.",
+        "approach": "We present TacSpace, a language-conditioned, hand-anchored 3D visual-tactile policy framework.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Dexterous Manipulation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.39723",
+      "raw_id": "http://arxiv.org/abs/2612.39723v1",
+      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+      "authors": [
+        "Konstantinos Sarantinos",
+        "Gregory Sarantinos"
+      ],
+      "published_date": "2026-12-23T18:46:32Z",
+      "updated_date": "2026-12-23T18:46:32Z",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "abstract": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden states onto the input embedding manifold via differentiable soft decoding. Phase 2 writes them into virtual prefix KV slots after the start token so subsequent loops resolve the second hop without CoT. Ablations confirm both components are necessary for post-hoc adaptation. Raw hidden states in identical prefix slots yield zero accuracy, and retrofitting in-place DiscoLoop during brief fine-tuning reaches only 1.7 to 3.7%. Across four open-weight looped models, brief Marlin fine-tuning raises unseen accuracy to 95.5 to 99.6% with 96 to 100% causal swap flips, and single-slot Marlin reaches 85.2% on Ouro without bridge supervision. Overwriting one fixed register on Markovian chains maintains 100% zero-shot accuracy up to 100 hops after short-chain training. On unseen Wikipedia relations, Marlin raises conditioned composability to 83.0%, increases e_1-masked real-entity swap sensitivity, and lowers WikiText-2 perplexity. On short prompts on an H100 GPU, four-slot decoding runs 6.3 to 7.0x faster than fixed 24-token CoT. We also document limits on GSM8K, CRUXEval, low-data Greek, sparse SOCRATES coverage, and unmasked Wikipedia swaps. Once equipped with manifold-aligned recurrent KV memory, pretrained looped Transformers execute multi-hop reasoning without explicit CoT.",
+      "url": "https://arxiv.org/abs/2612.39723v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39723v1",
+      "relevance_score": 0.761,
+      "processed_date": "2026-12-24",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates pretrained looped language models reuse shared transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (cot). We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Overwriting one fixed register on Markovian chains maintains 100% zero-shot accuracy up to 100 hops after short-chain training. Once equipped with manifold-aligned recurrent KV memory, pretrained looped Transformers execute multi-hop reasoning without explicit CoT. Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks.",
+      "key_concepts": [
+        "Zero-shot",
+        "Decoding Phase",
+        "Embedding Manifold",
+        "Hidden States",
+        "Prefix Slots",
+        "Pretrained Looped"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Decoding Phase.",
+        "results": "Overwriting one fixed register on Markovian chains maintains 100% zero-shot accuracy up to 100 hops after short-chain training.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.39676",
+      "raw_id": "http://arxiv.org/abs/2612.39676v1",
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+      "authors": [
+        "Zheng Wei Lim",
+        "Ivan Titov"
+      ],
+      "published_date": "2026-12-23T18:26:43Z",
+      "updated_date": "2026-12-23T18:26:43Z",
+      "categories": [
+        "cs.CL",
+        "cs.MA"
+      ],
+      "abstract": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can incur different decoding costs. We propose Efficient Linguistic Protocols for Agent Communication (ELPAC), a lightweight framework that accounts for three dimensions of communication efficiency: sender output length, receiver processing effort, and architecture-specific decoding efficiency. Through curriculum-based reflective optimization, ELPAC learns human-readable communication protocols across multiple tasks without updating model parameters. Across five communication-intensive tasks and five model configurations, ELPAC reduces output token usage by 64% on average while maintaining comparable overall task performance. Our ablations suggest that receiver reasoning feedback can improve cross-task generalization or token efficiency, depending on the model, even when reasoning is disabled at inference time. Beyond token savings, ELPAC increases the number of tokens generated per denoising step by 74% for DiffusionGemma and the mean number of tokens accepted per verification round by 8--22% for speculative decoding models. Together, our work highlights the potential of natural language protocols for efficient and human-auditable multi-agent communication.",
+      "url": "https://arxiv.org/abs/2612.39676v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39676v1",
+      "relevance_score": 0.761,
+      "processed_date": "2026-12-24",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates large language model (llm) agents often exchange verbose and redundant messages, incurring substantial computational overhead. We propose Efficient Linguistic Protocols for Agent Communication (ELPAC), a lightweight framework that accounts for three dimensions of communication efficiency: sender output length, receiver processing effort, and architecture-specific decoding efficiency. Together, our work highlights the potential of natural language protocols for efficient and human-auditable multi-agent communication. Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can incur different decoding costs.",
+      "key_concepts": [
+        "Large Language Model",
+        "Agent Communication",
+        "Ablations Suggest",
+        "Accepted Verification",
+        "Accounts Dimensions",
+        "Architecture-specific Decoding"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "We propose Efficient Linguistic Protocols for Agent Communication (ELPAC), a lightweight framework that accounts for three dimensions of communication efficiency: sender output length, receiver processing effort, and architecture-specific decoding efficiency.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Agent Communication.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.39744",
+      "raw_id": "http://arxiv.org/abs/2612.39744v1",
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "authors": [
+        "Lennart Röstel",
+        "Johannes Pitz",
+        "Leon Sievers",
+        "Berthold Bäuml"
+      ],
+      "published_date": "2026-12-23T18:53:43Z",
+      "updated_date": "2026-12-23T18:53:43Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy conditioned on the full particle belief, both trained jointly from shared experience in simulation. Training is made efficient by a scalable off-policy actor-critic variant that exploits privileged information without imitation, and by a flow-matching particle filter trained from single-step objectives. Information-seeking behaviour emerges from the task reward alone, where the policy seeks disambiguating contacts while the belief is uncertain. The agent reaches a success rate of 92% in simulation and transfers zero-shot to a torque-controlled humanoid hand, reorienting challenging objects with success rates of 76% to 95%.",
+      "url": "https://arxiv.org/abs/2612.39744v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39744v1",
+      "relevance_score": 0.741,
+      "processed_date": "2026-12-24",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates we study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy conditioned on the full particle belief, both trained jointly from shared experience in simulation. The agent reaches a success rate of 92% in simulation and transfers zero-shot to a torque-controlled humanoid hand, reorienting challenging objects with success rates of 76% to 95%.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Zero-shot",
+        "Manipulation",
+        "Actor-critic",
+        "Agent Combines",
+        "Agent Information"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Zero-shot.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.39768",
+      "raw_id": "http://arxiv.org/abs/2612.39768v1",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "authors": [
+        "Yen-Jen Wang",
+        "Shuying Deng",
+        "Haozhe Jiang",
+        "S. Shankar Sastry",
+        "Haozhi Qi",
+        "Pieter Abbeel"
+      ],
+      "published_date": "2026-12-23T18:59:52Z",
+      "updated_date": "2026-12-23T18:59:52Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "eess.SY"
+      ],
+      "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
+      "url": "https://arxiv.org/abs/2612.39768v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39768v1",
+      "relevance_score": 0.725,
+      "processed_date": "2026-12-24",
+      "summary": "While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
+      "key_concepts": [
+        "World Model",
+        "Zero-shot",
+        "Accurate Minute",
+        "Achieves Simulated",
+        "Addresses Bottlenecks",
+        "Approaches Contact"
+      ],
+      "insights": {
+        "problem": "While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average.",
+        "approach": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures.",
+        "key_innovation": "Formulates an integrated mechanism leveraging World Model, Zero-shot.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.39601",
+      "raw_id": "http://arxiv.org/abs/2612.39601v1",
+      "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+      "authors": [
+        "San Kim",
+        "Jihyun Lee",
+        "Yejin Jeon",
+        "Xiaoyuan Yi",
+        "Xing Xie"
+      ],
+      "published_date": "2026-12-23T17:45:10Z",
+      "updated_date": "2026-12-23T17:45:10Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "abstract": "Moral judgments of large language models (LLMs) depend on which moral considerations are applied to a scenario, yet prompting methods leave this choice implicit and unlearned. We propose SIEVE (Schema-Informed Evidence Valuation and Exposure), which is a framework for scenario-adaptive selection of moral evidence. Grounded in Neo-Kohlbergian theory, SIEVE generates arguments from three complementary moral schemas, and a learned gate allocates how much of each argument a frozen target LLM observes. The gate is warm-started on a small set of LLM-labeled scenarios and then optimized with outcome rewards from human community judgments. Across three moral reasoning benchmarks and two target LLMs, SIEVE achieves the best average performance, outperforming prompting and reinforcement learning baselines. Human evaluation shows that the gate's schema selections become increasingly aligned with human judgments of schema appropriateness over training. Ablations further show that the gains stem from the direction of allocation: which moral lens is emphasized for each scenario matters more than the amount of evidence the target sees.",
+      "url": "https://arxiv.org/abs/2612.39601v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39601v1",
+      "relevance_score": 0.716,
+      "processed_date": "2026-12-24",
+      "summary": "Addressing critical demands in Natural Language Processing, this research investigates moral judgments of large language models (llms) depend on which moral considerations are applied to a scenario, yet prompting methods leave this choice implicit and unlearned. We propose SIEVE (Schema-Informed Evidence Valuation and Exposure), which is a framework for scenario-adaptive selection of moral evidence. Grounded in Neo-Kohlbergian theory, SIEVE generates arguments from three complementary moral schemas, and a learned gate allocates how much of each argument a frozen target LLM observes. Ablations further show that the gains stem from the direction of allocation: which moral lens is emphasized for each scenario matters more than the amount of evidence the target sees.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Ablations Gains",
+        "Achieves Best",
+        "Allocates Argument",
+        "Allocation Moral",
+        "Applied Scenario"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+        "approach": "We propose SIEVE (Schema-Informed Evidence Valuation and Exposure), which is a framework for scenario-adaptive selection of moral evidence.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Ablations Gains.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.39604",
+      "raw_id": "http://arxiv.org/abs/2612.39604v1",
+      "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+      "authors": [
+        "Zhengxuan Wei",
+        "Hanzhuo Huang",
+        "Xinghui Li",
+        "Xu Guo",
+        "Xunzhi Xiang",
+        "Zixuan Duan",
+        "Yucheng Wang",
+        "Qi Fan"
+      ],
+      "published_date": "2026-12-23T17:47:33Z",
+      "updated_date": "2026-12-23T17:47:33Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave errors hard to inspect or fix. In contrast, our core idea is to shift video editing from pixels to executable 3D scene code. Because code is structured, exact to compute, and the native language of modern LLM coding agents, this interface unlocks long-horizon planning, geometric computation, and physics simulation with no video-editing training. We build a two-loop editing workflow driven by general coding agents. A reconstruction agent first lifts a source video into a reusable 3D scene program. In the inner loop, an editing agent rapidly tests and refines the 3D scene code and edits the first frame as needed, without costly video generation. In the outer loop, the agent evaluates the generated video against the editing instruction and uses visual feedback to guide further revisions in the inner loop. Ours ranks first among general-purpose video editors on all four public benchmarks, which test instruction following, compositional editing, reasoning, and physical consistency.",
+      "url": "https://arxiv.org/abs/2612.39604v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39604v1",
+      "relevance_score": 0.703,
+      "processed_date": "2026-12-24",
+      "summary": "As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave errors hard to inspect or fix. We build a two-loop editing workflow driven by general coding agents. Ours ranks first among general-purpose video editors on all four public benchmarks, which test instruction following, compositional editing, reasoning, and physical consistency. Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. In contrast, our core idea is to shift video editing from pixels to executable 3D scene code.",
+      "key_concepts": [
+        "Video Editing",
+        "Agent Evaluates",
+        "Agent Lifts",
+        "Agent Rapidly",
+        "Build Two-loop",
+        "Changes Physics-grounded Edits"
+      ],
+      "insights": {
+        "problem": "As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave errors hard to inspect or fix.",
+        "approach": "We build a two-loop editing workflow driven by general coding agents.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Video Editing, Agent Evaluates.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.39602",
+      "raw_id": "http://arxiv.org/abs/2612.39602v1",
+      "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
+      "authors": [
+        "Eran Nahum",
+        "Alaa Maalouf"
+      ],
+      "published_date": "2026-12-23T17:46:12Z",
+      "updated_date": "2026-12-23T17:46:12Z",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "Fine-tuning teaches a language model new skills, but often at the cost of forgetting old ones. Existing approaches to reduce forgetting also come at a cost: low-rank adaptation and small learning rates can limit learning, while self-distillation fine-tuning (SDFT) reportedly requires about 2.5 times the FLOPs of supervised fine-tuning (SFT). Moreover, prior studies report substantially different benefits of SDFT: on the same model and task, one reports 11.1 points less forgetting than SFT, while another reports only 0.63 points. Both studies use bfloat16 computation. In this paper, we show that, perhaps surprisingly, the precision used to store the weights, gradients, and optimizer states during fine-tuning can substantially affect forgetting. Specifically, even when using the same precision for computation, storing these quantities in bfloat16 instead of float32 consistently reduced forgetting across all the full SFT configurations we tested, by up to 16.3 points on average, without necessarily compromising accuracy on the new task. A possible explanation is that many computed updates are too small to change the corresponding weights after rounding. We further show that storage precision can have a larger effect on forgetting than the choice of fine-tuning algorithm itself, and can even reverse which algorithm achieves higher accuracy on the new task. Finally, we show that the effect of the learning rate on both learning and forgetting depends on storage precision, suggesting that the two should be tuned jointly. Training precision is not merely an implementation detail. It can change the scientific conclusions we draw about how language models learn and forget.",
+      "url": "https://arxiv.org/abs/2612.39602v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39602v1",
+      "relevance_score": 0.703,
+      "processed_date": "2026-12-24",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates fine-tuning teaches a language model new skills, but often at the cost of forgetting old ones. Existing approaches to reduce forgetting also come at a cost: low-rank adaptation and small learning rates can limit learning, while self-distillation fine-tuning (SDFT) reportedly requires about 2.5 times the FLOPs of supervised fine-tuning (SFT). Specifically, even when using the same precision for computation, storing these quantities in bfloat16 instead of float32 consistently reduced forgetting across all the full SFT configurations we tested, by up to 16.3 points on average, without necessarily compromising accuracy on the new task. It can change the scientific conclusions we draw about how language models learn and forget.",
+      "key_concepts": [
+        "Achieves Higher",
+        "Adaptation Small",
+        "Affect Forgetting",
+        "Algorithm Achieves",
+        "Algorithm Reverse",
+        "Approaches Reduce"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "Existing approaches to reduce forgetting also come at a cost: low-rank adaptation and small learning rates can limit learning, while self-distillation fine-tuning (SDFT) reportedly requires about 2.5 times the FLOPs of supervised fine-tuning (SFT).",
+        "key_innovation": "Formulates an integrated mechanism leveraging Achieves Higher, Adaptation Small.",
+        "results": "Specifically, even when using the same precision for computation, storing these quantities in bfloat16 instead of float32 consistently reduced forgetting across all the full SFT configurations we tested, by up to 16.3 points on average, without necessarily compromising accuracy on the new task.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.39594",
+      "raw_id": "http://arxiv.org/abs/2612.39594v1",
+      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+      "authors": [
+        "Kazuki Fujii",
+        "Hayate Iso",
+        "Yueying Li",
+        "Pavani Majety",
+        "Pantea Zardoshti",
+        "Zichao Yue",
+        "Shreya Gupta",
+        "Rahul Raman",
+        "Akash Mehra",
+        "Parth Mannan",
+        "Terry Kong",
+        "Jon Barker",
+        "Vitaly Kurin",
+        "Jorge Albericio Latorre",
+        "Preyesh Dalmia",
+        "Jonathan Raiman",
+        "Saurabh Mishra",
+        "Ashwath Aithal",
+        "Mohammad Shoeybi",
+        "Bita Darvish Rouhani"
+      ],
+      "published_date": "2026-12-23T17:41:03Z",
+      "updated_date": "2026-12-23T17:41:03Z",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "abstract": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{\\max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing W_{\\max} yields no throughput gain in either regime and increases staleness in the train-bound regime, while overly tight W_{\\max} settings discard completed rollouts. In reasoning RL, balancing the node ratio over a train-bound allocation improves steady-state update throughput by 1.80--2.15\\times, reduces 300-step wall-clock time by 1.70--2.11\\times, and accelerates time to target AIME accuracy by 1.47--2.24\\times at comparable or higher final accuracy, with staleness near 2--3 on the rollout-bound side of the balance point. Across all 59 runs, all eight collapses occur under train-bound allocations above staleness 15. Sample-level loss maintains stability at higher staleness than token-level loss, and train--rollout log-probability mismatch normalized by each run's early-step mean anticipates all eight observed collapses before training reward declines. Multi-turn agentic RL exhibits the same bottleneck and queueing behavior, where higher in-flight concurrency raises empty-buffer staleness. We recommend balancing the node ratio first, then setting W_{\\max} as an upper bound on staleness.",
+      "url": "https://arxiv.org/abs/2612.39594v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39594v1",
+      "relevance_score": 0.703,
+      "processed_date": "2026-12-24",
+      "summary": "Multi-turn agentic RL exhibits the same bottleneck and queueing behavior, where higher in-flight concurrency raises empty-buffer staleness. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{\\max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We recommend balancing the node ratio first, then setting W_{\\max} as an upper bound on staleness. Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL.",
+      "key_concepts": [
+        "Balancing Node",
+        "Multi-turn Agentic",
+        "Node Ratio",
+        "Throughput Times Reduces",
+        "Tight Max",
+        "Time LLM"
+      ],
+      "insights": {
+        "problem": "Multi-turn agentic RL exhibits the same bottleneck and queueing behavior, where higher in-flight concurrency raises empty-buffer staleness.",
+        "approach": "How stale data affects stability remains unclear.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Balancing Node, Multi-turn Agentic.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Low-power edge AI devices, embedded IoT sensor networks, and distributed on-device inference.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.39727",
+      "raw_id": "http://arxiv.org/abs/2612.39727v1",
+      "title": "A harness for evaluating coding agents that build surrogate models",
+      "authors": [
+        "Maxwell Bolt",
+        "Maurice Reimer",
+        "Ilias Bilionis"
+      ],
+      "published_date": "2026-12-23T18:47:43Z",
+      "updated_date": "2026-12-23T18:47:43Z",
+      "categories": [
+        "cs.CE",
+        "cs.LG"
+      ],
+      "abstract": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software, such as Codex and Claude Code, provide the foundation to automate time-intensive scientific machine learning tasks. Evaluation of these agents needs careful consideration and formalism since an agent may choose to read its grader, reuse earlier work or score itself on data of its own choosing. Our contribution is a harness for agentic surrogate modeling, the fixed code around the agent, which we define mathematically using the category-theoretic formalism Harn. The definition states what is frozen for a fair evaluation and what may change. The task, the time limit, the isolation of each session and grading on a test set the agent never sees are frozen, and only the tooling given to the agent may change. We apply the harness to ten surrogate problems that range from tabular datasets to PDE solves. We use three levels of tooling, namely a bare coding agent, a guided agent with skills that encode surrogate modeling knowledge, and a planning agent that also has planning tools. Each problem is run ten times at each level, so that reliability is reported as a pass rate with a stated credibility. The agents deliver a passing surrogate model in 283 of the 300 sessions. Under this harness we find that coding agents are ready to take over the model-building part of the scientific machine learning expert's role on most of the problems we pose.",
+      "url": "https://arxiv.org/abs/2612.39727v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39727v1",
+      "relevance_score": 0.701,
+      "processed_date": "2026-12-24",
+      "summary": "Each problem is run ten times at each level, so that reliability is reported as a pass rate with a stated credibility. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software, such as Codex and Claude Code, provide the foundation to automate time-intensive scientific machine learning tasks. Under this harness we find that coding agents are ready to take over the model-building part of the scientific machine learning expert's role on most of the problems we pose.",
+      "key_concepts": [
+        "Coding Agent",
+        "Machine Learning",
+        "Scientific Machine",
+        "Surrogate Modeling",
+        "Surrogate Problems Range",
+        "Surrogates Pays"
+      ],
+      "insights": {
+        "problem": "Each problem is run ten times at each level, so that reliability is reported as a pass rate with a stated credibility.",
+        "approach": "Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Coding Agent, Machine Learning.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
     }
   ]
 }
