@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "total_papers": 210,
+  "total_papers": 220,
   "papers": [
     {
       "arxiv_id": "2612.02385",
@@ -9415,6 +9415,451 @@
         "limitations": "Not specified in the available abstract."
       },
       "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.41434",
+      "raw_id": "http://arxiv.org/abs/2612.41434v1",
+      "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+      "authors": [
+        "Sooyoung Kim",
+        "Nicolas Dickenmann",
+        "Sai Haneesh Allu",
+        "Daniel Wu",
+        "Jack Xu",
+        "Ankit Goyal"
+      ],
+      "published_date": "2026-12-24T18:57:01Z",
+      "updated_date": "2026-12-24T18:57:01Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bimanual dexterous manipulation. In a one-time preparation phase, before it sees any task, ProDigi uses a robot model, camera calibration and basic motion-checking tools to write and test its own code for perception, motion planning and grasping. During a task, it plans each second of motion for all 57 joints of the Proception 1 robot from camera images and joint measurements, and then observes the result. To study such agents under controlled conditions, we introduce RoboLab-Dex, which places a simulated Proception 1 in the 120 tasks of the RoboLab-120 benchmark. ProDigi solves 110 of these tasks (91.7%), and 113 (94.2%) with scoring corrections, compared with 89.2% for the best published result on RoboLab-120, which uses the original single-arm robot with a parallel-jaw gripper. Ablation studies show that preparation and a movable waist contribute most to this result, and that a newer model helps more than additional reasoning. On the physical robot, ProDigi succeeds zero-shot in 12 of 15 trials across five tasks, including sorting waste and stacking bowls.",
+      "url": "https://arxiv.org/abs/2612.41434v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41434v1",
+      "relevance_score": 0.839,
+      "processed_date": "2026-12-25",
+      "summary": "Addressing critical demands in Robotics, this research investigates recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. We present ProDigi, an agentic policy for bimanual dexterous manipulation. On the physical robot, ProDigi succeeds zero-shot in 12 of 15 trials across five tasks, including sorting waste and stacking bowls. Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso.",
+      "key_concepts": [
+        "Zero-shot",
+        "Dexterous Manipulation",
+        "Manipulation",
+        "Act Robot",
+        "Adapt Visual",
+        "Additional Reasoning"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "We present ProDigi, an agentic policy for bimanual dexterous manipulation.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Dexterous Manipulation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.41331",
+      "raw_id": "http://arxiv.org/abs/2612.41331v1",
+      "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+      "authors": [
+        "Yuanshuai Li",
+        "Yuping Yan",
+        "Yunqi Zhao",
+        "Jiaqi Cheng",
+        "Bingxun Guo",
+        "Yaochu Jin"
+      ],
+      "published_date": "2026-12-24T17:53:41Z",
+      "updated_date": "2026-12-24T17:53:41Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Long-horizon mobile manipulation requires sustaining physical progress across coupled actions. Existing robot-use agents close the loop over vision and controller status, but these signals alone fail to expose coupled feasibility, realized physical effects, or how local repairs disturb prior progress. Rather than perfecting every motion, reliable long-horizon robot use requires grounding this closed loop in physical execution so recovery targets the missing physical effect. We introduce GroundedRUA, which equips a frozen foundation model with lightweight, deterministic physical computation derived solely from onboard observations and local robot state, without policy training, privileged state, persistent world modeling, or scripted recovery. It integrates three composable capabilities: feasibility grounding verifies coupled reachability before acting, deviation diagnosis explains stalled motions and flags uncertain grasps after acting, and progress continuity safeguards stability and prior outcomes across steps. Driven by a single frozen GPT-6.2-Sol model across 300 BEHAVIOR-1K episodes spanning all 100 tasks, GroundedRUA achieves a 70.7% success rate and a 0.809 mean progress score, reaching 78.0% Pass@2 and 0.872 mean progress with a second independent rollout, while outperforming prior generalist robot-use agents by 21.0 percentage points at matched reasoning effort. Controlled ablations at matched inference cost show that removing action-level grounding and progress continuity drops 20-task completion from 75.0% to 30.0% while tripling stalled arm motions and triggering sustained navigation stalls, and the same local framework transfers directly to physical wheeled dual-arm robots.",
+      "url": "https://arxiv.org/abs/2612.41331v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41331v1",
+      "relevance_score": 0.822,
+      "processed_date": "2026-12-25",
+      "summary": "Addressing critical demands in Robotics, this research investigates long-horizon mobile manipulation requires sustaining physical progress across coupled actions. We introduce GroundedRUA, which equips a frozen foundation model with lightweight, deterministic physical computation derived solely from onboard observations and local robot state, without policy training, privileged state, persistent world modeling, or scripted recovery. Rather than perfecting every motion, reliable long-horizon robot use requires grounding this closed loop in physical execution so recovery targets the missing physical effect. Controlled ablations at matched inference cost show that removing action-level grounding and progress continuity drops 20-task completion from 75.0% to 30.0% while tripling stalled arm motions and triggering sustained navigation stalls, and the same local framework transfers directly to physical wheeled dual-arm robots.",
+      "key_concepts": [
+        "Foundation Model",
+        "Manipulation",
+        "Mean Progress",
+        "Progress Continuity",
+        "Sustaining Physical",
+        "Targets Missing"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "We introduce GroundedRUA, which equips a frozen foundation model with lightweight, deterministic physical computation derived solely from onboard observations and local robot state, without policy training, privileged state, persistent world modeling, or scripted recovery.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Foundation Model, Manipulation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.41437",
+      "raw_id": "http://arxiv.org/abs/2612.41437v1",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "authors": [
+        "Zhexuan Xu",
+        "Yuchen Yan",
+        "Zuojun Li",
+        "Ke Cheng",
+        "Changwei Peng",
+        "Hao Lin",
+        "Chunyang Zhu",
+        "Zhen Guo",
+        "Zhanpeng Huang",
+        "Ranwen Jia",
+        "Caizimu Shen",
+        "Jialin Zhang",
+        "Xu Fu",
+        "Lei Ke",
+        "Zhijun Chen",
+        "Yanghao Li",
+        "Wenhao Tang",
+        "Wenbo Li",
+        "Yinuo Chen",
+        "Qi Yao",
+        "Ke Yang",
+        "Weiyang Wang",
+        "Shengbang Liu",
+        "Yufan Chen",
+        "Haoyang Yu",
+        "Tianlin Li",
+        "Quanlu Zhang",
+        "Boxun Li",
+        "Feng Gao",
+        "Chao Yu",
+        "Yu Wang"
+      ],
+      "published_date": "2026-12-24T18:58:11Z",
+      "updated_date": "2026-12-24T18:58:11Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41437v1",
+      "relevance_score": 0.815,
+      "processed_date": "2026-12-25",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Zero-shot",
+        "Manipulation",
+        "Appearance Dynamics",
+        "Astra Paired",
+        "Asynchronous Group"
+      ],
+      "insights": {
+        "problem": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations.",
+        "approach": "We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Zero-shot.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.41448",
+      "raw_id": "http://arxiv.org/abs/2612.41448v1",
+      "title": "Motion World Models for Robot Control",
+      "authors": [
+        "Xiang Li",
+        "Yichi Zhang",
+        "Kanchana Ranasinghe",
+        "Ryan Burgert",
+        "Michael S. Ryoo"
+      ],
+      "published_date": "2026-12-24T18:59:23Z",
+      "updated_date": "2026-12-24T18:59:23Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/.",
+      "url": "https://arxiv.org/abs/2612.41448v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41448v1",
+      "relevance_score": 0.795,
+      "processed_date": "2026-12-25",
+      "summary": "Addressing critical demands in Robotics, this research investigates we introduce motion world models (mwms), a framework for language-conditioned robot control that jointly predicts future rgb frames, dense pixel motion, and relative depth with rgb-only visual conditioning. We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. We release the code and models at https://lostxine.github.io/MWMs/.",
+      "key_concepts": [
+        "Diffusion Model",
+        "Robot Control",
+        "Achieve Higher",
+        "Action Chunks",
+        "Action Expert",
+        "Adapt Pretrained"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Diffusion Model, Robot Control.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.41368",
+      "raw_id": "http://arxiv.org/abs/2612.41368v1",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "authors": [
+        "Yingxin Li",
+        "Mingqiao Liu",
+        "Kaiyu Jiang",
+        "Yiyang Fan",
+        "Muxi Diao",
+        "Lele Yang",
+        "Chunyang Li",
+        "Xikai Liu",
+        "Xiaohui Chen",
+        "Bin Wen",
+        "Tingting Gao"
+      ],
+      "published_date": "2026-12-24T18:21:59Z",
+      "updated_date": "2026-12-24T18:21:59Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate \\to Analyze \\to Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at h_0 to 79.5% (+27.1 pp across h_1--h_5, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67\\times (40 \\to 24) and SFT length (155.9k \\to 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
+      "url": "https://arxiv.org/abs/2612.41368v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41368v1",
+      "relevance_score": 0.76,
+      "processed_date": "2026-12-25",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates reliable execution of long-horizon llm agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate \\to Analyze \\to Evolve loop. 64.93 vs. 56.55) - under native harnesses.",
+      "key_concepts": [
+        "Aggregates Open-source",
+        "Analyze Evolve",
+        "Hard Cases",
+        "Tools Memory",
+        "Traces Including",
+        "Train-time Harness"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Aggregates Open-source, Analyze Evolve.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.41457",
+      "raw_id": "http://arxiv.org/abs/2612.41457v1",
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "authors": [
+        "Shengqiong Wu",
+        "Michael Ying Yang",
+        "Long Chen",
+        "Angela Dai",
+        "Ranjay Krishna",
+        "Hao Fei"
+      ],
+      "published_date": "2026-12-24T18:59:57Z",
+      "updated_date": "2026-12-24T18:59:57Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene graph keeps all the information that the task needs, which we call state sufficiency, and how far published experiments show it. For construction, foundation models supply the vocabulary and the commonsense knowledge, whereas associating entities across observations and updating their states remain open. For use, controlled comparisons show that scene graphs contribute to retrieval, question answering, generation, and simulated navigation, and in the few studies that test it, a model that reads the scene graph alone scores lower than one that reads the raw input. The object states that manipulation needs come mostly from annotation or simulators, and no system yet learns to predict how a scene graph that it estimates itself changes under its own actions. For evaluation, existing metrics measure agreement with sparse annotation, and no standard protocol tests consistency across views or the correctness of updates. We conclude that explicit scene graphs remain worth maintaining for content that has to be checked independently of a foundation model, queried over time, edited, or reused across tasks.",
+      "url": "https://arxiv.org/abs/2612.41457v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41457v1",
+      "relevance_score": 0.744,
+      "processed_date": "2026-12-25",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. We conclude that explicit scene graphs remain worth maintaining for content that has to be checked independently of a foundation model, queried over time, edited, or reused across tasks.",
+      "key_concepts": [
+        "Foundation Model",
+        "Manipulation",
+        "Scene Graph",
+        "Annotation Standard",
+        "Answer Questions",
+        "Explicit Scene"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Foundation Model, Manipulation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.41410",
+      "raw_id": "http://arxiv.org/abs/2612.41410v1",
+      "title": "GeoPlan: Geometric Foundation Model as a Planner",
+      "authors": [
+        "Zanming Huang",
+        "Zixun Huang",
+        "Cho-Ying Wu",
+        "Jinsu Yoo",
+        "Hengyuan Zhang",
+        "Zheda Mai",
+        "Xinyu Huang",
+        "Wei-Lun Chao",
+        "Liu Ren"
+      ],
+      "published_date": "2026-12-24T18:44:36Z",
+      "updated_date": "2026-12-24T18:44:36Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-Ω into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-pose prediction capabilities, GeoPlan generates future trajectories without an additional planning head. Specifically, we introduce learnable prompts as placeholders for future image frames, enabling the GFM to predict the corresponding camera poses, which form a planned trajectory after scale recovery and coordinate transformation. Architectural compatibility with the original GFM further enables privileged self-distillation from its reconstructions of future frames, improving planning and enabling pre-training on unposed in-the-wild driving videos. Experiments on both open-loop and closed-loop benchmarks demonstrate competitive planning performance, strong label efficiency, and favorable scaling with video pre-training data across trajectory-label budgets.",
+      "url": "https://arxiv.org/abs/2612.41410v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41410v1",
+      "relevance_score": 0.744,
+      "processed_date": "2026-12-25",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates we propose geoplan, a simple approach that directly adapts the geometric foundation model (gfm) vggt-ω into an effective end-to-end planner. We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-Ω into an effective end-to-end planner. Specifically, we introduce learnable prompts as placeholders for future image frames, enabling the GFM to predict the corresponding camera poses, which form a planned trajectory after scale recovery and coordinate transformation. Experiments on both open-loop and closed-loop benchmarks demonstrate competitive planning performance, strong label efficiency, and favorable scaling with video pre-training data across trajectory-label budgets.",
+      "key_concepts": [
+        "Foundation Model",
+        "Adapts Geometric",
+        "Additional Planning",
+        "Architectural Compatibility",
+        "Camera Poses",
+        "Camera-pose Prediction"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-Ω into an effective end-to-end planner.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Foundation Model, Adapts Geometric.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.41405",
+      "raw_id": "http://arxiv.org/abs/2612.41405v1",
+      "title": "Discriminative Flow Matching: A Teacher-Guided Feature Regularize",
+      "authors": [
+        "Om Govind Jha",
+        "Manoj Bamniya",
+        "Ayon Borthakur"
+      ],
+      "published_date": "2026-12-24T18:42:00Z",
+      "updated_date": "2026-12-24T18:42:00Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "We investigate whether a teacher-guided latent vector field can serve as a feature-space regularizer for discriminative visual representation learning. We introduce Discriminative Flow Matching (DFM), pairing a strongly augmented student representation with a weakly augmented exponential-moving-average (EMA) teacher representation. A conditional vector field is trained along linear interpolations between the two representations, while a sample-dependent scalar gate scales the predicted residual and an endpoint constraint couples the refined representation to the teacher target. The EMA teacher is used only during training, and on standard CIFAR-100 classification the auxiliary modules can be discarded at inference with minimal accuracy change (our compression, retrieval, and CIFAR-100 pruning evaluations retain the one-step refined feature). Across evaluations on CIFAR-100, CUB-200, FGVC-Aircraft, and Stanford Cars and in ViT-Base scaling, DFM improves over the baseline on most benchmarks, lowers expected calibration error (ECE) on pretrained fine-grained benchmarks, and degrades more gently than Mixup-CutMix, label smoothing, and the baseline under zero-shot structured MLP-channel pruning on CUB-200, FGVC-Aircraft, and CIFAR-100. Furthermore, after recovery fine-tuning under quantization and structured pruning without re-indexing existing database embeddings, DFM achieves 55.67\\pm0.70\\% mean un-reindexed top-1 retrieval accuracy (67.00\\pm0.79\\% with 4-bit weights and 8-bit activations) across a 50/50 mixed database, preserving higher mean-centered cosine alignment (0.82) and lower cross-model bias (34.54\\pm0.80\\%) than standard regularizers. Finally, training DFM and Mixup-CutMix separately and averaging their predicted probabilities avoids the interference seen under joint training, outperforming both standalone models and joint training on all three tested benchmarks.",
+      "url": "https://arxiv.org/abs/2612.41405v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41405v1",
+      "relevance_score": 0.741,
+      "processed_date": "2026-12-25",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates we investigate whether a teacher-guided latent vector field can serve as a feature-space regularizer for discriminative visual representation learning. We introduce Discriminative Flow Matching (DFM), pairing a strongly augmented student representation with a weakly augmented exponential-moving-average (EMA) teacher representation. A conditional vector field is trained along linear interpolations between the two representations, while a sample-dependent scalar gate scales the predicted residual and an endpoint constraint couples the refined representation to the teacher target. Finally, training DFM and Mixup-CutMix separately and averaging their predicted probabilities avoids the interference seen under joint training, outperforming both standalone models and joint training on all three tested benchmarks.",
+      "key_concepts": [
+        "Representation Learning",
+        "Zero-shot",
+        "Quantization",
+        "Pruning",
+        "Augmented Exponential-moving-average",
+        "Augmented Student"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We introduce Discriminative Flow Matching (DFM), pairing a strongly augmented student representation with a weakly augmented exponential-moving-average (EMA) teacher representation.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Representation Learning, Zero-shot.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "A conditional vector field is trained along linear interpolations between the two representations, while a sample-dependent scalar gate scales the predicted residual and an endpoint constraint couples the refined representation to the teacher target."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.41432",
+      "raw_id": "http://arxiv.org/abs/2612.41432v1",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "authors": [
+        "Abdelrahman Elsayed",
+        "Ahmed Heakl",
+        "Abdelrahman Shaker",
+        "Fahad Khan",
+        "Salman Khan"
+      ],
+      "published_date": "2026-12-24T18:56:31Z",
+      "updated_date": "2026-12-24T18:56:31Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+      "url": "https://arxiv.org/abs/2612.41432v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41432v1",
+      "relevance_score": 0.737,
+      "processed_date": "2026-12-25",
+      "summary": "Addressing critical demands in Natural Language Processing, this research investigates large language models (llms) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP. Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%.",
+      "key_concepts": [
+        "Written Transformers",
+        "Algorithm Far",
+        "Algorithm Weights",
+        "Ask LLM",
+        "Available Https",
+        "Baselines Solves"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+        "approach": "Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Written Transformers, Algorithm Far.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.41344",
+      "raw_id": "http://arxiv.org/abs/2612.41344v1",
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "authors": [
+        "Tyler Morris",
+        "Carter Whitworth",
+        "Jennifer Martindale-Adams",
+        "Linda O. Nichols",
+        "Sharon Bowland",
+        "Yunhe Feng",
+        "Xiaopeng Zhao",
+        "Wenjun Zhou"
+      ],
+      "published_date": "2026-12-24T18:00:43Z",
+      "updated_date": "2026-12-24T18:00:43Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "abstract": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care. We introduce DemenCare, a caregiver-centric evaluation framework with pilot human evaluation for assessing LLM-generated educational support for informal dementia caregivers. DemenCare defines ten metrics across five categories: safety, actionability, empathy, clarity, and grounding. We conduct two human rating studies comparing peer-written and LLM-generated answers to informal caregiver questions. The results show that AI-generated responses generally receive higher ratings than sampled peer-written responses on most dimensions. Additionally, we find that grounding alone does not guarantee stronger empathy, redirection, or crisis-sensitive support. In particular, retrieval-augmented generation (RAG) answers score higher than baseline LLM answers on reading level and are otherwise rated similarly, with no gain in empathy or redirection. DemenCare provides a literature-informed candidate metric set, an operational scoring rubric, and pilot evidence about its use for developing and auditing AI systems for informal dementia caregiver support, without implying readiness for autonomous clinical deployment. The present evaluation covers 45 answers spanning 25 unique caregiver questions and should be read as hypothesis-generating rather than as a comprehensive benchmark.",
+      "url": "https://arxiv.org/abs/2612.41344v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41344v1",
+      "relevance_score": 0.72,
+      "processed_date": "2026-12-25",
+      "summary": "These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care. We introduce DemenCare, a caregiver-centric evaluation framework with pilot human evaluation for assessing LLM-generated educational support for informal dementia caregivers. The results show that AI-generated responses generally receive higher ratings than sampled peer-written responses on most dimensions. The present evaluation covers 45 answers spanning 25 unique caregiver questions and should be read as hypothesis-generating rather than as a comprehensive benchmark. Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality.",
+      "key_concepts": [
+        "Retrieval-augmented Generation",
+        "Large Language Model",
+        "Caregiver Support",
+        "Dementia Caregiver",
+        "Informal Dementia",
+        "Answers Informal Caregiver"
+      ],
+      "insights": {
+        "problem": "These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care.",
+        "approach": "We introduce DemenCare, a caregiver-centric evaluation framework with pilot human evaluation for assessing LLM-generated educational support for informal dementia caregivers.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Retrieval-augmented Generation, Large Language Model.",
+        "results": "The results show that AI-generated responses generally receive higher ratings than sampled peer-written responses on most dimensions.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
     }
   ]
 }

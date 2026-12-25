@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[24 December 2026 Report](reports/2026/12/24/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[25 December 2026 Report](reports/2026/12/25/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/24/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/25/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/24/infographic.png)](reports/2026/12/24/infographic.png)
+[![Daily Infographic](reports/2026/12/25/infographic.png)](reports/2026/12/25/infographic.png)
 
 ---
 
@@ -25,10 +25,10 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `7` |
+| **Artificial Intelligence (AI)** | `4` |
 | **Machine Learning (ML)** | `5` |
-| **Robotics** | `3` |
-| **IoT & Edge AI** | `1` |
+| **Robotics** | `4` |
+| **IoT & Edge AI** | `0` |
 
 ---
 
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **A harness for evaluating coding agents that build surrogate models** | `Artificial Intelligence` | `0.70` | [arXiv](https://arxiv.org/abs/2612.39727v1) |
-| 2 | **Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness** | `Artificial Intelligence` | `0.70` | [arXiv](https://arxiv.org/abs/2612.39594v1) |
-| 3 | **Less Precision, Less Forgetting: How Weight Precision Shapes Skill Reten...** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.39602v1) |
-| 4 | **Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs** | `Artificial Intelligence` | `0.70` | [arXiv](https://arxiv.org/abs/2612.39604v1) |
-| 5 | **SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models** | `Natural Language Processing` | `0.72` | [arXiv](https://arxiv.org/abs/2612.39601v1) |
+| 1 | **DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal D...** | `Natural Language Processing` | `0.72` | [arXiv](https://arxiv.org/abs/2612.41344v1) |
+| 2 | **Looped Weight-Space Programming: LLM-Written Transformers for Long Algor...** | `Natural Language Processing` | `0.74` | [arXiv](https://arxiv.org/abs/2612.41432v1) |
+| 3 | **Discriminative Flow Matching: A Teacher-Guided Feature Regularize** | `Machine Learning` | `0.74` | [arXiv](https://arxiv.org/abs/2612.41405v1) |
+| 4 | **GeoPlan: Geometric Foundation Model as a Planner** | `Machine Learning` | `0.74` | [arXiv](https://arxiv.org/abs/2612.41410v1) |
+| 5 | **Rethinking Scene Graphs in the Foundation Model Era: From Visual Relatio...** | `Machine Learning` | `0.74` | [arXiv](https://arxiv.org/abs/2612.41457v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `738`
-- **Total Operational Runs**: `86 days`
+- **Total Papers Analyzed**: `748`
+- **Total Operational Runs**: `87 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
