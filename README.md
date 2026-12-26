@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[25 December 2026 Report](reports/2026/12/25/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[26 December 2026 Report](reports/2026/12/26/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/25/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/26/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/25/infographic.png)](reports/2026/12/25/infographic.png)
+[![Daily Infographic](reports/2026/12/26/infographic.png)](reports/2026/12/26/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `4` |
+| **Artificial Intelligence (AI)** | `7` |
 | **Machine Learning (ML)** | `5` |
-| **Robotics** | `4` |
+| **Robotics** | `0` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal D...** | `Natural Language Processing` | `0.72` | [arXiv](https://arxiv.org/abs/2612.41344v1) |
-| 2 | **Looped Weight-Space Programming: LLM-Written Transformers for Long Algor...** | `Natural Language Processing` | `0.74` | [arXiv](https://arxiv.org/abs/2612.41432v1) |
-| 3 | **Discriminative Flow Matching: A Teacher-Guided Feature Regularize** | `Machine Learning` | `0.74` | [arXiv](https://arxiv.org/abs/2612.41405v1) |
-| 4 | **GeoPlan: Geometric Foundation Model as a Planner** | `Machine Learning` | `0.74` | [arXiv](https://arxiv.org/abs/2612.41410v1) |
-| 5 | **Rethinking Scene Graphs in the Foundation Model Era: From Visual Relatio...** | `Machine Learning` | `0.74` | [arXiv](https://arxiv.org/abs/2612.41457v1) |
+| 1 | **Ramulus: A Multi-Agent System for Sustained Research, from First Idea to...** | `Artificial Intelligence` | `0.62` | [arXiv](https://arxiv.org/abs/2612.41435v1) |
+| 2 | **Allo3DLM: Video-Free Motion Captioning in the Context of Environment** | `Computer Vision` | `0.63` | [arXiv](https://arxiv.org/abs/2612.41351v1) |
+| 3 | **Leveraging Generative Uncertainty Modeling for Distributionally Robust O...** | `Machine Learning` | `0.64` | [arXiv](https://arxiv.org/abs/2612.41298v1) |
+| 4 | **NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NP...** | `Machine Learning` | `0.64` | [arXiv](https://arxiv.org/abs/2612.41334v1) |
+| 5 | **Memory in the Last Place: Stored Records for Coding Agents with a Bounde...** | `Natural Language Processing` | `0.65` | [arXiv](https://arxiv.org/abs/2612.41406v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `748`
-- **Total Operational Runs**: `87 days`
+- **Total Papers Analyzed**: `758`
+- **Total Operational Runs**: `88 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
