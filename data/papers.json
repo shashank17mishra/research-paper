@@ -32737,5 +32737,436 @@
       "limitations": "Not specified in the available abstract."
     },
     "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.41439",
+    "raw_id": "http://arxiv.org/abs/2612.41439v1",
+    "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+    "authors": [
+      "Jonguk Cheon",
+      "Jeonghwa Heo",
+      "Seokjin Park",
+      "Yeonsoo Park",
+      "Gyeongrak Choe",
+      "H. Jin Kim",
+      "Youngseok Jang"
+    ],
+    "published_date": "2026-12-24T18:58:21Z",
+    "updated_date": "2026-12-24T18:58:21Z",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "abstract": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and event annotations explaining object changes. Five tasks evaluate both the construction of place histories and their use for mapping, prediction, and event inference. Experiments show that time supports prediction within familiar routines, while events become important when timestamp-event correspondence is disrupted. Under this condition, adding events to an LLM baseline using history and time raises receptacle accuracy on changed objects from 39.5% to 79.9%. These findings establish the importance of evaluating temporal regularities and activity context separately when developing seasoned robots.",
+    "url": "https://arxiv.org/abs/2612.41439v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41439v1",
+    "relevance_score": 0.597,
+    "processed_date": "2026-12-27",
+    "summary": "Addressing critical demands in Natural Language Processing, this research investigates robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. These findings establish the importance of evaluating temporal regularities and activity context separately when developing seasoned robots. Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and event annotations explaining object changes.",
+    "key_concepts": [
+      "Accuracy Changed",
+      "Activities Change",
+      "Activity Context",
+      "Adding Events",
+      "Annotations Explaining",
+      "Arrangements Studying"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+      "approach": "We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Accuracy Changed, Activities Change.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Natural Language Processing"
+  },
+  {
+    "arxiv_id": "2612.41443",
+    "raw_id": "http://arxiv.org/abs/2612.41443v1",
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "authors": [
+      "Guian Fang",
+      "Dongyue Lu",
+      "Shengju Qian",
+      "Hanlin Chen",
+      "Dixuan Lin",
+      "Junchao Huang",
+      "Lutao Jiang",
+      "Yuchao Gu",
+      "Xin Wang",
+      "Mike Zheng Shou"
+    ],
+    "published_date": "2026-12-24T18:59:08Z",
+    "updated_date": "2026-12-24T18:59:08Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control.",
+    "url": "https://arxiv.org/abs/2612.41443v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41443v1",
+    "relevance_score": 0.584,
+    "processed_date": "2026-12-27",
+    "summary": "Addressing critical demands in Machine Learning, this research investigates generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control. Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes.",
+    "key_concepts": [
+      "Adherence Strength",
+      "Appear Little",
+      "Asks Efficiency",
+      "Backbone Straight",
+      "Boxes Vae",
+      "Changed Colours"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+      "approach": "We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Adherence Strength, Appear Little.",
+      "results": "It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.41332",
+    "raw_id": "http://arxiv.org/abs/2612.41332v1",
+    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+    "authors": [
+      "Yuchi Wang",
+      "Xinyu Fang",
+      "Rongyao Fang",
+      "Tiancheng Gu",
+      "Weihao Yu",
+      "Xilin Wei",
+      "Yizhou Wang",
+      "Dayiheng Liu",
+      "Hongsheng Li",
+      "Shuai Bai"
+    ],
+    "published_date": "2026-12-24T17:55:10Z",
+    "updated_date": "2026-12-24T17:55:10Z",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "abstract": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements.",
+    "url": "https://arxiv.org/abs/2612.41332v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41332v1",
+    "relevance_score": 0.583,
+    "processed_date": "2026-12-27",
+    "summary": "However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements. Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts.",
+    "key_concepts": [
+      "Assembly Manufacturing",
+      "Assignment Pairs",
+      "Explicit Constraints",
+      "Native Cad",
+      "Struggle Maintain Coherence",
+      "Tool Use"
+    ],
+    "insights": {
+      "problem": "However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored.",
+      "approach": "We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Assembly Manufacturing, Assignment Pairs.",
+      "results": "Not specified in the available abstract.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.41292",
+    "raw_id": "http://arxiv.org/abs/2612.41292v1",
+    "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+    "authors": [
+      "Suyang Xi",
+      "Songtao Hu",
+      "Shansong Wang",
+      "Mojtaba Safari",
+      "Mingzhe Hu",
+      "Qiyi Xie",
+      "Chenxi Yang",
+      "Luke del Balzo",
+      "Zhaolin Chen",
+      "Xiaofeng Yang"
+    ],
+    "published_date": "2026-12-24T17:27:04Z",
+    "updated_date": "2026-12-24T17:27:04Z",
+    "categories": [
+      "cs.AI"
+    ],
+    "abstract": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own repair program, accepting each change only if it passes prespecified safety gates on held-out patients. Across 2,400 patients with acute abdominal conditions, ClinEvolve reduced treatment-guideline errors from 32.6% to 23.3%, with the proportion of patients given newly incorrect decisions (10.1%) close to the rerun variability of an unchanged agent (9.7%). Removing the safety gates and version archive yielded larger target gains but nearly doubled this proportion. After every evolved task program was deleted, the self-modified repairer still reduced treatment-guideline errors in a fresh agent by 10.5 percentage points, compared with 7.3 for the original repairer, and retained its advantage on a different model backbone. A repairer that improved itself using feedback from 64 patients also outperformed the original on diseases withheld from evolution. Lineage-guided search, which selects versions by their descendants' gains rather than their own scores, outperformed greedy search, and both repairers improved task success in an independent electronic health record environment. Clinical self-improvement should therefore be judged by what each edit breaks and whether the editing process itself improves, not by target-score gains alone.",
+    "url": "https://arxiv.org/abs/2612.41292v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41292v1",
+    "relevance_score": 0.583,
+    "processed_date": "2026-12-27",
+    "summary": "In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own repair program, accepting each change only if it passes prespecified safety gates on held-out patients. Clinical self-improvement should therefore be judged by what each edit breaks and whether the editing process itself improves, not by target-score gains alone. Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites.",
+    "key_concepts": [
+      "Agent Percentage",
+      "Agent Removing",
+      "Reduced Treatment-guideline",
+      "Safety Gates",
+      "Treatment-guideline Errors",
+      "Unchanged Agent"
+    ],
+    "insights": {
+      "problem": "In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated.",
+      "approach": "Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own repair program, accepting each change only if it passes prespecified safety gates on held-out patients.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Agent Percentage, Agent Removing.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.41284",
+    "raw_id": "http://arxiv.org/abs/2612.41284v1",
+    "title": "AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion",
+    "authors": [
+      "Junbo Niu",
+      "Zhongyue Shi",
+      "Pengyiang Liu",
+      "Yifei Xia",
+      "Jiepeng Zhou",
+      "Bohan Zeng",
+      "Jinhao Zhang",
+      "Penghao Zhao",
+      "Yuanbo Peng",
+      "Key Zhang",
+      "Wentao Zhang"
+    ],
+    "published_date": "2026-12-24T17:16:57Z",
+    "updated_date": "2026-12-24T17:16:57Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "abstract": "Sparse attention reduces diffusion latency in long-sequence generation, but existing methods often cannot achieve very high sparsity at practical video sequence lengths, while their computational cost still scales quadratically. Some approaches further reduce computation by restricting attention to local windows, but the resulting artificial boundaries introduce visible grid-like artifacts and substantially degrade generation quality under resolution extrapolation. In this paper, we present AXEL, a lightweight dual-branch attention mechanism that achieves near-linear computational cost while preserving the generation quality and resolution extrapolation capability of full softmax attention. Its WHT branch factorizes three-dimensional self-attention into sequential one-dimensional softmax attention along the width, height, and temporal axes for video-wide information propagation, while a parallel Centered Linear branch provides direct low-rank global interactions to compensate for the expressiveness constraints of axial factorization. Additionally, to overcome the quality limitations of few-step models obtained by directly applying DMD after SFT, we introduce Short-Rollout Distillation (SRD), which aligns student and teacher denoising predictions at states visited during short student rollouts. This low-cost intermediate stage provides a stronger initialization for DMD and improves final generation quality. Finally, AXEL achieves up to a 92\\times end-to-end denoising speedup over the 50-step dense-attention baseline while preserving generation quality and resolution extrapolation capability, and can denoise a Wan 2.1-14B-480p video in under 5 s on a single H800 GPU.",
+    "url": "https://arxiv.org/abs/2612.41284v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41284v1",
+    "relevance_score": 0.583,
+    "processed_date": "2026-12-27",
+    "summary": "Addressing critical demands in Machine Learning, this research investigates sparse attention reduces diffusion latency in long-sequence generation, but existing methods often cannot achieve very high sparsity at practical video sequence lengths, while their computational cost still scales quadratically. In this paper, we present AXEL, a lightweight dual-branch attention mechanism that achieves near-linear computational cost while preserving the generation quality and resolution extrapolation capability of full softmax attention. Finally, AXEL achieves up to a 92\\times end-to-end denoising speedup over the 50-step dense-attention baseline while preserving generation quality and resolution extrapolation capability, and can denoise a Wan 2.1-14B-480p video in under 5 s on a single H800 GPU.",
+    "key_concepts": [
+      "Attention Mechanism",
+      "Computational Cost",
+      "Extrapolation Capability",
+      "Generation Quality",
+      "Preserving Generation",
+      "Quality Resolution"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+      "approach": "In this paper, we present AXEL, a lightweight dual-branch attention mechanism that achieves near-linear computational cost while preserving the generation quality and resolution extrapolation capability of full softmax attention.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Attention Mechanism, Computational Cost.",
+      "results": "Not specified in the available abstract.",
+      "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Sparse attention reduces diffusion latency in long-sequence generation, but existing methods often cannot achieve very high sparsity at practical video sequence lengths, while their computational cost still scales quadratically."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.41454",
+    "raw_id": "http://arxiv.org/abs/2612.41454v1",
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "authors": [
+      "Ying Wu",
+      "Boxuan Dong",
+      "Heshuai Li",
+      "Xuanchen Liu",
+      "Yuanhao Guo",
+      "Junyi Hu",
+      "Weijia Wu",
+      "Zhenxiong Tan",
+      "Weihao Yu"
+    ],
+    "published_date": "2026-12-24T18:59:52Z",
+    "updated_date": "2026-12-24T18:59:52Z",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "abstract": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively. Across four real-world tasks, W-WAM completes 78% of standard trials versus 72% for Q-VLA, and 40% versus 26.67% with distractors. The gap also widens with more data: on RoboCasa, doubling the demonstrations while halving the epochs raises W-WAM success from 60.25% to 64.92%, while Q-VLA declines from 57.25% to 51.50%. The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six. Letting W-WAM's action expert also attend to future video tokens during both training and inference adds a further 0.50-4.67 points over standard W-WAM. Code repository: https://github.com/iPPLab/WAM-vs-VLA",
+    "url": "https://arxiv.org/abs/2612.41454v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41454v1",
+    "relevance_score": 0.578,
+    "processed_date": "2026-12-27",
+    "summary": "Addressing critical demands in Robotics, this research investigates comparisons between vision-language-action models (vlas) and world action models (wams) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Code repository: https://github.com/iPPLab/WAM-vs-VLA Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.",
+    "key_concepts": [
+      "Action Expert",
+      "Actions Directly Current",
+      "Adds Points",
+      "Advantage Comes",
+      "Overall Success",
+      "Pretrained Backbones"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+      "approach": "We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Action Expert, Actions Directly Current.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.41429",
+    "raw_id": "http://arxiv.org/abs/2612.41429v1",
+    "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+    "authors": [
+      "Wanqiong Deng",
+      "Zixiang Xu",
+      "Yue Zhao"
+    ],
+    "published_date": "2026-12-24T18:55:20Z",
+    "updated_date": "2026-12-24T18:55:20Z",
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing 19 open-weight models with their backbones. For six, we read an option's probability before and after one detail changes; for backbone preference, models judge blind pairs from their backbone and an unrelated model. Tests, requests, and judgments are available as DECIBEL. Overall, decision models favor the first open-ended answer, follow authority statements, and prefer their backbone's answers; on financial questions, an authority backing the wrong option lowers accuracy from 79% to 53%. Training shrinks every cue's effect, with open-ended answer order and authority keeping the largest share; the more a backbone prefers its own answers, the more its models do. Models from one backbone vary widely, so each needs its own audit, especially for answer order and authority, before its probabilities drive decisions.",
+    "url": "https://arxiv.org/abs/2612.41429v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41429v1",
+    "relevance_score": 0.577,
+    "processed_date": "2026-12-27",
+    "summary": "Addressing critical demands in Natural Language Processing, this research investigates recent decision models, or system one models, are llms trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Models from one backbone vary widely, so each needs its own audit, especially for answer order and authority, before its probabilities drive decisions. Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly.",
+    "key_concepts": [
+      "Act Probability",
+      "Answer Follow Authority",
+      "Answer Order",
+      "Answer Position",
+      "Answers Financial",
+      "Audit Especially"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+      "approach": "Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Act Probability, Answer Follow Authority.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Natural Language Processing"
+  },
+  {
+    "arxiv_id": "2612.41338",
+    "raw_id": "http://arxiv.org/abs/2612.41338v1",
+    "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+    "authors": [
+      "Mingzhi Zhang",
+      "Weijian Luo",
+      "Tianyang Hu",
+      "Jun S. Liu"
+    ],
+    "published_date": "2026-12-24T17:59:09Z",
+    "updated_date": "2026-12-24T17:59:09Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens when the model underestimates their dependence. We introduce CDLM-Solver, a training-free sampler that produces significantly better text from the same pretrained models with far fewer function evaluations (NFEs). By extrapolating changes in the model's predictions, CDLM-Solver strengthens feedback between positions. In a simple two-token model, we show how this feedback exploits learned dependencies. When the model is still undecided, feedback can strengthen a preference for a compatible pair while weakening one for a mismatched pair. By measuring how strongly positions influence one another, we identify a narrow range of noise levels in which to concentrate network evaluations for few-step generation. On LangFlow-OpenWebText, CDLM-Solver generates 1024-token passages in just 16 NFEs, running 45 times faster than 1024-step native sampling while more than halving generative perplexity at higher within-sample entropy. Blind LLM evaluations also favor CDLM-Solver over native sampling on both OpenWebText and LM1B. CDLM-Solver further transfers to FLM and two additional in-house CDLMs.",
+    "url": "https://arxiv.org/abs/2612.41338v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41338v1",
+    "relevance_score": 0.576,
+    "processed_date": "2026-12-27",
+    "summary": "However, even accurate integration can produce incompatible combinations of individually plausible tokens when the model underestimates their dependence. We introduce CDLM-Solver, a training-free sampler that produces significantly better text from the same pretrained models with far fewer function evaluations (NFEs). CDLM-Solver further transfers to FLM and two additional in-house CDLMs. Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. By extrapolating changes in the model's predictions, CDLM-Solver strengthens feedback between positions. In a simple two-token model, we show how this feedback exploits learned dependencies.",
+    "key_concepts": [
+      "Accurate Integration",
+      "Additional In-house",
+      "Better Text",
+      "Blind LLM",
+      "Cdlm-solver Generates",
+      "Cdlm-solver Native"
+    ],
+    "insights": {
+      "problem": "However, even accurate integration can produce incompatible combinations of individually plausible tokens when the model underestimates their dependence.",
+      "approach": "We introduce CDLM-Solver, a training-free sampler that produces significantly better text from the same pretrained models with far fewer function evaluations (NFEs).",
+      "key_innovation": "Formulates an integrated mechanism leveraging Accurate Integration, Additional In-house.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Natural Language Processing"
+  },
+  {
+    "arxiv_id": "2612.41317",
+    "raw_id": "http://arxiv.org/abs/2612.41317v1",
+    "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+    "authors": [
+      "Muralidhar Kurni",
+      "Ramesh Krishnamaneni"
+    ],
+    "published_date": "2026-12-24T17:45:44Z",
+    "updated_date": "2026-12-24T17:45:44Z",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation. For independent policy modules with tree-shaped task interactions, adaptive channel-factored inference (ACFI) computes exact messages while retaining feasible signature correlations. We establish exactness, structural complexity and certificate language boundaries. In nine synthetic configurations (108 timed runs), four exact solvers agree on root exact budget tables within each configuration. In one dense binary case semantic ACFI takes 50.25 ms versus 477.39 ms for explicit direct interface quotient (9.50-fold), but a matched factored kernel takes 30.84 ms. In a separate scripted-tool-proposal simulation (720 proposals across three episodes), budgeted leases certify 92 ALLOW and 183 DENY decisions with zero false authorizations under enforced commitments. Stale-cache authorization returns 136 false allows under paired attempted updates; blanket fail-closed admits none. The deny weighted episode yields no certified allows, exposing the difference between certification and continuation. Leases block 13 of 78 attempted policy updates. These results characterize a conditional authorization gate, not endto-end agent safety: no LLM, production agent, real tool execution or physical device is evaluated",
+    "url": "https://arxiv.org/abs/2612.41317v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41317v1",
+    "relevance_score": 0.576,
+    "processed_date": "2026-12-27",
+    "summary": "Addressing critical demands in Natural Language Processing, this research investigates an ai agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation. These results characterize a conditional authorization gate, not endto-end agent safety: no LLM, production agent, real tool execution or physical device is evaluated An AI agent may plan offline without current authority to invoke tools. For independent policy modules with tree-shaped task interactions, adaptive channel-factored inference (ACFI) computes exact messages while retaining feasible signature correlations.",
+    "key_concepts": [
+      "Agent Plan",
+      "Agent Real",
+      "Agent Safety",
+      "Allow Deny",
+      "Deny Decisions",
+      "Updates Blanket"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+      "approach": "We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts.",
+      "key_innovation": "Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Natural Language Processing"
+  },
+  {
+    "arxiv_id": "2612.41316",
+    "raw_id": "http://arxiv.org/abs/2612.41316v1",
+    "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+    "authors": [
+      "Hossein Sholehrasa",
+      "Xuan Xu",
+      "Shahzad Raza",
+      "Doina Caragea",
+      "Muhammad Talha Shaukat",
+      "Faiz Anwer",
+      "Majid Jaberi-Douraki"
+    ],
+    "published_date": "2026-12-24T17:42:26Z",
+    "updated_date": "2026-12-24T17:42:26Z",
+    "categories": [
+      "q-bio.QM",
+      "cs.AI"
+    ],
+    "abstract": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Stage 1 detects candidate associations using the reporting odds ratio (ROR), proportional reporting ratio (PRR), and empirical Bayes geometric mean (EBGM). Stage 2 evaluates six dimensions: temporal reporting, therapeutic-class consistency, disease context, comedications, patient severity, and FDA labeling. Stage 3 uses two coordinated large language model agents to integrate these findings and assess evidence from PubMed and ClinicalTrials.gov, with deterministic validation and targeted self-correction. Across myeloma, leukemia, and lymphoma, the framework investigated 5,223 candidate signals; 5,220 (99.9%) completed investigation and passed automated validation. External evidence supported 41.3-43.5% of core drug-event associations, and 42.4-46.2% of signals had at least one supported contextual component. External support was negligibly correlated with disproportionality strength. Cross-model comparison showed greater consistency in core association assessments than in individual evidence components. These results demonstrate the feasibility of scalable, reproducible, evidence-grounded agentic investigation that complements statistical signal detection. Code: https://github.com/hosseinsholehrasa/FAERS-Agentic-Investigation",
+    "url": "https://arxiv.org/abs/2612.41316v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41316v1",
+    "relevance_score": 0.569,
+    "processed_date": "2026-12-27",
+    "summary": "Addressing critical demands in Artificial Intelligence, this research investigates the fda adverse event reporting system (faers) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Code: https://github.com/hosseinsholehrasa/FAERS-Agentic-Investigation The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. Stage 1 detects candidate associations using the reporting odds ratio (ROR), proportional reporting ratio (PRR), and empirical Bayes geometric mean (EBGM).",
+    "key_concepts": [
+      "Large Language Model",
+      "Agentic Investigation",
+      "Assess Evidence",
+      "Assessments Individual",
+      "Association Assessments",
+      "Drug-event Associations"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+      "approach": "We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Agentic Investigation.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
   }
 ]
