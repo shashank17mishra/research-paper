@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[27 December 2026 Report](reports/2026/12/27/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[28 December 2026 Report](reports/2026/12/28/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/27/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/28/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/27/infographic.png)](reports/2026/12/27/infographic.png)
+[![Daily Infographic](reports/2026/12/28/infographic.png)](reports/2026/12/28/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `6` |
-| **Machine Learning (ML)** | `4` |
-| **Robotics** | `2` |
+| **Artificial Intelligence (AI)** | `8` |
+| **Machine Learning (ML)** | `2` |
+| **Robotics** | `0` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigila...** | `Artificial Intelligence` | `0.57` | [arXiv](https://arxiv.org/abs/2612.41316v1) |
-| 2 | **When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abste...** | `Natural Language Processing` | `0.58` | [arXiv](https://arxiv.org/abs/2612.41317v1) |
-| 3 | **CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thous...** | `Natural Language Processing` | `0.58` | [arXiv](https://arxiv.org/abs/2612.41338v1) |
-| 4 | **Auditing LLM-as-a-Judge Biases in Decision Models** | `Natural Language Processing` | `0.58` | [arXiv](https://arxiv.org/abs/2612.41429v1) |
-| 5 | **WAM Beats VLA on Most Tasks in a Controlled Comparison** | `Robotics` | `0.58` | [arXiv](https://arxiv.org/abs/2612.41454v1) |
+| 1 | **RSIBench: Can AI Agents Improve Their Own Harnesses?** | `Artificial Intelligence` | `0.48` | [arXiv](https://arxiv.org/abs/2612.41450v1) |
+| 2 | **WorldShop: Training-Free Scene Editing for Interactive World Models** | `Artificial Intelligence` | `0.48` | [arXiv](https://arxiv.org/abs/2612.41455v1) |
+| 3 | **Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable L...** | `Natural Language Processing` | `0.49` | [arXiv](https://arxiv.org/abs/2612.41397v1) |
+| 4 | **PHYSCAST: Accurate and Efficient Neural Simulation for Rigid Bodies** | `Artificial Intelligence` | `0.51` | [arXiv](https://arxiv.org/abs/2612.41311v1) |
+| 5 | **Learning to Trade Efficiently with Financial World Models** | `Artificial Intelligence` | `0.51` | [arXiv](https://arxiv.org/abs/2612.41421v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `768`
-- **Total Operational Runs**: `89 days`
+- **Total Papers Analyzed**: `778`
+- **Total Operational Runs**: `90 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
