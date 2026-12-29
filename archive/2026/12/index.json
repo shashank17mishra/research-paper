@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "total_papers": 250,
+  "total_papers": 260,
   "papers": [
     {
       "arxiv_id": "2612.02385",
@@ -11168,6 +11168,465 @@
         "limitations": "Not specified in the available abstract."
       },
       "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.44628",
+      "raw_id": "http://arxiv.org/abs/2612.44628v1",
+      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "authors": [
+        "Jianlei Chang",
+        "Weiyu Guo",
+        "Xiangyu Xu"
+      ],
+      "published_date": "2026-12-28T10:45:10Z",
+      "updated_date": "2026-12-28T10:45:10Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training. Specifically, we dynamically allocate rollout budgets toward layouts that are likely to yield informative learning signals. To address the exploration cold-start problem on challenging tasks, we employ corrective on-policy distillation, in which a teacher provides corrections at intermediate states of unsuccessful student-generated trajectories to bootstrap autonomous exploration. We further incorporate group-consistent visual augmentation to improve generalization. Compared with Fast-RUA under the same model initialization and number of RL updates, GoodRUA increases the proportion of informative rollout groups from 17.9% to 51.0%, achieving a 3.37\\times speedup in rollout collection and a 2.42\\times speedup in overall online training. Meanwhile, GoodRUA achieves success rates of 98.50%, 88.12%, and 86.79% on LIBERO, LIBERO-PRO, and LIBERO-Plus, outperforming Fast-RUA by 6.50, 3.75, and 2.86 percentage points, respectively, while reaching 92% on LIBERO 5.0\\times faster. We hope that GoodRUA and our empirical findings will provide a strong foundation for future research on robot-use agents.",
+      "url": "https://arxiv.org/abs/2612.44628v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44628v1",
+      "relevance_score": 0.837,
+      "processed_date": "2026-12-29",
+      "summary": "To address the exploration cold-start problem on challenging tasks, we employ corrective on-policy distillation, in which a teacher provides corrections at intermediate states of unsuccessful student-generated trajectories to bootstrap autonomous exploration. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. We hope that GoodRUA and our empirical findings will provide a strong foundation for future research on robot-use agents.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Manipulation",
+        "Rollout Groups",
+        "States Unsuccessful Student-generated",
+        "Strategies Address",
+        "Student-generated Trajectories Bootstrap"
+      ],
+      "insights": {
+        "problem": "To address the exploration cold-start problem on challenging tasks, we employ corrective on-policy distillation, in which a teacher provides corrections at intermediate states of unsuccessful student-generated trajectories to bootstrap autonomous exploration.",
+        "approach": "In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Manipulation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.44685",
+      "raw_id": "http://arxiv.org/abs/2612.44685v1",
+      "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+      "authors": [
+        "Jiarun Liu",
+        "Yutang Ge",
+        "Xueqing Chen",
+        "Changhao Nai",
+        "Boxiao Wang",
+        "Zhaoran Feng",
+        "Yaning Cui",
+        "Hanzheng Li",
+        "Peng Jin",
+        "Fanjie Xu",
+        "Xiaohong Ji",
+        "Tianci Yangfeng",
+        "Junjie Wang",
+        "Yongqi Jin",
+        "Zheng Zhang",
+        "Hongshuai Wang",
+        "Muhao Ge",
+        "Dongxu Cui",
+        "Qi Wen",
+        "Zexu Xiao",
+        "Kun Liu",
+        "Jiankun Wang",
+        "Jinbo Hu",
+        "Wenbo Shen",
+        "Baoshuo Jia",
+        "Ye Li",
+        "Ruoxue Liao",
+        "Linfeng Zhang",
+        "Weinan E",
+        "Guojiang Zhao",
+        "Zhifeng Gao"
+      ],
+      "published_date": "2026-12-28T11:33:29Z",
+      "updated_date": "2026-12-28T11:33:29Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "abstract": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identifications and gives a bonus for recovering the answer when every call to System 1 ranks another molecule first. From 400613 molecular records we construct 23808 bilingual question pairs, grouped by available evidence to define a curriculum for mixed RL. Alignment RL then teaches the agent to request missing evidence and explain its ranking. We also study world modeling and on-policy distillation. ShiftMind-176B combines a looped Transformer with recursive self-improvement at inference time. Built on Flash Next with 6B active backbone parameters per token, it leads both benchmarks with Top-1 accuracies of 91.41% on Spectune-524 and 90.20% on FairNMR-500 with formula (90.82% overall). On Spectune-524, its Top-1 accuracy exceeds the specialist's top-20 coverage by 4.01 percentage points. These results suggest that agents can help chemists recover overlooked structures, raising the question of whether similar gains are possible beyond NMR.",
+      "url": "https://arxiv.org/abs/2612.44685v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44685v1",
+      "relevance_score": 0.804,
+      "processed_date": "2026-12-29",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates a decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, llm agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. These results suggest that agents can help chemists recover overlooked structures, raising the question of whether similar gains are possible beyond NMR.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Accuracies Spectune-",
+        "Accuracy Exceeds",
+        "Acquired Pretraining",
+        "Active Backbone",
+        "Agent Infers"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Accuracies Spectune-.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.44558",
+      "raw_id": "http://arxiv.org/abs/2612.44558v1",
+      "title": "ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation",
+      "authors": [
+        "Honggang Jiang",
+        "Wen Tian",
+        "Zhihao Xu",
+        "Wenzhuo Xue",
+        "Hongru Hua",
+        "Yanjian Zou",
+        "Donghai Shi"
+      ],
+      "published_date": "2026-12-28T09:46:29Z",
+      "updated_date": "2026-12-28T09:46:29Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "Agents in which a large language model (LLM) writes Python against a robot API are the strongest pure-API entries on the RoboDojo bimanual manipulation benchmark. Much of their reported progress, however, came from task-specific notes, per-task programs and knowledge of the scoring code. The benchmark's Agent Track Rules of November 2026 no longer allow these: the only task-dependent input is the official task description, and nothing may be tuned from rollouts on the benchmark's layouts. We present ActBridge Agent, a task-agnostic code-as-action agent built to these rules. The model sees the same text on every task except that description. It acts through a small API of perception (open-vocabulary segmentation with SAM 3, back-projection and triangulation from calibrated cameras) and IK-checked motion, while a step bridge lets it think without spending simulation steps. In the benchmark committee's own evaluation (50 episodes per task on 34 tasks) it scores 43.48 with gpt-6.2-sol, third among the conforming entries on the board of 16 December 2026; our self-test of the same code on another seed gave 40.97. We also measure what conformance cost, in two steps. An earlier version with notes and programs on 12 tasks scored 62.2 in self-evaluation. A version without them scored 63.29, but the committee's review found that it read the episode's step limit and had been tuned from layout rollouts. Removing both, and re-measuring the motion constants in a scene of our own, lowered the same-seed score by 22.3 points, with losses on 19 of 34 tasks. We report the skills we withdrew, the changes that measured negative, and how episodes fail. Since run-to-run variance is large (a standard deviation of 22.9 points per task-seed unit at two episodes), development before the review relied on concurrent paired runs. We describe that protocol and release our development and evaluation logs.",
+      "url": "https://arxiv.org/abs/2612.44558v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44558v1",
+      "relevance_score": 0.797,
+      "processed_date": "2026-12-29",
+      "summary": "Much of their reported progress, however, came from task-specific notes, per-task programs and knowledge of the scoring code. We present ActBridge Agent, a task-agnostic code-as-action agent built to these rules. The benchmark's Agent Track Rules of November 2026 no longer allow these: the only task-dependent input is the official task description, and nothing may be tuned from rollouts on the benchmark's layouts. We describe that protocol and release our development and evaluation logs. Agents in which a large language model (LLM) writes Python against a robot API are the strongest pure-API entries on the RoboDojo bimanual manipulation benchmark. The model sees the same text on every task except that description.",
+      "key_concepts": [
+        "Large Language Model",
+        "Manipulation",
+        "Task-agnostic Code-as-action",
+        "Task-seed Unit",
+        "Task-specific Notes",
+        "Think Spending"
+      ],
+      "insights": {
+        "problem": "Much of their reported progress, however, came from task-specific notes, per-task programs and knowledge of the scoring code.",
+        "approach": "We present ActBridge Agent, a task-agnostic code-as-action agent built to these rules.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Manipulation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.44518",
+      "raw_id": "http://arxiv.org/abs/2612.44518v1",
+      "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+      "authors": [
+        "Jiaxin Bai",
+        "Jiaxuan Xiong",
+        "Weizhi Fei",
+        "Hao Shi",
+        "Hongjun Xu",
+        "Yufei Li",
+        "Yisen Gao",
+        "Haoyu Huang",
+        "Zhongwei Xie",
+        "Hong Ting Tsang",
+        "Boyi Zhang",
+        "Qiao Xiao",
+        "Yue Guo",
+        "Zixuan Yuan",
+        "Yangqiu Song"
+      ],
+      "published_date": "2026-12-28T09:04:06Z",
+      "updated_date": "2026-12-28T09:04:06Z",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does not mean better planning. We propose CodeWM-RL, which trains each part of the program with the signal that can teach it: a replay reward that weighs rare interactions equally, the fine-tuned model without RL for rewards, and selection by usefulness to the planner. With Qwen3.5-4B, CodeWM-RL raises held-out test success over fine-tuning from 36.3% to 44.2% and success across all 33 environments from 31.8% to 47.7%, more than doubling test-time search at equal budget. The gains carry over to Llama-3.1-8B and compound with reasoning on Qwen3.5-9B, which reaches 64.0% on the test set, matching or exceeding zero-shot DeepSeek-V3 671B, and 88.5% on nine unseen tasks.",
+      "url": "https://arxiv.org/abs/2612.44518v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44518v1",
+      "relevance_score": 0.782,
+      "processed_date": "2026-12-29",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates an executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We propose CodeWM-RL, which trains each part of the program with the signal that can teach it: a replay reward that weighs rare interactions equally, the fine-tuned model without RL for rewards, and selection by usefulness to the planner. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. The gains carry over to Llama-3.1-8B and compound with reasoning on Qwen3.5-9B, which reaches 64.0% on the test set, matching or exceeding zero-shot DeepSeek-V3 671B, and 88.5% on nine unseen tasks.",
+      "key_concepts": [
+        "World Model",
+        "Reinforcement Learning",
+        "Zero-shot",
+        "Accurate Transition",
+        "Act Train",
+        "Actions Planner"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We propose CodeWM-RL, which trains each part of the program with the signal that can teach it: a replay reward that weighs rare interactions equally, the fine-tuned model without RL for rewards, and selection by usefulness to the planner.",
+        "key_innovation": "Formulates an integrated mechanism leveraging World Model, Reinforcement Learning.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.44674",
+      "raw_id": "http://arxiv.org/abs/2612.44674v1",
+      "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
+      "authors": [
+        "Georgios Syllas",
+        "Kosmas Kritsis",
+        "Georgios Paraskevopoulos",
+        "Vassilis Katsouros"
+      ],
+      "published_date": "2026-12-28T11:27:08Z",
+      "updated_date": "2026-12-28T11:27:08Z",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching. We evaluate eight open-weight systems from four model families (VITS, Chatterbox, Parler-TTS, and MMS-TTS), spanning from-scratch training, Greek fine-tuning, and zero-shot use, under three text-normalization conditions (raw, deterministic rules, and a self-hosted Greek large language model). The benchmark comprises 5,040 clips; a held-out validation set pairs training-excluded natural recordings from two training speakers with matched syntheses. The framework combines normalization-aware word/character error rates, an offline stack (WhisperX, UTMOS, ECAPA speaker similarity), an LLM audio judge, and a 30-listener human study assessing how each metric aligns with listener mean opinion scores. Text normalization substantially reduces word error rate, with deterministic rules capturing most of the gain. Code-switching is hardest, and the phenomena fall into a needs-nothing, needs-rules, or needs-context taxonomy. We release the benchmark, evaluation code, prompts, and per-clip outputs to support similar evaluations in other under-served languages.",
+      "url": "https://arxiv.org/abs/2612.44674v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44674v1",
+      "relevance_score": 0.756,
+      "processed_date": "2026-12-29",
+      "summary": "We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching. We evaluate eight open-weight systems from four model families (VITS, Chatterbox, Parler-TTS, and MMS-TTS), spanning from-scratch training, Greek fine-tuning, and zero-shot use, under three text-normalization conditions (raw, deterministic rules, and a self-hosted Greek large language model). We release the benchmark, evaluation code, prompts, and per-clip outputs to support similar evaluations in other under-served languages.",
+      "key_concepts": [
+        "Zero-shot",
+        "Large Language Model",
+        "Abbreviations Punctuation",
+        "Acronym Reading-style",
+        "Aligns Listener",
+        "Ambiguity Abbreviations"
+      ],
+      "insights": {
+        "problem": "We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching.",
+        "approach": "We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Large Language Model.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.44590",
+      "raw_id": "http://arxiv.org/abs/2612.44590v1",
+      "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+      "authors": [
+        "Viet Anh Nguyen",
+        "Tue Minh Truong",
+        "Gia Nam Vu",
+        "Thi Ha Nguyen",
+        "Vu Tuan Dat Pham"
+      ],
+      "published_date": "2026-12-28T10:09:54Z",
+      "updated_date": "2026-12-28T10:09:54Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Large language model (LLM) agents increasingly rely on agentic workflows to coordinate reasoning, tool use, and multi-step execution. Automatically improving these workflows remains challenging: aggregate task scores provide limited guidance about what should be changed, quality improvements may incur substantial inference cost, and stochastic execution can make small observed gains unreliable. We introduce Agentic Flow Optimization via Reflective Tree Search (AFORTS), a framework for evidence-guided workflow refinement with Pareto-guided tree search. AFORTS uses failed development examples, block-level execution traces, and search history to determine whether a candidate should be refined structurally or at the instruction level. During search, bounded Pareto summaries preserve diverse quality-cost alternatives, while resampled preferences guide exploration toward different operating points. A confidence-aware final archive further reduces the influence of uncertain improvements. Across six benchmarks spanning mathematical reasoning, code generation, and reading comprehension, AFORTS achieves the best performance on five of the six benchmarks and the highest average score of 85.19. On MBPP, AFORTS reaches 82.70% pass@1, improving over the strongest automated baseline by 2.35 points while using 15.6% fewer inference tokens and 55.7% lower inference cost.",
+      "url": "https://arxiv.org/abs/2612.44590v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44590v1",
+      "relevance_score": 0.755,
+      "processed_date": "2026-12-29",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates large language model (llm) agents increasingly rely on agentic workflows to coordinate reasoning, tool use, and multi-step execution. We introduce Agentic Flow Optimization via Reflective Tree Search (AFORTS), a framework for evidence-guided workflow refinement with Pareto-guided tree search. On MBPP, AFORTS reaches 82.70% pass@1, improving over the strongest automated baseline by 2.35 points while using 15.6% fewer inference tokens and 55.7% lower inference cost. Large language model (LLM) agents increasingly rely on agentic workflows to coordinate reasoning, tool use, and multi-step execution. Automatically improving these workflows remains challenging: aggregate task scores provide limited guidance about what should be changed, quality improvements may incur substantial inference cost, and stochastic execution can make small observed gains unreliable.",
+      "key_concepts": [
+        "Large Language Model",
+        "Tree Search",
+        "Achieves Best",
+        "Aforts Achieves",
+        "Aforts Reaches",
+        "Aforts Uses"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "We introduce Agentic Flow Optimization via Reflective Tree Search (AFORTS), a framework for evidence-guided workflow refinement with Pareto-guided tree search.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Tree Search.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.44533",
+      "raw_id": "http://arxiv.org/abs/2612.44533v1",
+      "title": "Autonomous Guiding of Crane-Suspended Loads Using a General-Purpose Mobile Robot during Transport and Placement",
+      "authors": [
+        "Seongju Jang",
+        "Jinsik Park",
+        "SangHyun Lee"
+      ],
+      "published_date": "2026-12-28T09:17:23Z",
+      "updated_date": "2026-12-28T09:17:23Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Although crane automation has been widely studied, load guiding, which is essential for collision-free transportation and accurate placement of suspended loads, still largely relies on manual labor. This increases safety risks and ties up workers in crane operations, limiting productivity gains from automation. To address these challenges, we propose a planning and control framework for autonomous load guiding using a general-purpose mobile robot. It covers the entire load guiding process, including path planning, guiding during transportation, and final placement. We tested the framework in Isaac Sim and a physical robot setup using a quadruped robot and a robotic arm emulating a crane, conducting 24 trials in each. Testing with the physical robot setup demonstrated accurate load guiding, achieving yaw errors of 2.08° during movement and 1.10° at final placement. We contribute to crane automation by demonstrating how a general-purpose mobile robot can automate load guiding, a task typically performed manually.",
+      "url": "https://arxiv.org/abs/2612.44533v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44533v1",
+      "relevance_score": 0.752,
+      "processed_date": "2026-12-29",
+      "summary": "Although crane automation has been widely studied, load guiding, which is essential for collision-free transportation and accurate placement of suspended loads, still largely relies on manual labor. To address these challenges, we propose a planning and control framework for autonomous load guiding using a general-purpose mobile robot. We contribute to crane automation by demonstrating how a general-purpose mobile robot can automate load guiding, a task typically performed manually. This increases safety risks and ties up workers in crane operations, limiting productivity gains from automation. It covers the entire load guiding process, including path planning, guiding during transportation, and final placement.",
+      "key_concepts": [
+        "General-purpose Mobile",
+        "Mobile Robot",
+        "Accurate Load",
+        "Accurate Placement",
+        "Arm Emulating",
+        "Automate Load"
+      ],
+      "insights": {
+        "problem": "Although crane automation has been widely studied, load guiding, which is essential for collision-free transportation and accurate placement of suspended loads, still largely relies on manual labor.",
+        "approach": "To address these challenges, we propose a planning and control framework for autonomous load guiding using a general-purpose mobile robot.",
+        "key_innovation": "Formulates an integrated mechanism leveraging General-purpose Mobile, Mobile Robot.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.44639",
+      "raw_id": "http://arxiv.org/abs/2612.44639v1",
+      "title": "WaterCraft: Proprioceptive Fluid-Field Inference Enables Autonomous Marine Navigation",
+      "authors": [
+        "Runwei Guan",
+        "Di Tian",
+        "Xiaoyu Sun",
+        "Shaofeng Liang",
+        "Xiaolou Sun",
+        "Francis Liang",
+        "Yixuan Pan",
+        "Hongqing Lu",
+        "Zixu Han",
+        "Hongyi Li",
+        "Fengyu Luo",
+        "Xiaobin Li",
+        "Zhongliang Guo",
+        "Dongming Wu",
+        "Daizong Liu",
+        "Shanliang Yao",
+        "Xiaohui Zhu",
+        "Ryan Wen Liu",
+        "Liye Zhang",
+        "Chun Pong Lau",
+        "Henghui Ding",
+        "Xiangyu Yue",
+        "Hui Xiong"
+      ],
+      "published_date": "2026-12-28T10:54:33Z",
+      "updated_date": "2026-12-28T10:54:33Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Autonomous surface vessels support environmental monitoring and maritime operations, yet reliable autonomy at the air-water interface remains elusive. Whereas terrestrial and vision-language policies assume a rigid no-slip ground, underactuated vessels drift across unseen currents, wind and waves amid glare, darkness and fog, leaving real-time control without flow sensors unresolved. Here we show that a vessel can infer effective currents and residual wind-wave wrenches directly from thrust-to-motion residuals for autonomous marine navigation. WaterCraft integrates degradation-aware perception, timescale-separated physical memory and proprioceptive fluid inference to decouple calm-water intent from drift compensation under closed-loop reinforcement learning. We introduce USVDrive, a dual-domain benchmark of 17,181 simulated and real-world trajectories, on which WaterCraft outperforms real-time driving, vision-language, latent-action and modular baselines across all task regimes. On real-waterway recordings lacking flow or depth sensors, including multi-vessel encounters, WaterCraft transfers zero-shot, whereas ablating fluid inference raises trajectory error by 147%. Frontier cloud models generalize visually yet fail stabilization owing to uncalibrated propulsion and multi-second latencies, whereas WaterCraft learns emergent up-current crabbing in storm cross-flows and runs in 12 to 16 ms on an embedded Jetson AGX Orin 64GB module. These findings show that autonomy in deformable media requires coupling perception and control to fluid physics rather than scaling rigid-ground models alone.",
+      "url": "https://arxiv.org/abs/2612.44639v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44639v1",
+      "relevance_score": 0.733,
+      "processed_date": "2026-12-29",
+      "summary": "Addressing critical demands in Robotics, this research investigates autonomous surface vessels support environmental monitoring and maritime operations, yet reliable autonomy at the air-water interface remains elusive. We introduce USVDrive, a dual-domain benchmark of 17,181 simulated and real-world trajectories, on which WaterCraft outperforms real-time driving, vision-language, latent-action and modular baselines across all task regimes. We introduce USVDrive, a dual-domain benchmark of 17,181 simulated and real-world trajectories, on which WaterCraft outperforms real-time driving, vision-language, latent-action and modular baselines across all task regimes. These findings show that autonomy in deformable media requires coupling perception and control to fluid physics rather than scaling rigid-ground models alone.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Zero-shot",
+        "Fluid Inference",
+        "Trajectories Watercraft",
+        "Trajectory Error",
+        "Uncalibrated Propulsion"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "We introduce USVDrive, a dual-domain benchmark of 17,181 simulated and real-world trajectories, on which WaterCraft outperforms real-time driving, vision-language, latent-action and modular baselines across all task regimes.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Zero-shot.",
+        "results": "We introduce USVDrive, a dual-domain benchmark of 17,181 simulated and real-world trajectories, on which WaterCraft outperforms real-time driving, vision-language, latent-action and modular baselines across all task regimes.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Whereas terrestrial and vision-language policies assume a rigid no-slip ground, underactuated vessels drift across unseen currents, wind and waves amid glare, darkness and fog, leaving real-time control without flow sensors unresolved."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.44586",
+      "raw_id": "http://arxiv.org/abs/2612.44586v1",
+      "title": "QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution",
+      "authors": [
+        "Haiyang Xiao",
+        "Weiqing Li",
+        "Guohua Liu",
+        "Yuewei Zhang"
+      ],
+      "published_date": "2026-12-28T10:07:07Z",
+      "updated_date": "2026-12-28T10:07:07Z",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "Post-training quantization (PTQ) is crucial for efficient LLM deployment but often suffers from activation outliers, leading to significant accuracy degradation. Traditional calibration methods rely on static datasets, which may fail to capture the model's most quantization-sensitive features. In this work, we propose Quantization-guided Relative Prompt Evolution (QRPE), a training-free framework that synthesizes calibration data by optimizing prompts based on quantization feedback. Instead of relying on ground-truth labels, QRPE leverages a relative comparison mechanism: it generates a group of candidate outputs, evaluates their quantization robustness by using quantization loss as a reward signal, and evolves the generation prompt through natural language feedback to favor \"quantization-friendly\" patterns. Experiments across four model families demonstrate the effectiveness of QRPE. On Qwen3-8B, QRPE improves average accuracy by 1.19 points over GPTQ and 0.62 points over FAQ under INT4 quantization across five commonsense reasoning and scientific knowledge benchmarks. We further show that QRPE generalizes across quantizers with different internal objectives, and that replacing the quantization loss with a random reward underperforms QRPE in every setting we evaluate, supporting the contribution of the reward signal.",
+      "url": "https://arxiv.org/abs/2612.44586v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44586v1",
+      "relevance_score": 0.712,
+      "processed_date": "2026-12-29",
+      "summary": "Addressing critical demands in IoT & Edge AI, this research investigates post-training quantization (ptq) is crucial for efficient llm deployment but often suffers from activation outliers, leading to significant accuracy degradation. In this work, we propose Quantization-guided Relative Prompt Evolution (QRPE), a training-free framework that synthesizes calibration data by optimizing prompts based on quantization feedback. We further show that QRPE generalizes across quantizers with different internal objectives, and that replacing the quantization loss with a random reward underperforms QRPE in every setting we evaluate, supporting the contribution of the reward signal. Post-training quantization (PTQ) is crucial for efficient LLM deployment but often suffers from activation outliers, leading to significant accuracy degradation.",
+      "key_concepts": [
+        "Quantization",
+        "Accuracy Degradation",
+        "Accuracy Points",
+        "Activation Outliers",
+        "Candidate Outputs",
+        "Commonsense Reasoning"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in IoT & Edge AI and existing computational workflows.",
+        "approach": "In this work, we propose Quantization-guided Relative Prompt Evolution (QRPE), a training-free framework that synthesizes calibration data by optimizing prompts based on quantization feedback.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Quantization, Accuracy Degradation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Low-power edge AI devices, embedded IoT sensor networks, and distributed on-device inference. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "IoT & Edge AI"
+    },
+    {
+      "arxiv_id": "2612.44575",
+      "raw_id": "http://arxiv.org/abs/2612.44575v1",
+      "title": "PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis",
+      "authors": [
+        "Naoya Takahashi",
+        "Yamen Saraiji",
+        "Yin Bi",
+        "Christian Conti",
+        "Etienne Walther",
+        "Hamdi Sahloul",
+        "Peter Dürr"
+      ],
+      "published_date": "2026-12-28T10:01:42Z",
+      "updated_date": "2026-12-28T10:01:42Z",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "abstract": "High-speed human-robot interaction demands perception, prediction, and action within fractions of a second. Robot table tennis exemplifies this challenge: with the time between consecutive shots often under 500 ms in professional games, anticipating the opponent's shot before racket-ball contact is critical for pre-positioning and stroke preparation. Existing anticipation approaches rely on coarse observations such as player keypoints from low-resolution or single-camera video, and either omit ball spin or infer it from noisy trajectories, discarding fine-grained cues such as racket orientation that expert players routinely exploit. We propose a real-time pre-shot prediction framework that leverages rich, multi-modal game-state representations -- including racket position and orientation, ball position and spin, and player pose -- to predict the post-contact ball state in 3D space and time-to-contact. To enable this, we introduce a markerless racket pose estimation pipeline based on a CNN combining keypoint detection with gradient-based orientation fitting, achieving 3.2 deg accuracy at 100 Hz. Our framework achieves 0.94 m/s and 4.8 deg accuracy in predicting the opponent's shot velocity 200 ms before contact with real-time inputs, and 1.40 m/s and 5.0 deg for players unseen in training, cleanly outperforming prior approaches. We further present a large-scale table tennis dataset of over 55,000 shots from games of 38 professional and elite players, captured with 6-15 synchronized cameras and providing 3 mm ball localization, direct spin measurements, 6DoF racket pose, and player pose at 100-200 fps. To our knowledge, this is the first large-scale dataset of elite and professional games with spin, 6DoF racket pose, and player pose, and will be publicly released for research in game analysis as well as physics, player behavior, and human motion modeling.",
+      "url": "https://arxiv.org/abs/2612.44575v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44575v1",
+      "relevance_score": 0.703,
+      "processed_date": "2026-12-29",
+      "summary": "Robot table tennis exemplifies this challenge: with the time between consecutive shots often under 500 ms in professional games, anticipating the opponent's shot before racket-ball contact is critical for pre-positioning and stroke preparation. We propose a real-time pre-shot prediction framework that leverages rich, multi-modal game-state representations -- including racket position and orientation, ball position and spin, and player pose -- to predict the post-contact ball state in 3D space and time-to-contact. Existing anticipation approaches rely on coarse observations such as player keypoints from low-resolution or single-camera video, and either omit ball spin or infer it from noisy trajectories, discarding fine-grained cues such as racket orientation that expert players routinely exploit. Robot table tennis exemplifies this challenge: with the time between consecutive shots often under 500 ms in professional games, anticipating the opponent's shot before racket-ball contact is critical for pre-positioning and stroke preparation.",
+      "key_concepts": [
+        "Multi-modal",
+        "Table Tennis",
+        "Deg Accuracy",
+        "Opponent Shot",
+        "Player Pose",
+        "Pose Player"
+      ],
+      "insights": {
+        "problem": "Robot table tennis exemplifies this challenge: with the time between consecutive shots often under 500 ms in professional games, anticipating the opponent's shot before racket-ball contact is critical for pre-positioning and stroke preparation.",
+        "approach": "We propose a real-time pre-shot prediction framework that leverages rich, multi-modal game-state representations -- including racket position and orientation, ball position and spin, and player pose -- to predict the post-contact ball state in 3D space and time-to-contact.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Multi-modal, Table Tennis.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
     }
   ]
 }
