@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "total_papers": 260,
+  "total_papers": 270,
   "papers": [
     {
       "arxiv_id": "2612.02385",
@@ -11627,6 +11627,419 @@
         "limitations": "Not specified in the available abstract."
       },
       "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.47032",
+      "raw_id": "http://arxiv.org/abs/2612.47032v1",
+      "title": "Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles",
+      "authors": [
+        "Trishit Mondal",
+        "Ameya D. Jagtap"
+      ],
+      "published_date": "2026-12-29T17:47:13Z",
+      "updated_date": "2026-12-29T17:47:13Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "abstract": "Legged robots that share space with people must cross difficult terrain, keep clear of moving objects and, in some tasks, carry an object along as they walk. Here we show that a single learned planner can serve two such skills on a quadruped: navigating obstacle courses and dribbling a soccer ball through them. The planner is a transformer that reads a short memory of onboard observations (terrain, surrounding moving objects, and the robot's own state) and outputs a timed path that specifies where to go and how fast. For navigation, a follower policy executes the path by acting in the latent space of a motion variational autoencoder trained on a gait library, which keeps every movement natural. For dribbling, a separate policy moves the ball along the path. Moving objects are perceived without object classes, through learned segmentation of moving points, Kalman tracking and a map of safe walking velocities. The planner is trained by imitating a privileged planner and then refined with reinforcement learning, and every deployed component uses onboard inputs. In simulation, the controller crosses various obstacle courses, including static barriers, moving walls, rolling balls, and pedestrians (in the form of moving cylinders), and delivers soccer balls along them. Most failures occur in contact with a moving obstacle, identifying the anticipation of moving obstacles as the main open challenge.",
+      "url": "https://arxiv.org/abs/2612.47032v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47032v1",
+      "relevance_score": 0.818,
+      "processed_date": "2026-12-30",
+      "summary": "Legged robots that share space with people must cross difficult terrain, keep clear of moving objects and, in some tasks, carry an object along as they walk. Here we show that a single learned planner can serve two such skills on a quadruped: navigating obstacle courses and dribbling a soccer ball through them. The planner is a transformer that reads a short memory of onboard observations (terrain, surrounding moving objects, and the robot's own state) and outputs a timed path that specifies where to go and how fast. Most failures occur in contact with a moving obstacle, identifying the anticipation of moving obstacles as the main open challenge.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Acting Latent",
+        "Anticipation Moving",
+        "Ball Path",
+        "Ball Planner",
+        "Balls Failures"
+      ],
+      "insights": {
+        "problem": "Legged robots that share space with people must cross difficult terrain, keep clear of moving objects and, in some tasks, carry an object along as they walk.",
+        "approach": "Here we show that a single learned planner can serve two such skills on a quadruped: navigating obstacle courses and dribbling a soccer ball through them.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Acting Latent.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.47078",
+      "raw_id": "http://arxiv.org/abs/2612.47078v1",
+      "title": "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation",
+      "authors": [
+        "Dario Garigliotti",
+        "Bjarte Johansen",
+        "Jakob Vigerust Kallestad",
+        "Jan Arne Telle"
+      ],
+      "published_date": "2026-12-29T18:06:09Z",
+      "updated_date": "2026-12-29T18:06:09Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "A highly increasing interest for exploiting Generative AI has placed large language models (LLMs) at the center of many current solutions to a variety of information access and cognitive offloading tasks. Although these models seem to exhibit advanced capabilities in solving many of these needs, the limitations of LLMs sustain a comparable level of research interest. The implications of these drawbacks extend to domains of application where the strict quality of the predictions generated by LLMs becomes crucial for risk-averse decision making. Within this space of problems, we propose a plug-and-play framework to study the performance of LLMs for a rich ensemble of prompting strategies when approaching self-supported question answering, aimed at reducing the exposure to the risk associated with subpar responses for highly sensitive decisions. A rigorous experimentation is carried out over a test collection of realistic cases from industrial governance documentation in energy domain, dedicatedly built for this work. We verify the tendency of LLMs to sufficiently align with persuasive statements, where sycophancy phenomena manifests as a double-edge sword. While it enables incorporating domain-specific external knowledge into an LLM to complement its powerful generative abilities, it also allows for undesired manipulation of the generated response, either malicious or unintentional. Additionally, we exploit self-reported LLM confidence to measure the correctness of an answer for a question and then approach its prediction during inference.",
+      "url": "https://arxiv.org/abs/2612.47078v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47078v1",
+      "relevance_score": 0.78,
+      "processed_date": "2026-12-30",
+      "summary": "Although these models seem to exhibit advanced capabilities in solving many of these needs, the limitations of LLMs sustain a comparable level of research interest. Within this space of problems, we propose a plug-and-play framework to study the performance of LLMs for a rich ensemble of prompting strategies when approaching self-supported question answering, aimed at reducing the exposure to the risk associated with subpar responses for highly sensitive decisions. The implications of these drawbacks extend to domains of application where the strict quality of the predictions generated by LLMs becomes crucial for risk-averse decision making. Additionally, we exploit self-reported LLM confidence to measure the correctness of an answer for a question and then approach its prediction during inference.",
+      "key_concepts": [
+        "Manipulation",
+        "Access Cognitive",
+        "Additionally Exploit",
+        "Advanced Capabilities",
+        "Aimed Reducing",
+        "Align Persuasive"
+      ],
+      "insights": {
+        "problem": "Although these models seem to exhibit advanced capabilities in solving many of these needs, the limitations of LLMs sustain a comparable level of research interest.",
+        "approach": "Within this space of problems, we propose a plug-and-play framework to study the performance of LLMs for a rich ensemble of prompting strategies when approaching self-supported question answering, aimed at reducing the exposure to the risk associated with subpar responses for highly sensitive decisions.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Access Cognitive.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Although these models seem to exhibit advanced capabilities in solving many of these needs, the limitations of LLMs sustain a comparable level of research interest."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.47103",
+      "raw_id": "http://arxiv.org/abs/2612.47103v1",
+      "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+      "authors": [
+        "Yu Geng",
+        "Li Liu",
+        "William K. Cheung"
+      ],
+      "published_date": "2026-12-29T18:18:09Z",
+      "updated_date": "2026-12-29T18:18:09Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. The second uses GPT to augment the training data and thereby distill knowledge from a large language model (LLM). Extensive experiments on the 2018 n2c2 dataset demonstrate that both approaches improve ADE detection while maintaining or improving model efficiency. Our findings suggest that integrating external knowledge and using LLMs for data augmentation can significantly improve both the accuracy and the memory efficiency of ADE extraction.",
+      "url": "https://arxiv.org/abs/2612.47103v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47103v1",
+      "relevance_score": 0.763,
+      "processed_date": "2026-12-30",
+      "summary": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. Our findings suggest that integrating external knowledge and using LLMs for data augmentation can significantly improve both the accuracy and the memory efficiency of ADE extraction. The second uses GPT to augment the training data and thereby distill knowledge from a large language model (LLM). Extensive experiments on the 2018 n2c2 dataset demonstrate that both approaches improve ADE detection while maintaining or improving model efficiency.",
+      "key_concepts": [
+        "Large Language Model",
+        "Adverse Drug",
+        "Accuracy Memory",
+        "Ade Detection",
+        "Ade Extraction",
+        "Ades Pose"
+      ],
+      "insights": {
+        "problem": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes.",
+        "approach": "We investigate two innovative approaches to improving ADE extraction.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Adverse Drug.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Low-power edge AI devices, embedded IoT sensor networks, and distributed on-device inference. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.47164",
+      "raw_id": "http://arxiv.org/abs/2612.47164v1",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "authors": [
+        "Suhwan Choi",
+        "Jaeyoon Jung",
+        "Seonghu Jeon",
+        "Woojin Cheong",
+        "MinSeo Kim",
+        "Tongmin Kim",
+        "Jin Hyeon Kim",
+        "Junsu Kim",
+        "Kyochul Jang",
+        "Junhyeok Choi",
+        "Hyunkoo Lee",
+        "Seungryong Kim",
+        "Youngjae Yu",
+        "Sunghwan Hong",
+        "Yunsung Lee"
+      ],
+      "published_date": "2026-12-29T18:51:40Z",
+      "updated_date": "2026-12-29T18:51:40Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "abstract": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0",
+      "url": "https://arxiv.org/abs/2612.47164v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47164v1",
+      "relevance_score": 0.738,
+      "processed_date": "2026-12-30",
+      "summary": "Addressing critical demands in Robotics, this research investigates frontier vision-language models (vlms) can control robots through their native text interface even on tasks that require memory and reasoning. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0 Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback.",
+      "key_concepts": [
+        "Zero-shot",
+        "Abilities Recording",
+        "Achieves Success",
+        "Act Remembers",
+        "Action Representation",
+        "Actions Controls"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Abilities Recording.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.47086",
+      "raw_id": "http://arxiv.org/abs/2612.47086v1",
+      "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+      "authors": [
+        "Zida Liang",
+        "Wencai Ye",
+        "Wenjin Wu",
+        "Peng Jiang"
+      ],
+      "published_date": "2026-12-29T18:10:01Z",
+      "updated_date": "2026-12-29T18:10:01Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static affine map z_t = Wx_t + b. Using strictly causal cross-tokenizer alignment and full-vocabulary output KL distillation through the frozen reader, we bridge frozen models across distinct families, tokenizers, attention architectures, and scales up to 31B parameters without updating either backbone. Unlike prior stitches limited to perplexity or multiple-choice scoring, our relays generate autonomously at near-native quality on demanding reasoning benchmarks -- reaching 82.2% on GSM8K at 30B scale and 75.8% on MATH-500 across scales via pure distillation, while matching the 31B donor's single-order likelihood accuracy on GPQA Diamond (42.9%) -- and generalize zero-shot across languages and visual inputs. This framework contains Plato's Key as a single-position special case, redirecting factual recall zero-shot without swap supervision. Treating W as a direct causal instrument reveals that end-to-end re-embedding through a rank-64 bottleneck (2.5% of 2,560 hidden width) already reaches 66.4% SQuAD and 58.6% GSM8K on matched within-family splits. Together with directional and task-stratified rank analyses, this motivates the Rank of the World conjecture: even if the shared Platonic representation of world structure is intrinsically nonlinear, it can be linearly embedded into a compact, task-stratified linear ambient subspace transferable across models.",
+      "url": "https://arxiv.org/abs/2612.47086v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47086v1",
+      "relevance_score": 0.723,
+      "processed_date": "2026-12-30",
+      "summary": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static affine map z_t = Wx_t + b. Using strictly causal cross-tokenizer alignment and full-vocabulary output KL distillation through the frozen reader, we bridge frozen models across distinct families, tokenizers, attention architectures, and scales up to 31B parameters without updating either backbone. Together with directional and task-stratified rank analyses, this motivates the Rank of the World conjecture: even if the shared Platonic representation of world structure is intrinsically nonlinear, it can be linearly embedded into a compact, task-stratified linear ambient subspace transferable across models.",
+      "key_concepts": [
+        "Zero-shot",
+        "Affine Relay",
+        "Accuracy Gpqa",
+        "Affine Map",
+        "Alignment Full-vocabulary",
+        "Ambient Subspace"
+      ],
+      "insights": {
+        "problem": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation.",
+        "approach": "We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static affine map z_t = Wx_t + b.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Zero-shot, Affine Relay.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.47051",
+      "raw_id": "http://arxiv.org/abs/2612.47051v1",
+      "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+      "authors": [
+        "Longyan Wu",
+        "Jieji Ren",
+        "Jun Jiang",
+        "Chenghang Jiang",
+        "Xinyu Yang",
+        "Junxi Zhou",
+        "Ziye Wang",
+        "Bangjun Wang",
+        "Ran Huang",
+        "Ningbin Zhang",
+        "Zhenjie Yang",
+        "Hongyang Li",
+        "Guoying Gu"
+      ],
+      "published_date": "2026-12-29T17:55:06Z",
+      "updated_date": "2026-12-29T17:55:06Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning. Inspired by the joint synergies and soft-tissue compliance of the human hand, we develop SoftSkill. A soft hand adaptively accommodates diverse geometries and contact conditions, enabling primitive-based multifinger control. A policy learned from demonstrations guides task execution, while stage-specific reinforcement learning refines critical contact motions. Primitive-based control required 72% fewer grasping demonstrations than joint-by-joint control. Following online adaptation, SoftSkill achieved 100% grasping success in the original environment (30/30) and six new environments (180/180), remaining robust to physical perturbations. Beyond grasping, SoftSkill reliably completed bookmark-aware page turning (30/30) and safely handled dynamic interactions with water during ingredient rinsing. Project resources are available at https://opendrivelab.com/SoftSkill.",
+      "url": "https://arxiv.org/abs/2612.47051v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47051v1",
+      "relevance_score": 0.717,
+      "processed_date": "2026-12-30",
+      "summary": "Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning. Inspired by the joint synergies and soft-tissue compliance of the human hand, we develop SoftSkill. A soft hand adaptively accommodates diverse geometries and contact conditions, enabling primitive-based multifinger control. Project resources are available at https://opendrivelab.com/SoftSkill. A policy learned from demonstrations guides task execution, while stage-specific reinforcement learning refines critical contact motions. Primitive-based control required 72% fewer grasping demonstrations than joint-by-joint control. Following online adaptation, SoftSkill achieved 100% grasping success in the original environment (30/30) and six new environments (180/180), remaining robust to physical perturbations.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Dexterous Manipulation",
+        "Manipulation",
+        "Accommodates Diverse",
+        "Achieved Grasping",
+        "Adaptation Softskill"
+      ],
+      "insights": {
+        "problem": "Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning.",
+        "approach": "Inspired by the joint synergies and soft-tissue compliance of the human hand, we develop SoftSkill.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Dexterous Manipulation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.47118",
+      "raw_id": "http://arxiv.org/abs/2612.47118v1",
+      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+      "authors": [
+        "Haowen Sun",
+        "Yiwei Zhang",
+        "Ruian Zeng",
+        "Yanran Zhang",
+        "Wenzhao Zheng",
+        "Jie Zhou",
+        "Yap-Peng Tan",
+        "Jiwen Lu"
+      ],
+      "published_date": "2026-12-29T18:26:53Z",
+      "updated_date": "2026-12-29T18:26:53Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a sparse panorama and complete it to initialize the shared panoramic state. During joint generation, we propose PanoExchange Attention for bidirectional feature exchange based on geometry-guided token correspondences, allowing the perspective streams to contribute local evidence and retrieve evolving panoramic context. We further construct the PanoXAgent dataset through an agentic pipeline, pairing synchronized perspective and panoramic videos with camera poses, actions, and text annotations across three levels of camera motion. Quantitative and qualitative results demonstrate the effectiveness of PanoExchange in generating high-quality multi-agent videos with improved consistency in jointly visible regions.",
+      "url": "https://arxiv.org/abs/2612.47118v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47118v1",
+      "relevance_score": 0.694,
+      "processed_date": "2026-12-30",
+      "summary": "However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. Quantitative and qualitative results demonstrate the effectiveness of PanoExchange in generating high-quality multi-agent videos with improved consistency in jointly visible regions. Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators.",
+      "key_concepts": [
+        "Actions Text",
+        "Agentic Pipeline",
+        "Aim Generate",
+        "Alignment Project",
+        "Annotations Levels",
+        "Attention Bidirectional"
+      ],
+      "insights": {
+        "problem": "However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible.",
+        "approach": "Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Actions Text, Agentic Pipeline.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.47028",
+      "raw_id": "http://arxiv.org/abs/2612.47028v1",
+      "title": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
+      "authors": [
+        "Useok Choi",
+        "Seungjoon Lee",
+        "MyeongAh Cho"
+      ],
+      "published_date": "2026-12-29T17:45:22Z",
+      "updated_date": "2026-12-29T17:45:22Z",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "abstract": "Diffusion models have demonstrated remarkable performance across a wide range of generative tasks; however, their high sampling cost remains a critical bottleneck. To address this, Consistency Distillation was proposed, offering a reduction in sampling cost by distilling a pretrained diffusion model. However, achieving generative quality comparable to diffusion models requires extensive training for distillation process, posing a substantial computational challenge. In this paper, we introduce Variance-Reduced Consistency Learning (vrCL), a novel distillation technique that enables stable and efficient training of consistency models without relying on teacher model evaluations. By leveraging student-guided sample pair, vrCL ensures training stability while significantly reducing computational costs. This design eliminates the need for repeated teacher model evaluations during training, resulting in high computational efficiency and significantly reduced training time. Empirical results demonstrate that vrCL achieves competitive generative performance with high training efficiency, reaching strong results within just 100k training iterations.",
+      "url": "https://arxiv.org/abs/2612.47028v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47028v1",
+      "relevance_score": 0.694,
+      "processed_date": "2026-12-30",
+      "summary": "Diffusion models have demonstrated remarkable performance across a wide range of generative tasks; however, their high sampling cost remains a critical bottleneck. In this paper, we introduce Variance-Reduced Consistency Learning (vrCL), a novel distillation technique that enables stable and efficient training of consistency models without relying on teacher model evaluations. In this paper, we introduce Variance-Reduced Consistency Learning (vrCL), a novel distillation technique that enables stable and efficient training of consistency models without relying on teacher model evaluations. Empirical results demonstrate that vrCL achieves competitive generative performance with high training efficiency, reaching strong results within just 100k training iterations. To address this, Consistency Distillation was proposed, offering a reduction in sampling cost by distilling a pretrained diffusion model.",
+      "key_concepts": [
+        "Diffusion Model",
+        "Achieves Competitive",
+        "Achieving Generative",
+        "Address Consistency",
+        "Bottleneck Address",
+        "Comparable Diffusion"
+      ],
+      "insights": {
+        "problem": "Diffusion models have demonstrated remarkable performance across a wide range of generative tasks; however, their high sampling cost remains a critical bottleneck.",
+        "approach": "In this paper, we introduce Variance-Reduced Consistency Learning (vrCL), a novel distillation technique that enables stable and efficient training of consistency models without relying on teacher model evaluations.",
+        "key_innovation": "In this paper, we introduce Variance-Reduced Consistency Learning (vrCL), a novel distillation technique that enables stable and efficient training of consistency models without relying on teacher model evaluations.",
+        "results": "Empirical results demonstrate that vrCL achieves competitive generative performance with high training efficiency, reaching strong results within just 100k training iterations.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.47121",
+      "raw_id": "http://arxiv.org/abs/2612.47121v1",
+      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+      "authors": [
+        "Akshit Srivastava",
+        "Pin-Yu Chen"
+      ],
+      "published_date": "2026-12-29T18:27:29Z",
+      "updated_date": "2026-12-29T18:27:29Z",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "abstract": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models. Hence, this paper presents Federated Inference Guardrail (FIG), a framework in which LLM deployments contribute their activation statistics across harmful and benign data classes captured during inference to build a shared guardrail in a closed form and in a single round, without prompt sharing and with no iterative optimizations. Across two model families and three safety tasks, FIG matches a centrally trained probe on all data, improving AUPRC by up to 2.6x over a guardrail built by a single deployment alone, and outperforms dedicated guard models while adding over 40x less latency. Within FIG, adding noise once to the shared statistics comes within 0.015 AUPRC of differentially privacy training (DP-SGD) at a strong privacy, in one round instead of about 1,200 training rounds.",
+      "url": "https://arxiv.org/abs/2612.47121v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47121v1",
+      "relevance_score": 0.687,
+      "processed_date": "2026-12-30",
+      "summary": "However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models. Hence, this paper presents Federated Inference Guardrail (FIG), a framework in which LLM deployments contribute their activation statistics across harmful and benign data classes captured during inference to build a shared guardrail in a closed form and in a single round, without prompt sharing and with no iterative optimizations. Across two model families and three safety tasks, FIG matches a centrally trained probe on all data, improving AUPRC by up to 2.6x over a guardrail built by a single deployment alone, and outperforms dedicated guard models while adding over 40x less latency. Within FIG, adding noise once to the shared statistics comes within 0.015 AUPRC of differentially privacy training (DP-SGD) at a strong privacy, in one round instead of about 1,200 training rounds.",
+      "key_concepts": [
+        "Activation Statistics",
+        "Adding Latency",
+        "Adding Noise",
+        "Alongside Small",
+        "Auprc Differentially",
+        "Auprc Guardrail"
+      ],
+      "insights": {
+        "problem": "However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models.",
+        "approach": "Hence, this paper presents Federated Inference Guardrail (FIG), a framework in which LLM deployments contribute their activation statistics across harmful and benign data classes captured during inference to build a shared guardrail in a closed form and in a single round, without prompt sharing and with no iterative optimizations.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Activation Statistics, Adding Latency.",
+        "results": "Across two model families and three safety tasks, FIG matches a centrally trained probe on all data, improving AUPRC by up to 2.6x over a guardrail built by a single deployment alone, and outperforms dedicated guard models while adding over 40x less latency.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.47153",
+      "raw_id": "http://arxiv.org/abs/2612.47153v1",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "authors": [
+        "Niccolò Ronchetti"
+      ],
+      "published_date": "2026-12-29T18:47:22Z",
+      "updated_date": "2026-12-29T18:47:22Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CR"
+      ],
+      "abstract": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve defensive disruption. We run an exact local simulation of layer-sharded inference on two open-weight models (Ministral-3-8B and Qwen3-4B) and evaluate generated Python programs in an isolated unit-test sandbox. Our stealthy Trojan worker estimates the next token from its single layer's hidden state alone, then nudges activations strictly along directions typical of normal runs and within normal magnitude bounds. Our single-layer Trojan strategy succeeds at both evading statistical anomaly monitors and altering generated code. Aligning edits with normal activation directions drops per-token detection AUROC from near-perfect on random or norm-matched noise down to near-chance, avoiding rollback alarms so most tokens still flow through the Trojan worker. These stealthy edits alter generated Python programs on roughly half to over two-thirds of affected tasks and break working solutions, though aggregate pass@1 stays flat on compact 4B-8B models because breaking working programs is offset by flipping failing outputs into passing. Overall, single-layer monitor evasion with active output perturbation is achievable in layer-sharded swarms, leaving net functional sabotage to be tested on larger models or with coordinated multi-layer workers.",
+      "url": "https://arxiv.org/abs/2612.47153v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47153v1",
+      "relevance_score": 0.683,
+      "processed_date": "2026-12-30",
+      "summary": "Addressing critical demands in Natural Language Processing, this research investigates decentralized ai worms such as akvan shard an open-weight large language model (llm) across compromised edge and iot devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. Overall, single-layer monitor evasion with active output perturbation is achievable in layer-sharded swarms, leaving net functional sabotage to be tested on larger models or with coordinated multi-layer workers.",
+      "key_concepts": [
+        "Large Language Model",
+        "Trojan Worker",
+        "Generated Code",
+        "Generated Python",
+        "Python Programs",
+        "Two-thirds Affected"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+        "approach": "Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Trojan Worker.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Prior work assumes peer-to-peer activation monitors easily catch fake workers."
+      },
+      "primary_topic": "Natural Language Processing"
     }
   ]
 }

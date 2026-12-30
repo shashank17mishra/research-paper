@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[29 December 2026 Report](reports/2026/12/29/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[30 December 2026 Report](reports/2026/12/30/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/29/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/30/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/29/infographic.png)](reports/2026/12/29/infographic.png)
+[![Daily Infographic](reports/2026/12/30/infographic.png)](reports/2026/12/30/infographic.png)
 
 ---
 
@@ -25,10 +25,10 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `3` |
-| **Machine Learning (ML)** | `5` |
-| **Robotics** | `5` |
-| **IoT & Edge AI** | `1` |
+| **Artificial Intelligence (AI)** | `5` |
+| **Machine Learning (ML)** | `6` |
+| **Robotics** | `3` |
+| **IoT & Edge AI** | `0` |
 
 ---
 
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framew...** | `Robotics` | `0.70` | [arXiv](https://arxiv.org/abs/2612.44575v1) |
-| 2 | **QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt...** | `IoT & Edge AI` | `0.71` | [arXiv](https://arxiv.org/abs/2612.44586v1) |
-| 3 | **WaterCraft: Proprioceptive Fluid-Field Inference Enables Autonomous Mari...** | `Robotics` | `0.73` | [arXiv](https://arxiv.org/abs/2612.44639v1) |
-| 4 | **Autonomous Guiding of Crane-Suspended Loads Using a General-Purpose Mobi...** | `Robotics` | `0.75` | [arXiv](https://arxiv.org/abs/2612.44533v1) |
-| 5 | **AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow...** | `Artificial Intelligence` | `0.76` | [arXiv](https://arxiv.org/abs/2612.44590v1) |
+| 1 | **Trojan Workers in Decentralized LLM Inference** | `Natural Language Processing` | `0.68` | [arXiv](https://arxiv.org/abs/2612.47153v1) |
+| 2 | **Democratizing AI Safety Training: A Framework for Federated Inference Gu...** | `Natural Language Processing` | `0.69` | [arXiv](https://arxiv.org/abs/2612.47121v1) |
+| 3 | **Towards Efficient Consistency Models via Variance-Reduced Distillation** | `Machine Learning` | `0.69` | [arXiv](https://arxiv.org/abs/2612.47028v1) |
+| 4 | **PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panora...** | `Artificial Intelligence` | `0.69` | [arXiv](https://arxiv.org/abs/2612.47118v1) |
+| 5 | **Unlocking reliable dexterous manipulation from real-world online learnin...** | `Robotics` | `0.72` | [arXiv](https://arxiv.org/abs/2612.47051v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `788`
-- **Total Operational Runs**: `91 days`
+- **Total Papers Analyzed**: `798`
+- **Total Operational Runs**: `92 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
