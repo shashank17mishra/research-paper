@@ -1,15 +1,15 @@
 {
-  "total_papers": 798,
-  "total_runs": 92,
-  "last_run_date": "2026-12-30",
+  "total_papers": 808,
+  "total_runs": 93,
+  "last_run_date": "2026-12-31",
   "categories_breakdown": {
-    "cs.RO": 317,
-    "cs.AI": 296,
-    "cs.CV": 257,
-    "cs.LG": 242,
-    "cs.CL": 141,
+    "cs.RO": 323,
+    "cs.AI": 298,
+    "cs.CV": 261,
+    "cs.LG": 246,
+    "cs.CL": 143,
     "eess.SY": 24,
-    "cs.MA": 19,
+    "cs.MA": 20,
     "cs.DC": 11,
     "cs.GR": 9,
     "stat.ML": 7,
@@ -20,9 +20,9 @@
     "cs.LO": 4
   },
   "topics_breakdown": {
-    "Robotics": 250,
-    "Machine Learning": 226,
-    "Artificial Intelligence": 211,
+    "Robotics": 252,
+    "Machine Learning": 230,
+    "Artificial Intelligence": 215,
     "Natural Language Processing": 74,
     "Computer Vision": 25,
     "IoT & Edge AI": 12
@@ -106,6 +106,7 @@
     "2026-12-27": 10,
     "2026-12-28": 10,
     "2026-12-29": 10,
-    "2026-12-30": 10
+    "2026-12-30": 10,
+    "2026-12-31": 10
   }
 }

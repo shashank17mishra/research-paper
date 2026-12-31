@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[30 December 2026 Report](reports/2026/12/30/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[31 December 2026 Report](reports/2026/12/31/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/30/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2026/12/31/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/30/infographic.png)](reports/2026/12/30/infographic.png)
+[![Daily Infographic](reports/2026/12/31/infographic.png)](reports/2026/12/31/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `5` |
+| **Artificial Intelligence (AI)** | `6` |
 | **Machine Learning (ML)** | `6` |
-| **Robotics** | `3` |
+| **Robotics** | `6` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Trojan Workers in Decentralized LLM Inference** | `Natural Language Processing` | `0.68` | [arXiv](https://arxiv.org/abs/2612.47153v1) |
-| 2 | **Democratizing AI Safety Training: A Framework for Federated Inference Gu...** | `Natural Language Processing` | `0.69` | [arXiv](https://arxiv.org/abs/2612.47121v1) |
-| 3 | **Towards Efficient Consistency Models via Variance-Reduced Distillation** | `Machine Learning` | `0.69` | [arXiv](https://arxiv.org/abs/2612.47028v1) |
-| 4 | **PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panora...** | `Artificial Intelligence` | `0.69` | [arXiv](https://arxiv.org/abs/2612.47118v1) |
-| 5 | **Unlocking reliable dexterous manipulation from real-world online learnin...** | `Robotics` | `0.72` | [arXiv](https://arxiv.org/abs/2612.47051v1) |
+| 1 | **Reprise: Adapting Post-Trained Reasoning Language Models for Looping** | `Artificial Intelligence` | `0.67` | [arXiv](https://arxiv.org/abs/2612.48999v1) |
+| 2 | **Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Rob...** | `Artificial Intelligence` | `0.67` | [arXiv](https://arxiv.org/abs/2612.49009v1) |
+| 3 | **QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Pol...** | `Machine Learning` | `0.69` | [arXiv](https://arxiv.org/abs/2612.49114v1) |
+| 4 | **Towards Generalizable and Explainable End-to-End Sensor Self-Calibration...** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.49116v1) |
+| 5 | **GraphSim: A Library for GNN-based Rigid-Body Physics Prediction** | `Robotics` | `0.72` | [arXiv](https://arxiv.org/abs/2612.49119v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `798`
-- **Total Operational Runs**: `92 days`
+- **Total Papers Analyzed**: `808`
+- **Total Operational Runs**: `93 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 

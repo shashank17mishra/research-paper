@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "total_papers": 270,
+  "total_papers": 280,
   "papers": [
     {
       "arxiv_id": "2612.02385",
@@ -12040,6 +12040,414 @@
         "limitations": "Prior work assumes peer-to-peer activation monitors easily catch fake workers."
       },
       "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.49133",
+      "raw_id": "http://arxiv.org/abs/2612.49133v1",
+      "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+      "authors": [
+        "Liwei Zhu",
+        "Sen Wang",
+        "Leyan Zhou",
+        "Yunfei Bao",
+        "Miao Kang",
+        "Jie Wang",
+        "Sanping Zhou"
+      ],
+      "published_date": "2026-12-30T18:55:11Z",
+      "updated_date": "2026-12-30T18:55:11Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. This motivates \\textbf{A2G} (\\textbf{A}gents to \\textbf{G}raphs), a framework that shifts agentic reasoning from online decision-making to offline policy construction. A2G compiles navigation experience into a reusable, executable policy graph through offline multi-agent collaboration. By tracing failures along graph dependencies and jointly revising skill interfaces, completion criteria, and recovery branches, agents iteratively refine the graph while keeping all underlying models frozen. At deployment, the graph remains fixed, yet its execution path adapts to real-time observations without online agent calls. Using only 5\\% of the R2R-CE training split, A2G achieves a success rate of \\textbf{82.1\\%} on monocular R2R-CE Val-Unseen, surpassing all prior methods with \\textbf{zero online planning-agent calls}. To better serve the embodied AI community, all code, compiled policy graphs, and the complete real-world deployment code for the Unitree G1 humanoid robot will be publicly released.",
+      "url": "https://arxiv.org/abs/2612.49133v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49133v1",
+      "relevance_score": 0.845,
+      "processed_date": "2026-12-31",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates does adaptive navigation require a planning agent at test time?. Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. To better serve the embodied AI community, all code, compiled policy graphs, and the complete real-world deployment code for the Unitree G1 humanoid robot will be publicly released. Does adaptive navigation require a planning agent at test time? This motivates \\textbf{A2G} (\\textbf{A}gents to \\textbf{G}raphs), a framework that shifts agentic reasoning from online decision-making to offline policy construction.",
+      "key_concepts": [
+        "Embodied AI",
+        "Agentic Vision-and-language",
+        "Achieves Success",
+        "Adaptive Navigation",
+        "Adapts Real-time",
+        "Agent Calls"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Embodied AI, Agentic Vision-and-language.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.49157",
+      "raw_id": "http://arxiv.org/abs/2612.49157v1",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "authors": [
+        "Xuchuan Chen",
+        "Zekun Qi",
+        "Yintianrun Zhang",
+        "Ruixi Yu",
+        "Dairu Liu",
+        "Luyang Niu",
+        "Yuxuan Wan",
+        "Weiheng Liu",
+        "Zekai Li",
+        "Chenghuai Lin",
+        "Yingsheng Zhang",
+        "Zhuo Cao",
+        "He Wang",
+        "Li Yi"
+      ],
+      "published_date": "2026-12-30T18:59:49Z",
+      "updated_date": "2026-12-30T18:59:49Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "abstract": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation.",
+      "url": "https://arxiv.org/abs/2612.49157v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49157v1",
+      "relevance_score": 0.755,
+      "processed_date": "2026-12-31",
+      "summary": "Addressing critical demands in Robotics, this research investigates humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation. Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion.",
+      "key_concepts": [
+        "Manipulation",
+        "A-rtc Executes",
+        "A-rtc Transitions",
+        "Accurate Leg",
+        "Action Chunk",
+        "Aimed Human-like"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, A-rtc Executes.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.49083",
+      "raw_id": "http://arxiv.org/abs/2612.49083v1",
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "authors": [
+        "Anikait Singh",
+        "Chelsea Finn",
+        "Aviral Kumar",
+        "Rémi Munos"
+      ],
+      "published_date": "2026-12-30T18:41:28Z",
+      "updated_date": "2026-12-30T18:41:28Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "abstract": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy adaptation? We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time. In this framework, a rubric generator infers task-specific evaluation criteria, and an LLM judge applies these criteria to produce scalar scores and criterion-level feedback for candidate trajectories. The generator and judge are jointly optimized with RL over branched rollouts so that induced scores recover oracle reward orderings on held-out trajectories. At deployment time, this inferred reward can rank candidate responses or supply a signal for lightweight policy optimization with RL. We evaluate Meta-Rubrics on user simulation in Human-LM and curating data for a language model for an unseen task with a fixed fine-tuning budget. In both settings, Meta-Rubrics outperforms the highest non-oracle adaptation approaches such as in-context learning, evolutionary search, and rubric-based fine-tuning baselines.",
+      "url": "https://arxiv.org/abs/2612.49083v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49083v1",
+      "relevance_score": 0.75,
+      "processed_date": "2026-12-31",
+      "summary": "In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time. In both settings, Meta-Rubrics outperforms the highest non-oracle adaptation approaches such as in-context learning, evolutionary search, and rubric-based fine-tuning baselines. Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Large Language Model",
+        "Aid Policy",
+        "Applies Criteria",
+        "Approaches In-context",
+        "Deployment Time"
+      ],
+      "insights": {
+        "problem": "In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success.",
+        "approach": "We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Large Language Model.",
+        "results": "In both settings, Meta-Rubrics outperforms the highest non-oracle adaptation approaches such as in-context learning, evolutionary search, and rubric-based fine-tuning baselines.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.49100",
+      "raw_id": "http://arxiv.org/abs/2612.49100v1",
+      "title": "RestoreJev: Learning Agentic Image Restoration with System One Decisions",
+      "authors": [
+        "Song Fei",
+        "Tian Ye",
+        "Sicheng Yang",
+        "Wenxue Li",
+        "Lei Zhu"
+      ],
+      "published_date": "2026-12-30T18:46:38Z",
+      "updated_date": "2026-12-30T18:46:38Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "Real-world photographs often exhibit interacting degradations, making restoration quality sensitive to the order of operations. For many restoration agents, planning with language or vision-language models and testing candidate tools introduce substantial inference latency. We introduce RestoreJev, which reformulates agentic image restoration as sequential decision making under Jev's System One paradigm. Given the current image and goal, RestoreJev predicts a probability distribution over 23 tools spanning eight degradation types and the option to stop in one forward pass. A tool's contribution to the final image depends on subsequent operations and the restoration goal. We therefore derive goal-conditioned supervision from offline trajectories evaluated for fidelity, perceptual quality, and a balance of both. At each state, we value each tool by the highest-scoring trajectory that applies it next. The resulting targets favor stopping when further gains are marginal. Across all three MiO100 degradation groups, RestoreJev achieves the lowest LPIPS in balanced mode and the highest scores on all three no-reference metrics in perceptual mode among all compared methods. With models preloaded, balanced RestoreJev delivers end-to-end speedups of about 60x over 4KAgent and 15x over AgenticIR. Project page: https://w2genai-lab.github.io/RestoreJev/",
+      "url": "https://arxiv.org/abs/2612.49100v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49100v1",
+      "relevance_score": 0.744,
+      "processed_date": "2026-12-31",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates real-world photographs often exhibit interacting degradations, making restoration quality sensitive to the order of operations. We introduce RestoreJev, which reformulates agentic image restoration as sequential decision making under Jev's System One paradigm. Project page: https://w2genai-lab.github.io/RestoreJev/ Real-world photographs often exhibit interacting degradations, making restoration quality sensitive to the order of operations. For many restoration agents, planning with language or vision-language models and testing candidate tools introduce substantial inference latency. Given the current image and goal, RestoreJev predicts a probability distribution over 23 tools spanning eight degradation types and the option to stop in one forward pass.",
+      "key_concepts": [
+        "Agentic Image",
+        "Achieves Lowest",
+        "Agenticir Project",
+        "Applies Resulting",
+        "Balance State",
+        "Balanced Mode"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "We introduce RestoreJev, which reformulates agentic image restoration as sequential decision making under Jev's System One paradigm.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Agentic Image, Achieves Lowest.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.49085",
+      "raw_id": "http://arxiv.org/abs/2612.49085v1",
+      "title": "A Unified 3D Generation Model for the Agent Era",
+      "authors": [
+        "Jianfeng Xiang",
+        "Sicheng Xu",
+        "Ruicheng Wang",
+        "Zelong Lv",
+        "Yue Dong",
+        "Jiaolong Yang"
+      ],
+      "published_date": "2026-12-30T18:43:11Z",
+      "updated_date": "2026-12-30T18:43:11Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "abstract": "In the agent era, 3D creation is increasingly shifting from single-pass synthesis toward closed-loop workflows that flexibly compose generation, inspection, and modification. Existing 3D generative systems, however, typically rely on specialized models trained for individual stages of a predefined workflow. We introduce TRELLIS.3, a unified 3D generative foundation model that decouples model training from workflow design. We formulate diverse 3D operations as conditional geometry generation within a designated spatial domain, guided by semantic references, 3D spatial cues, and clean geometric context. By varying the domain, resolution, and conditions, an agent can use the same model to generate coarse shapes, refine surface details, complete missing regions, edit local geometry, extend scenes, or synthesize individual parts from references. To realize this formulation, we develop a VAE-free, local-global 3D Diffusion Transformer that performs flow matching directly on an explicit surface-displacement field, supporting open and non-manifold topologies while preserving untouched regions without re-encoding drift. Despite being designed to support a wide range of 3D operations, TRELLIS.3 achieves state-of-the-art image-to-3D generation quality. Beyond standalone generation, agents can compose its capabilities at inference time, independently or in collaboration with human creators, to enable diverse workflows, including ultra-high-resolution asset generation, large-scale scene generation, reference-guided part decomposition, multi-turn editing, and generative 3D reconstruction. By unifying diverse geometric operations within a single model, TRELLIS.3 opens new possibilities for flexible, agent-driven 3D content creation.",
+      "url": "https://arxiv.org/abs/2612.49085v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49085v1",
+      "relevance_score": 0.744,
+      "processed_date": "2026-12-31",
+      "summary": "Existing 3D generative systems, however, typically rely on specialized models trained for individual stages of a predefined workflow. We introduce TRELLIS.3, a unified 3D generative foundation model that decouples model training from workflow design. Despite being designed to support a wide range of 3D operations, TRELLIS.3 achieves state-of-the-art image-to-3D generation quality. By unifying diverse geometric operations within a single model, TRELLIS.3 opens new possibilities for flexible, agent-driven 3D content creation. In the agent era, 3D creation is increasingly shifting from single-pass synthesis toward closed-loop workflows that flexibly compose generation, inspection, and modification. We formulate diverse 3D operations as conditional geometry generation within a designated spatial domain, guided by semantic references, 3D spatial cues, and clean geometric context.",
+      "key_concepts": [
+        "Foundation Model",
+        "Agent Era",
+        "Agent Use",
+        "Agent-driven Content",
+        "Asset Generation",
+        "Capabilities Inference"
+      ],
+      "insights": {
+        "problem": "Existing 3D generative systems, however, typically rely on specialized models trained for individual stages of a predefined workflow.",
+        "approach": "We introduce TRELLIS.3, a unified 3D generative foundation model that decouples model training from workflow design.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Foundation Model, Agent Era.",
+        "results": "Despite being designed to support a wide range of 3D operations, TRELLIS.3 achieves state-of-the-art image-to-3D generation quality.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.49119",
+      "raw_id": "http://arxiv.org/abs/2612.49119v1",
+      "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+      "authors": [
+        "Zongyao Yi",
+        "Joachim Hertzberg",
+        "Martin Atzmueller"
+      ],
+      "published_date": "2026-12-30T18:51:43Z",
+      "updated_date": "2026-12-30T18:51:43Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "abstract": "Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with interchangeable graph building methods and decoding specifications. The models can therefore be directly compared and serve as baselines for new methods. Furthermore, the pipeline is designed for batched simulation in practical robotics use cases, such as sampling-based MPC and filtering. GraphSim currently supports two types of scenarios: colliding rigid objects under gravity and robotic contact-rich manipulation. For the rigid-fall scenario, we adapt the Kubric MOVi dataset generator for training and develop a physical plausibility probe suite for evaluation, extending the evaluation metrics beyond trajectory-level accuracy. To demonstrate its application on robotic manipulation, GraphSim integrates the simulation pipeline with an MPC agent and a particle filter for control and state estimation in a peg insertion task. Code and datasets are publicly available as open source.",
+      "url": "https://arxiv.org/abs/2612.49119v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49119v1",
+      "relevance_score": 0.718,
+      "processed_date": "2026-12-31",
+      "summary": "This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with interchangeable graph building methods and decoding specifications. Code and datasets are publicly available as open source. Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. The models can therefore be directly compared and serve as baselines for new methods.",
+      "key_concepts": [
+        "Graph Neural Network",
+        "Manipulation",
+        "Adapt Kubric",
+        "Agent Particle",
+        "Application Robotic",
+        "Available Makes"
+      ],
+      "insights": {
+        "problem": "This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark.",
+        "approach": "We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with interchangeable graph building methods and decoding specifications.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Graph Neural Network, Manipulation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.49116",
+      "raw_id": "http://arxiv.org/abs/2612.49116v1",
+      "title": "Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception",
+      "authors": [
+        "Arya Rachman",
+        "Jürgen Seiler",
+        "André Kaup"
+      ],
+      "published_date": "2026-12-30T18:51:22Z",
+      "updated_date": "2026-12-30T18:51:22Z",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "abstract": "Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation. Therefore, we consider continuous self-calibration under natural driving conditions. State-of-the-art methods often rely on deep learning, but the training domain can limit their generalization capability. Modeling the risk of such black-box algorithms in terms of a vehicle's operational design domain remains an open question. We propose CaLiCaNet-T, an end-to-end camera-LiDAR self-calibration network using Siamese Vision Transformers and cross-modal attention to jointly estimate intrinsic and extrinsic corrections. We make explainability a design objective alongside calibration accuracy by explicitly supervising camera-LiDAR patch correspondences. Over 12,469 validation windows (KITTI, Waymo, nuScenes), we obtain mean absolute errors of 0.169^\\circ and 1.15 cm per axis and a mean LiDAR reprojection error of 20.99 px. For the focal lengths and principal point, the average error is 0.64%. Compared to dataset-specific networks trained on the same number of samples per dataset, the combined network reduces mean rotation error by 7.6% to 35.0% and mean translation error by 12.8% to 31.1%. Coherence refinement reduces yaw error from 0.472^\\circ to 0.228^\\circ on six Waymo segments with unseen sensor rigs. On PandaSet, zero-shot calibration achieves sub-degree rotation accuracy (0.886^\\circ). After ten epochs of fine-tuning, we obtain 0.088^\\circ and 1.49 cm per axis. For extrinsic-only calibration, we obtain lower reprojection errors than BEVCalib on KITTI and nuScenes. Finally, post-hoc attribution shows which camera-LiDAR regions contribute to individual calibration predictions.",
+      "url": "https://arxiv.org/abs/2612.49116v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49116v1",
+      "relevance_score": 0.704,
+      "processed_date": "2026-12-31",
+      "summary": "However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation. We propose CaLiCaNet-T, an end-to-end camera-LiDAR self-calibration network using Siamese Vision Transformers and cross-modal attention to jointly estimate intrinsic and extrinsic corrections. Finally, post-hoc attribution shows which camera-LiDAR regions contribute to individual calibration predictions. Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. Therefore, we consider continuous self-calibration under natural driving conditions. State-of-the-art methods often rely on deep learning, but the training domain can limit their generalization capability. Modeling the risk of such black-box algorithms in terms of a vehicle's operational design domain remains an open question.",
+      "key_concepts": [
+        "Multi-modal",
+        "Zero-shot",
+        "Sensor Fusion",
+        "Vehicle Perception",
+        "Achieves Sub-degree",
+        "Affect Calibration"
+      ],
+      "insights": {
+        "problem": "However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation.",
+        "approach": "We propose CaLiCaNet-T, an end-to-end camera-LiDAR self-calibration network using Siamese Vision Transformers and cross-modal attention to jointly estimate intrinsic and extrinsic corrections.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Multi-modal, Zero-shot.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.49114",
+      "raw_id": "http://arxiv.org/abs/2612.49114v1",
+      "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+      "authors": [
+        "Thomas Bi",
+        "Carmelo Sferrazza",
+        "Raffaello D'Andrea"
+      ],
+      "published_date": "2026-12-30T18:50:47Z",
+      "updated_date": "2026-12-30T18:50:47Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "abstract": "A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU. Most existing methods do so by backpropagating through a learned world model or a differentiable simulator. In this report, we show that model-free off-policy reinforcement learning can do the same without a world model or simulator gradients. We present QMimic, which scales up HE-FastSAC, a recent off-policy method, and uses a simplified motion sampler. On the 129,514 motions of BONES-SEED, QMimic learns to track every motion with a simulated Unitree G1 in 10 minutes on one RTX 5090 GPU. Its accuracy is on par with that of MimicNow, a recent world-model-based method.",
+      "url": "https://arxiv.org/abs/2612.49114v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49114v1",
+      "relevance_score": 0.694,
+      "processed_date": "2026-12-31",
+      "summary": "Addressing critical demands in Machine Learning, this research investigates a single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single gpu. We present QMimic, which scales up HE-FastSAC, a recent off-policy method, and uses a simplified motion sampler. In this report, we show that model-free off-policy reinforcement learning can do the same without a world model or simulator gradients. Its accuracy is on par with that of MimicNow, a recent world-model-based method. A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU.",
+      "key_concepts": [
+        "World Model",
+        "Reinforcement Learning",
+        "Accuracy Par",
+        "Backpropagating Learned",
+        "Bones-seed Qmimic",
+        "Differentiable Simulator"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+        "approach": "We present QMimic, which scales up HE-FastSAC, a recent off-policy method, and uses a simplified motion sampler.",
+        "key_innovation": "Formulates an integrated mechanism leveraging World Model, Reinforcement Learning.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.49009",
+      "raw_id": "http://arxiv.org/abs/2612.49009v1",
+      "title": "Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective",
+      "authors": [
+        "Sheikh Waqas Akhtar"
+      ],
+      "published_date": "2026-12-30T18:03:08Z",
+      "updated_date": "2026-12-30T18:03:08Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "abstract": "Assistive and rehabilitative robots are evolving from executing pre-programmed motions toward becoming cooperative partners that share physical space, physical load, and decision authority with humans. However, their architectures remain compartmentalized, with perception, planning, control, safety, and learning modules operating largely independently. We argue that this fragmentation is a fundamental barrier to safe, adaptive, and trustworthy cooperation. We propose Cross-Layer Cooperative Intelligence (CLCI), a knowledge-centred architecture in which heterogeneous knowledge continuously flows across the control hierarchy, connecting high-level reasoning about human intent and task semantics with cooperative planning, physical actuation, and feedback. We identify eleven cooperative capabilities, six categories of knowledge, and a lifecycle encompassing knowledge acquisition, representation, fusion, reasoning, verification, updating, and sharing. We further introduce a three-state mathematical formulation in which physical, knowledge, and cooperation states jointly govern control actions. The framework also considers the rehabilitation autonomy continuum, ethical and regulatory requirements, and long-term deployment of continuously adapting robotic systems. Finally, we outline a ten-year research roadmap and grand challenges, positioning cross-layer knowledge flow as a fundamental design principle for the next generation of assistive and rehabilitative robots.",
+      "url": "https://arxiv.org/abs/2612.49009v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49009v1",
+      "relevance_score": 0.674,
+      "processed_date": "2026-12-31",
+      "summary": "However, their architectures remain compartmentalized, with perception, planning, control, safety, and learning modules operating largely independently. We propose Cross-Layer Cooperative Intelligence (CLCI), a knowledge-centred architecture in which heterogeneous knowledge continuously flows across the control hierarchy, connecting high-level reasoning about human intent and task semantics with cooperative planning, physical actuation, and feedback. We argue that this fragmentation is a fundamental barrier to safe, adaptive, and trustworthy cooperation. Finally, we outline a ten-year research roadmap and grand challenges, positioning cross-layer knowledge flow as a fundamental design principle for the next generation of assistive and rehabilitative robots. Assistive and rehabilitative robots are evolving from executing pre-programmed motions toward becoming cooperative partners that share physical space, physical load, and decision authority with humans.",
+      "key_concepts": [
+        "Rehabilitative Robots",
+        "Acquisition Representation",
+        "Actuation Feedback",
+        "Adapting Robotic",
+        "Adaptive Trustworthy",
+        "Argue Fragmentation"
+      ],
+      "insights": {
+        "problem": "However, their architectures remain compartmentalized, with perception, planning, control, safety, and learning modules operating largely independently.",
+        "approach": "We propose Cross-Layer Cooperative Intelligence (CLCI), a knowledge-centred architecture in which heterogeneous knowledge continuously flows across the control hierarchy, connecting high-level reasoning about human intent and task semantics with cooperative planning, physical actuation, and feedback.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Rehabilitative Robots, Acquisition Representation.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.48999",
+      "raw_id": "http://arxiv.org/abs/2612.48999v1",
+      "title": "Reprise: Adapting Post-Trained Reasoning Language Models for Looping",
+      "authors": [
+        "Miles Williams",
+        "Rui Li",
+        "Young D. Kwon",
+        "Stylianos I. Venieris"
+      ],
+      "published_date": "2026-12-30T18:00:00Z",
+      "updated_date": "2026-12-30T18:00:00Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "abstract": "Looping offers a parameter-efficient approach for scaling language models. Through repeatedly applying a range of layers in latent space, the computational depth of the model can be expanded without increasing the model size. However, prior work primarily focuses on either training looped language models from scratch or adapting pre-trained base models. Training from scratch requires enormous computational resources, while adapting base models fails to meet the performance of post-trained models. Instead, we present Reprise, a novel approach to convert existing language models into looped models. To the best of our knowledge, this is the first approach to adapt existing post-trained reasoning language models into looped models that outperform them on challenging reasoning tasks. Reprise comprises (1) Loop Residual Injection, an architectural mechanism to enable looping within existing models, and (2) Initial-policy Distillation, a training method to adapt models via distillation on their own reasoning traces. Across a diverse suite of reasoning benchmarks, our approach improves average accuracy by 10.5 points over Qwen3-0.6B and 5.0 points over Qwen3-1.7B.",
+      "url": "https://arxiv.org/abs/2612.48999v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48999v1",
+      "relevance_score": 0.674,
+      "processed_date": "2026-12-31",
+      "summary": "However, prior work primarily focuses on either training looped language models from scratch or adapting pre-trained base models. Instead, we present Reprise, a novel approach to convert existing language models into looped models. Instead, we present Reprise, a novel approach to convert existing language models into looped models. Across a diverse suite of reasoning benchmarks, our approach improves average accuracy by 10.5 points over Qwen3-0.6B and 5.0 points over Qwen3-1.7B. Looping offers a parameter-efficient approach for scaling language models. Through repeatedly applying a range of layers in latent space, the computational depth of the model can be expanded without increasing the model size.",
+      "key_concepts": [
+        "Accuracy Points",
+        "Adapting Base",
+        "Adapting Pre-trained",
+        "Applying Range",
+        "Architectural Mechanism"
+      ],
+      "insights": {
+        "problem": "However, prior work primarily focuses on either training looped language models from scratch or adapting pre-trained base models.",
+        "approach": "Instead, we present Reprise, a novel approach to convert existing language models into looped models.",
+        "key_innovation": "Instead, we present Reprise, a novel approach to convert existing language models into looped models.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Training from scratch requires enormous computational resources, while adapting base models fails to meet the performance of post-trained models."
+      },
+      "primary_topic": "Artificial Intelligence"
     }
   ]
 }
