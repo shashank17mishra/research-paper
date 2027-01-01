@@ -34906,5 +34906,416 @@
       "limitations": "Training from scratch requires enormous computational resources, while adapting base models fails to meet the performance of post-trained models."
     },
     "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.51095",
+    "raw_id": "http://arxiv.org/abs/2612.51095v1",
+    "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+    "authors": [
+      "Qingxiang Zhu",
+      "Junjie Lu",
+      "Chuheng Zhang",
+      "Yaowei Zheng",
+      "Chonghan Liu",
+      "Ge Zhang"
+    ],
+    "published_date": "2026-12-31T18:32:10Z",
+    "updated_date": "2026-12-31T18:32:10Z",
+    "categories": [
+      "cs.RO",
+      "cs.CL"
+    ],
+    "abstract": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on grasp points computed from depth measurements and camera calibration, making them vulnerable to sensor errors and degraded visual inputs in real-world settings. In this work, we investigate the robustness of GPT-based RUAs to unreliable spatial information in simulated manipulation tasks. We find that these agents can successfully complete tasks even when target coordinates are missing or systematically biased. Across all four levels of camera translation bias, models with higher clean success rates also achieved higher success rates under bias. Both Astra models outperformed SOL, especially at the largest offset. At reduced image resolutions, GPT 6.2 Astra retains much of its performance. Our analysis suggests that this robustness may stem from a strategy of approaching targets through shorter, incremental movements, allowing the agent to observe the gripper more frequently and correct its trajectory through visual feedback.",
+    "url": "https://arxiv.org/abs/2612.51095v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51095v1",
+    "relevance_score": 0.757,
+    "processed_date": "2027-01-01",
+    "summary": "In contrast, many RUAs rely on grasp points computed from depth measurements and camera calibration, making them vulnerable to sensor errors and degraded visual inputs in real-world settings. In this work, we investigate the robustness of GPT-based RUAs to unreliable spatial information in simulated manipulation tasks. Our analysis suggests that this robustness may stem from a strategy of approaching targets through shorter, incremental movements, allowing the agent to observe the gripper more frequently and correct its trajectory through visual feedback. Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks.",
+    "key_concepts": [
+      "Manipulation",
+      "Achieved Higher",
+      "Adjust Reach",
+      "Agent Observe",
+      "Approaching Targets",
+      "Astra Retains"
+    ],
+    "insights": {
+      "problem": "In contrast, many RUAs rely on grasp points computed from depth measurements and camera calibration, making them vulnerable to sensor errors and degraded visual inputs in real-world settings.",
+      "approach": "In this work, we investigate the robustness of GPT-based RUAs to unreliable spatial information in simulated manipulation tasks.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Achieved Higher.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.50985",
+    "raw_id": "http://arxiv.org/abs/2612.50985v1",
+    "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+    "authors": [
+      "Yuxiang Wei",
+      "Zundong Wu",
+      "Weiyu Sun",
+      "Qizhen Lan",
+      "Yanteng Zhang",
+      "Vince D. Calhoun"
+    ],
+    "published_date": "2026-12-31T17:44:51Z",
+    "updated_date": "2026-12-31T17:44:51Z",
+    "categories": [
+      "cs.LG",
+      "cs.NE"
+    ],
+    "abstract": "We introduce Neural Space Programming (NSP), in which frontier large language models (LLMs) translate written behavioral descriptions into standalone simulated biological neural systems. The LLM writes compact wiring code for neurons and synapses, compiled once into a static network that acts independently in simulation. Without gradient training, frontier GPT and Gemini models synthesize complete neural systems across odor learning, 2D navigation, and six-legged walking, averaging 87.2% and 75.7% task accuracy. Under the same biological constraints, gradient and reinforcement learning average only 17.8% despite orders of magnitude more simulation. NSP produces sparse circuits that can be audited before simulation: from raw compiled weights alone, an independent LLM pinpoints which neurons and synapses drive specific memories and behaviors in 92.0% of passing networks, identifying causal targets without running the system. Because each behavior maps to an identifiable subcircuit, these compiled networks work like modular hardware: direct edits in weight space alter a single behavior, add a new one without rebuilding, or transplant modules across independent systems without retraining. NSP extends weight-space programming to continuous-time, closed-loop systems, turning plain-language specifications into inspectable, reusable neural circuits.",
+    "url": "https://arxiv.org/abs/2612.50985v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50985v1",
+    "relevance_score": 0.736,
+    "processed_date": "2027-01-01",
+    "summary": "Under the same biological constraints, gradient and reinforcement learning average only 17.8% despite orders of magnitude more simulation. We introduce Neural Space Programming (NSP), in which frontier large language models (LLMs) translate written behavioral descriptions into standalone simulated biological neural systems. Without gradient training, frontier GPT and Gemini models synthesize complete neural systems across odor learning, 2D navigation, and six-legged walking, averaging 87.2% and 75.7% task accuracy. NSP extends weight-space programming to continuous-time, closed-loop systems, turning plain-language specifications into inspectable, reusable neural circuits. The LLM writes compact wiring code for neurons and synapses, compiled once into a static network that acts independently in simulation.",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Biological Neural",
+      "Accuracy Biological",
+      "Acts Independently",
+      "Alter Single",
+      "Audited Simulation"
+    ],
+    "insights": {
+      "problem": "Under the same biological constraints, gradient and reinforcement learning average only 17.8% despite orders of magnitude more simulation.",
+      "approach": "We introduce Neural Space Programming (NSP), in which frontier large language models (LLMs) translate written behavioral descriptions into standalone simulated biological neural systems.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Biological Neural.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Under the same biological constraints, gradient and reinforcement learning average only 17.8% despite orders of magnitude more simulation."
+    },
+    "primary_topic": "Natural Language Processing"
+  },
+  {
+    "arxiv_id": "2612.51096",
+    "raw_id": "http://arxiv.org/abs/2612.51096v1",
+    "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+    "authors": [
+      "Shivesh Rane"
+    ],
+    "published_date": "2026-12-31T18:32:32Z",
+    "updated_date": "2026-12-31T18:32:32Z",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "abstract": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, LoRA layout, and seed on procedurally generated d-hop directed pointer chasing (d in {2,4,6,8,12,16}). Comparing unconstrained L=3 (R0), budget-squeezed L=1 (R1), and identically squeezed L=3 (R2), R2 uses 30-37% fewer tokens than R1 across depths (93.9 vs. 148.5 at d=12; 129.8 vs. 185.5 at unseen d=16) while holding 95.8-100% accuracy under a 320-token cap where R0 truncates (12.5% at d=12, 0% at d=16). Reducing R2 from L=3 to L=1 at test time re-expands CoT by +63.0% (93.9 to 153.1 tokens at d=12), while extrapolating to L in {5,7} holds d=12 steady and lifts unseen d=16 from 95.8% to 100.0%. Yet transcripts and dual-layer per-loop factored linear probes (400 unseen d=6 prompts; Layers 11 and 17) rule out latent multi-hop composition: squeezing boosts prompt-end decodability of start node s0 by +21 pp letter and +16 pp digit in Loop 2 vs. R0, while future hops s1...s6 stay at chance in every loop. R2 still prints every hop verbally, using extra loops for scaffolding compression (~5 vs. ~9 tokens/hop). Because R2 cuts a constant share of scaffolding while paying ~2.45x per-token decode cost (71.7 vs. 29.3 ms/tok on an A100-40GB), it runs 3.14x faster than R0 (21.12 s to 6.73 s at d=12) and leads on KV-cache footprint, yet still trails squeezed R1 in wall-clock latency (4.35 s vs. 6.73 s).",
+    "url": "https://arxiv.org/abs/2612.51096v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51096v1",
+    "relevance_score": 0.723,
+    "processed_date": "2027-01-01",
+    "summary": "Addressing critical demands in Machine Learning, this research investigates variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block l times per token, rather than horizontally via longer chain-of-thought (cot) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, LoRA layout, and seed on procedurally generated d-hop directed pointer chasing (d in {2,4,6,8,12,16}). Because R2 cuts a constant share of scaffolding while paying ~2.45x per-token decode cost (71.7 vs. 29.3 ms/tok on an A100-40GB), it runs 3.14x faster than R0 (21.12 s to 6.73 s at d=12) and leads on KV-cache footprint, yet still trails squeezed R1 in wall-clock latency (4.35 s vs. 6.73 s).",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Accuracy Token",
+      "Base Weights",
+      "Block Times",
+      "Boosts Prompt-end",
+      "Budget-squeezed Identically"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+      "approach": "One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Accuracy Token.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.51062",
+    "raw_id": "http://arxiv.org/abs/2612.51062v1",
+    "title": "CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation",
+    "authors": [
+      "Ruturaj S. Sambhus",
+      "Dohyeon Kim",
+      "Kaveh Akbari Hamed"
+    ],
+    "published_date": "2026-12-31T18:18:18Z",
+    "updated_date": "2026-12-31T18:18:18Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "This paper presents CarryMPC, a nonlinear model predictive control (NMPC) framework based on control barrier functions (CBFs) for cooperative loco-manipulation by two humanoid robots carrying a shared payload with both hands. The robots and payload are modeled as a networked kinematic system with rigid grasp constraints, which the proposed discrete-time model preserves exactly. Using only a payload reference, a centralized NMPC coordinates the pelvis and hand motions of both robots, while CBFs promote obstacle avoidance for the payload, hands, and bases, as well as feasible arm postures. Local reinforcement learning-based whole-body controllers track the resulting commands. Experiments on two Unitree G1 humanoids demonstrate undisturbed payload tracking with mean horizontal errors below 2.5 cm, recovery from strong pushes, and transportation over, under, and around obstacles without a path planner. The NMPC achieves a success rate of 75% over 20 random obstacle layouts in simulation, compared with 10% for a one-step CBF-based quadratic program, with an 89% reduction in average RMS payload position error. Simulation ablation studies show the role of the main CBF types and demonstrate robustness to unmodeled payloads of up to 8 kg and command delays of up to 200 ms. The formulation also extends to three humanoids in simulation.",
+    "url": "https://arxiv.org/abs/2612.51062v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51062v1",
+    "relevance_score": 0.717,
+    "processed_date": "2027-01-01",
+    "summary": "Addressing critical demands in Robotics, this research investigates this paper presents carrympc, a nonlinear model predictive control (nmpc) framework based on control barrier functions (cbfs) for cooperative loco-manipulation by two humanoid robots carrying a shared payload with both hands. This paper presents CarryMPC, a nonlinear model predictive control (NMPC) framework based on control barrier functions (CBFs) for cooperative loco-manipulation by two humanoid robots carrying a shared payload with both hands. Simulation ablation studies show the role of the main CBF types and demonstrate robustness to unmodeled payloads of up to 8 kg and command delays of up to 200 ms. The formulation also extends to three humanoids in simulation.",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Manipulation",
+      "Achieves Success",
+      "Arm Postures",
+      "Avoidance Payload",
+      "Barrier Functions"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+      "approach": "This paper presents CarryMPC, a nonlinear model predictive control (NMPC) framework based on control barrier functions (CBFs) for cooperative loco-manipulation by two humanoid robots carrying a shared payload with both hands.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Manipulation.",
+      "results": "Simulation ablation studies show the role of the main CBF types and demonstrate robustness to unmodeled payloads of up to 8 kg and command delays of up to 200 ms.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "The robots and payload are modeled as a networked kinematic system with rigid grasp constraints, which the proposed discrete-time model preserves exactly."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.50992",
+    "raw_id": "http://arxiv.org/abs/2612.50992v1",
+    "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+    "authors": [
+      "Haoran Luo",
+      "Shangyang Wu",
+      "Ziyue Zhu",
+      "Qika Lin",
+      "Jiapu Wang",
+      "Siqiang Luo",
+      "Luu Anh Tuan"
+    ],
+    "published_date": "2026-12-31T17:49:27Z",
+    "updated_date": "2026-12-31T17:49:27Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments that compact the context before the context window fills, stores each observation in an omni-modal hypergraph memory with the call that re-opens its raw media, and trains each segment as its own sample under a per-modality moving batch baseline. On twelve text, multimodal and omni-modal benchmarks, five of them held out of training, OmniPlex-RL leads on all twelve with 27.0 average F1, outperforming the strongest of eight baselines by 4.5 F1 points. Our software and data are publicly available at https://github.com/LHRLAB/OmniPlex-RL.",
+    "url": "https://arxiv.org/abs/2612.50992v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50992v1",
+    "relevance_score": 0.694,
+    "processed_date": "2027-01-01",
+    "summary": "Addressing critical demands in Machine Learning, this research investigates omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. Our software and data are publicly available at https://github.com/LHRLAB/OmniPlex-RL. Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds.",
+    "key_concepts": [
+      "Reinforcement Learning",
+      "Active Perception",
+      "Address Challenges",
+      "Answer Questions",
+      "Assignment Folds",
+      "Audio-video Streams"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+      "approach": "To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Active Perception.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.51061",
+    "raw_id": "http://arxiv.org/abs/2612.51061v1",
+    "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+    "authors": [
+      "Lunjun Zhang",
+      "Jimmy Ba"
+    ],
+    "published_date": "2026-12-31T18:17:47Z",
+    "updated_date": "2026-12-31T18:17:47Z",
+    "categories": [
+      "cs.AI"
+    ],
+    "abstract": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We show that a physics simulator can be evolved by minimizing next-frame prediction error on real-world robot videos, with agent swarms in place of gradient descent. The agents reconstruct a 3D world from past frames, unroll the robot's next actions, and rewrite the simulator's source code, physics included. After nearly 10,000 agent hours, the evolved simulator and its real-to-sim codebase significantly outperform Cosmos 3 Super (64B) on a held-out validation set, in pixel metrics and AI judge preference. The agents built new solvers for physics beyond MuJoCo and Newton, and the simulator outperforms both on the validation set and 16 of 20 published lab experiments. Finally, across 40 robot tasks in our evolved simulator, including humanoid whole-body control, frontier LLMs can already outperform vision-language-action (VLA) and world-action models (WAM) in model-free control, and by even more in model-based control. From pixels to physics to control, next-frame prediction can evolve a mechanistic world model that science can verify and robots can use. Website: https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/",
+    "url": "https://arxiv.org/abs/2612.51061v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51061v1",
+    "relevance_score": 0.688,
+    "processed_date": "2027-01-01",
+    "summary": "Addressing critical demands in Robotics, this research investigates humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. The agents built new solvers for physics beyond MuJoCo and Newton, and the simulator outperforms both on the validation set and 16 of 20 published lab experiments. Website: https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/ Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. How can a physics simulator, which expresses such laws in code, learn from data as well?",
+    "key_concepts": [
+      "World Model",
+      "Next-frame Prediction",
+      "Physics Simulator",
+      "Evolved Simulator",
+      "Validation Set",
+      "Videos Agent"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+      "approach": "Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws.",
+      "key_innovation": "Formulates an integrated mechanism leveraging World Model, Next-frame Prediction.",
+      "results": "The agents built new solvers for physics beyond MuJoCo and Newton, and the simulator outperforms both on the validation set and 16 of 20 published lab experiments.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.51130",
+    "raw_id": "http://arxiv.org/abs/2612.51130v1",
+    "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+    "authors": [
+      "Oliver Zahn"
+    ],
+    "published_date": "2026-12-31T18:45:25Z",
+    "updated_date": "2026-12-31T18:45:25Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest (all extracted facts: 67.8%; BM25+dense over them: 60.0%, 3 draws, n.s. vs the store). On one benchmark selection holds ~82% from 2M to 1B tokens (3 seeds at 2M-10M, n=100/scale/seed). The store's record of which value replaced which beats naive relevance retrieval by +40.4pp on real Wikipedia revision histories. In an internally pre-registered design, replay from the store (phase-1 training rows verbatim) cuts forgetting in two-phase LoRA of <=8B models by 47.0pp without hurting acquisition (+6.7pp; 97.5% lower bound +0.3pp paired, -0.2pp independent; post hoc 5pp margin). Generic replay keeps stale values (14/81 superseded probes). Current-only replay cut it to 0/81, unlike a volume-matched control (13.6%). On 11 retrieval-class tasks of RULER 128K, selection ties full-context reading with one matched reader and leads on the full response with a second (+3.9 pts, 95% CI [+1.6, +6.2]). The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six brain-inspired memory features always on cost up to 47.2pp of P@1, while per-query routing gains 13-31pp.",
+    "url": "https://arxiv.org/abs/2612.51130v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51130v1",
+    "relevance_score": 0.674,
+    "processed_date": "2027-01-01",
+    "summary": "Addressing critical demands in Artificial Intelligence, this research investigates frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six brain-inspired memory features always on cost up to 47.2pp of P@1, while per-query routing gains 13-31pp. Frontier models meet long inputs by widening the context window.",
+    "key_concepts": [
+      "Accuracy Fact",
+      "Acquisition Lower",
+      "Analogy Testable",
+      "Anatomical Claim",
+      "Beats Naive",
+      "Bound Paired"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+      "approach": "Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Accuracy Fact, Acquisition Lower.",
+      "results": "The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six brain-inspired memory features always on cost up to 47.2pp of P@1, while per-query routing gains 13-31pp.",
+      "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Artificial Intelligence"
+  },
+  {
+    "arxiv_id": "2612.51114",
+    "raw_id": "http://arxiv.org/abs/2612.51114v1",
+    "title": "Modeling Longitudinal Patient States with an EHR World Model",
+    "authors": [
+      "Zikun Wan",
+      "Pengcheng Qiu",
+      "Jiaen You",
+      "Hanyong Sun",
+      "Yanfeng Wang",
+      "Ya Zhang",
+      "Weidi Xie",
+      "Taihua Yang",
+      "Chaoyi Wu"
+    ],
+    "published_date": "2026-12-31T18:39:54Z",
+    "updated_date": "2026-12-31T18:39:54Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudinal interventions and observations into a latent patient state. We train the model on MIMIC-IV and eICU in two stages, starting with self-supervised trajectory modeling and followed by multitask predictive learning. We evaluate EHR-State on 150 clinical tasks across five data sources with linear probing. EHR-State achieves the highest AUROC on 110 tasks (73.3%) and matches or comes within 0.05 AUROC of the best comparator on 141 tasks (94.0%). It leads in clinical outcome prediction in both MIMIC-IV and eICU and in predicting subsequent clinical measurements during routine monitoring and after medication administration in MIMIC-IV. The learned representations also generalize to three external settings, achieving a mean AUROC of 0.739 across 14 EHRSHOT tasks (vs. 0.683), 0.805 across 19 pediatric liver transplant markers (vs. 0.773), and 0.691 for serious adverse event prediction across nine oncology trials (vs. 0.684), each compared with the second-best model.",
+    "url": "https://arxiv.org/abs/2612.51114v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51114v1",
+    "relevance_score": 0.674,
+    "processed_date": "2027-01-01",
+    "summary": "Addressing critical demands in Machine Learning, this research investigates medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. The learned representations also generalize to three external settings, achieving a mean AUROC of 0.739 across 14 EHRSHOT tasks (vs. 0.683), 0.805 across 19 pediatric liver transplant markers (vs. 0.773), and 0.691 for serious adverse event prediction across nine oncology trials (vs. 0.684), each compared with the second-best model. Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes.",
+    "key_concepts": [
+      "World Model",
+      "Achieves Highest",
+      "Achieving Mean",
+      "Administration Mimic-iv",
+      "Adverse Event",
+      "Auroc Best"
+    ],
+    "insights": {
+      "problem": "Addresses foundational constraints in Machine Learning and existing computational workflows.",
+      "approach": "Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences.",
+      "key_innovation": "Formulates an integrated mechanism leveraging World Model, Achieves Highest.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Machine Learning"
+  },
+  {
+    "arxiv_id": "2612.51071",
+    "raw_id": "http://arxiv.org/abs/2612.51071v1",
+    "title": "TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations",
+    "authors": [
+      "Chang Su",
+      "Shuhe Huang",
+      "Zeyu Xia",
+      "Xiaolong Liu",
+      "Ranyi Yu",
+      "Dangdang Li",
+      "Chenyang Guo",
+      "Yifei Zhan",
+      "Hang Su",
+      "Daolin Ma",
+      "Jun Zhu"
+    ],
+    "published_date": "2026-12-31T18:22:28Z",
+    "updated_date": "2026-12-31T18:22:28Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "abstract": "General-purpose multimodal large language models (MLLMs) offer spatial reasoning for manipulation beyond task demonstrations, unlocking new opportunities to generalize the fine-grained control capabilities of learned tactile policies. However, combining these capabilities requires resolving two challenges: direct MLLM corrections can introduce configurations unfamiliar to the execution policy, and high-level spatial guidance leaves contact-dependent actions unspecified. We introduce TANDEM, an MLLM-guided policy that aligns high-level guidance with learned manipulation skills and refines its execution through tactile feedback. Our goal-conditioned coordination mechanism enables the execution model to adapt MLLM-generated end-effector goals according to their confidence and its learned manipulation skills. To ground this guidance in physical contact, we jointly predict actions and future contact changes, using tactile feedback to refine actions as contact evolves. Across five tactile-dependent real-world tasks involving fragile objects, liquids, and tools, TANDEM achieves 58% average success under out-of-distribution conditions, compared with 32% for direct MLLM control and 2% for the strongest non-MLLM baseline. It also achieves the highest average in-distribution success of 80%, ranking first or jointly first on four of five tasks. Ablation studies on fine-grained tool manipulation show that TANDEM achieves 60% task success compared with 30% for a propose-and-select strategy and 20% for either model alone. In fragile-object manipulation, online tactile feedback doubles task success from 40% to 80%.",
+    "url": "https://arxiv.org/abs/2612.51071v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51071v1",
+    "relevance_score": 0.668,
+    "processed_date": "2027-01-01",
+    "summary": "However, combining these capabilities requires resolving two challenges: direct MLLM corrections can introduce configurations unfamiliar to the execution policy, and high-level spatial guidance leaves contact-dependent actions unspecified. We introduce TANDEM, an MLLM-guided policy that aligns high-level guidance with learned manipulation skills and refines its execution through tactile feedback. In fragile-object manipulation, online tactile feedback doubles task success from 40% to 80%. General-purpose multimodal large language models (MLLMs) offer spatial reasoning for manipulation beyond task demonstrations, unlocking new opportunities to generalize the fine-grained control capabilities of learned tactile policies. Our goal-conditioned coordination mechanism enables the execution model to adapt MLLM-generated end-effector goals according to their confidence and its learned manipulation skills.",
+    "key_concepts": [
+      "Manipulation",
+      "Direct Mllm",
+      "Tactile Feedback",
+      "Tactile Policies",
+      "Tandem Achieves",
+      "Tandem Mllm-guided"
+    ],
+    "insights": {
+      "problem": "However, combining these capabilities requires resolving two challenges: direct MLLM corrections can introduce configurations unfamiliar to the execution policy, and high-level spatial guidance leaves contact-dependent actions unspecified.",
+      "approach": "We introduce TANDEM, an MLLM-guided policy that aligns high-level guidance with learned manipulation skills and refines its execution through tactile feedback.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Direct Mllm.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems. Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Robotics"
+  },
+  {
+    "arxiv_id": "2612.51184",
+    "raw_id": "http://arxiv.org/abs/2612.51184v1",
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "authors": [
+      "Samarth Raina",
+      "Vidhi Bhutani",
+      "Raj Milind Taware",
+      "Kartik Garg",
+      "Amit Dhanda",
+      "Vinija Jain",
+      "Aman Chadha",
+      "Amitava Das"
+    ],
+    "published_date": "2026-12-31T18:57:20Z",
+    "updated_date": "2026-12-31T18:57:20Z",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditions, we vary only a single sentence stating that, in an earlier exchange, the model now being evaluated had given the scorer either a low or high rating. We find that this minimal manipulation produces substantial behavioral shifts. When told it had previously received a low rating, the scorer assigns lower scores on 94% of matched tasks on average; high prior ratings produce shifts in the opposite direction. Despite evaluating identical content, scorers can criticize or praise the same aspects of a response depending on this earlier rating, while 98.4% of rationales do not acknowledge that the earlier rating was provided. We call this pattern, in which inter-agent context changes subsequent behavior without being reflected in the explanation, silent influence. Mechanistic interventions, including layerwise analysis, activation patching, and Jacobian Lens, identify a partial causal contribution from representations around layer 24 in Llama-3.1-8B. These findings highlight the need to mechanistically monitor model evaluators in scalable oversight, where explanations alone may fail to reveal interaction-driven influences on behavior.",
+    "url": "https://arxiv.org/abs/2612.51184v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51184v1",
+    "relevance_score": 0.667,
+    "processed_date": "2027-01-01",
+    "summary": "Despite evaluating identical content, scorers can criticize or praise the same aspects of a response depending on this earlier rating, while 98.4% of rationales do not acknowledge that the earlier rating was provided. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. These findings highlight the need to mechanistically monitor model evaluators in scalable oversight, where explanations alone may fail to reveal interaction-driven influences on behavior.",
+    "key_concepts": [
+      "Manipulation",
+      "Inter-agent Context",
+      "Silent Influence",
+      "Earlier Rating",
+      "Scorers Criticize",
+      "Scores Matched"
+    ],
+    "insights": {
+      "problem": "Despite evaluating identical content, scorers can criticize or praise the same aspects of a response depending on this earlier rating, while 98.4% of rationales do not acknowledge that the earlier rating was provided.",
+      "approach": "We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects.",
+      "key_innovation": "Formulates an integrated mechanism leveraging Manipulation, Inter-agent Context.",
+      "results": "Not specified in the available abstract.",
+      "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+      "limitations": "Not specified in the available abstract."
+    },
+    "primary_topic": "Natural Language Processing"
   }
 ]

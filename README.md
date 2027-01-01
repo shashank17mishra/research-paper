@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[31 December 2026 Report](reports/2026/12/31/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[01 January 2027 Report](reports/2027/01/01/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2026/12/31/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2027/01/01/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2026/12/31/infographic.png)](reports/2026/12/31/infographic.png)
+[![Daily Infographic](reports/2027/01/01/infographic.png)](reports/2027/01/01/infographic.png)
 
 ---
 
@@ -25,9 +25,9 @@
 | Metric | Count |
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
-| **Artificial Intelligence (AI)** | `6` |
-| **Machine Learning (ML)** | `6` |
-| **Robotics** | `6` |
+| **Artificial Intelligence (AI)** | `5` |
+| **Machine Learning (ML)** | `5` |
+| **Robotics** | `4` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Reprise: Adapting Post-Trained Reasoning Language Models for Looping** | `Artificial Intelligence` | `0.67` | [arXiv](https://arxiv.org/abs/2612.48999v1) |
-| 2 | **Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Rob...** | `Artificial Intelligence` | `0.67` | [arXiv](https://arxiv.org/abs/2612.49009v1) |
-| 3 | **QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Pol...** | `Machine Learning` | `0.69` | [arXiv](https://arxiv.org/abs/2612.49114v1) |
-| 4 | **Towards Generalizable and Explainable End-to-End Sensor Self-Calibration...** | `Machine Learning` | `0.70` | [arXiv](https://arxiv.org/abs/2612.49116v1) |
-| 5 | **GraphSim: A Library for GNN-based Rigid-Body Physics Prediction** | `Robotics` | `0.72` | [arXiv](https://arxiv.org/abs/2612.49119v1) |
+| 1 | **Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior** | `Natural Language Processing` | `0.67` | [arXiv](https://arxiv.org/abs/2612.51184v1) |
+| 2 | **TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond D...** | `Robotics` | `0.67` | [arXiv](https://arxiv.org/abs/2612.51071v1) |
+| 3 | **Modeling Longitudinal Patient States with an EHR World Model** | `Machine Learning` | `0.67` | [arXiv](https://arxiv.org/abs/2612.51114v1) |
+| 4 | **Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual...** | `Artificial Intelligence` | `0.67` | [arXiv](https://arxiv.org/abs/2612.51130v1) |
+| 5 | **Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms** | `Robotics` | `0.69` | [arXiv](https://arxiv.org/abs/2612.51061v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `808`
-- **Total Operational Runs**: `93 days`
+- **Total Papers Analyzed**: `818`
+- **Total Operational Runs**: `94 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
