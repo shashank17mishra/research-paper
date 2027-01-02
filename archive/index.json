@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T07:56:40.044935",
-  "total_entries": 818,
+  "updated_at": "2027-01-02T07:35:19.399103",
+  "total_entries": 828,
   "months": [
     "2026-12",
     "2026-11",
@@ -35325,6 +35325,409 @@
         "limitations": "Not specified in the available abstract."
       },
       "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.51084",
+      "raw_id": "http://arxiv.org/abs/2612.51084v1",
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "authors": [
+        "Zhenyu Wang",
+        "Shahriar Nirjon"
+      ],
+      "published_date": "2026-12-31T18:28:11Z",
+      "updated_date": "2026-12-31T18:28:11Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "abstract": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below which switching processors between prefill and decoding reduces end-to-end latency. For a fixed output length and a handoff delay that grows linearly with prompt length, we identify the range of prompt lengths that favor switching. We further bound the additional latency due to output length prediction errors and characterize when the selected execution strategy remains optimal. To assess the sensitivity of these decisions to throughput uncertainty, we derive a worst-case handoff threshold under bounded variations. Applying this analysis to published measurements across 20 model--device configurations, we find that 19 have a positive handoff threshold under nominal conditions, with 16 retaining a positive threshold under hypothetical throughput variations of \\pm 5\\%. We connect these analytical insights to inference techniques including weight representation, compute kernels, memory management, speculative decoding, and scheduling. Comparisons within published studies illustrate the role of numerical precision in processor selection, the influence of kernel design on the benefits of key--value (KV) cache compression, and the ability of chunked prefill to balance first-token and inter-token latency.",
+      "url": "https://arxiv.org/abs/2612.51084v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51084v1",
+      "relevance_score": 0.654,
+      "processed_date": "2027-01-02",
+      "summary": "Addressing critical demands in Natural Language Processing, this research investigates on the same phone, a language model can process a prompt faster on the gpu and generate subsequent tokens faster on the cpu. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Comparisons within published studies illustrate the role of numerical precision in processor selection, the influence of kernel design on the benefits of key--value (KV) cache compression, and the ability of chunked prefill to balance first-token and inter-token latency.",
+      "key_concepts": [
+        "Large Language Model",
+        "Analytical Insights",
+        "Analyze Computation",
+        "Handoff Threshold",
+        "Output Length",
+        "Throughput Uncertainty Derive"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+        "approach": "On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Analytical Insights.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.51029",
+      "raw_id": "http://arxiv.org/abs/2612.51029v1",
+      "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+      "authors": [
+        "Saqib Alam Ansari",
+        "Jaya Sreevalsan-Nair",
+        "Atef Abdrabou"
+      ],
+      "published_date": "2026-12-31T18:06:40Z",
+      "updated_date": "2026-12-31T18:06:40Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively. Point-level fusion usually samples the image at one calibrated projection in metric space, but the fusion can misregister a point with an adjacent surface near inter-class boundaries and occlusions. We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR point cloud segmentation in which the initial fused RGB image--LiDAR point multimodal feature predicts a bounded offset for a second bilinear read from a shared image feature map. A scalar-weighted residual update integrates the new feature without another image-encoder pass. ARISA is a lightweight model that attains foreground mIoUs of 0.784 on UAVScenes and 0.705 on simulated SynDrone. Test-time interventions and boundary-distance analysis show that ARISA uses its point-specific offsets most discriminatively near semantic boundaries.",
+      "url": "https://arxiv.org/abs/2612.51029v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51029v1",
+      "relevance_score": 0.654,
+      "processed_date": "2027-01-02",
+      "summary": "Addressing critical demands in Computer Vision, this research investigates uav lidar and its co-registered rgb imagery provide geometric structure and complementary appearance cues, respectively. We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR point cloud segmentation in which the initial fused RGB image--LiDAR point multimodal feature predicts a bounded offset for a second bilinear read from a shared image feature map. Test-time interventions and boundary-distance analysis show that ARISA uses its point-specific offsets most discriminatively near semantic boundaries. UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively. Point-level fusion usually samples the image at one calibrated projection in metric space, but the fusion can misregister a point with an adjacent surface near inter-class boundaries and occlusions.",
+      "key_concepts": [
+        "Point Cloud",
+        "Adaptive Residual",
+        "Adjacent Surface",
+        "Appearance Cues",
+        "Arisa LIDAR",
+        "Arisa Lightweight"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Computer Vision and existing computational workflows.",
+        "approach": "We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR point cloud segmentation in which the initial fused RGB image--LiDAR point multimodal feature predicts a bounded offset for a second bilinear read from a shared image feature map.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Point Cloud, Adaptive Residual.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Computer Vision"
+    },
+    {
+      "arxiv_id": "2612.51005",
+      "raw_id": "http://arxiv.org/abs/2612.51005v1",
+      "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+      "authors": [
+        "Xin Xing",
+        "William Gasper",
+        "Zhikai Chi",
+        "Megan B. Wachsmann",
+        "Matteo Ligorio",
+        "Dario Ghersi"
+      ],
+      "published_date": "2026-12-31T17:54:14Z",
+      "updated_date": "2026-12-31T17:54:14Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "abstract": "Digital pathology has the potential to transform clinical practice by enabling quantitative, reproducible characterization of tissue architecture from hematoxylin and eosin (H&E) stained whole-slide images (WSIs). However, progress in semantic segmentation -- a key step for many downstream analyses -- has been limited by the scarcity of large, densely annotated, and expertly curated datasets. This limitation is particularly acute in pancreatic ductal adenocarcinoma (PDAC), a highly lethal cancer type where accurate characterization of tumor architecture is critical for understanding disease progression and informing clinical workflows and decision-making. We introduce DeepSeg Human-Curated PDAC (DHCP), the first large-scale, multi-class, expert-curated segmentation dataset for PDAC histology. DHCP comprises 223 WSIs from 168 patients, drawn from the publicly available CPTAC-PDA cohort and a neoadjuvant-treated cohort, and is released as 75,519 non-overlapping 1024x1024 tiles with pixel-level labels for tumor, artery, vessel, nerve, and additional tissue classes, totaling 144,474 annotated structures. To enable exhaustive annotation at WSI scale, we developed a human-in-the-loop pipeline that combines automated segmentation with expert-guided refinement. Using DHCP, we benchmark a representative set of segmentation models, including U-Net, DeepLabV3+, SegFormer, and SwinUNet, as well as two foundation models: the medical foundation model MedSAM2, evaluated under both prompt-free and point-prompt settings, and the pathology-specific foundation model PathSegmentor. Upon publication, we will release the dataset, patient-level splits, baseline models, and evaluation code to support research in WSI segmentation and advance computational pathology.",
+      "url": "https://arxiv.org/abs/2612.51005v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51005v1",
+      "relevance_score": 0.654,
+      "processed_date": "2027-01-02",
+      "summary": "However, progress in semantic segmentation -- a key step for many downstream analyses -- has been limited by the scarcity of large, densely annotated, and expertly curated datasets. We introduce DeepSeg Human-Curated PDAC (DHCP), the first large-scale, multi-class, expert-curated segmentation dataset for PDAC histology. This limitation is particularly acute in pancreatic ductal adenocarcinoma (PDAC), a highly lethal cancer type where accurate characterization of tumor architecture is critical for understanding disease progression and informing clinical workflows and decision-making. This limitation is particularly acute in pancreatic ductal adenocarcinoma (PDAC), a highly lethal cancer type where accurate characterization of tumor architecture is critical for understanding disease progression and informing clinical workflows and decision-making.",
+      "key_concepts": [
+        "Foundation Model",
+        "Advance Computational",
+        "Analyses Limited",
+        "Annotated Expertly",
+        "Annotated Structures",
+        "Understanding Disease"
+      ],
+      "insights": {
+        "problem": "However, progress in semantic segmentation -- a key step for many downstream analyses -- has been limited by the scarcity of large, densely annotated, and expertly curated datasets.",
+        "approach": "We introduce DeepSeg Human-Curated PDAC (DHCP), the first large-scale, multi-class, expert-curated segmentation dataset for PDAC histology.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Foundation Model, Advance Computational.",
+        "results": "Not specified in the available abstract.",
+        "applications": "High-resolution real-time visual perception, automated 3D reconstruction, and embodied vision.",
+        "limitations": "This limitation is particularly acute in pancreatic ductal adenocarcinoma (PDAC), a highly lethal cancer type where accurate characterization of tumor architecture is critical for understanding disease progression and informing clinical workflows and decision-making."
+      },
+      "primary_topic": "Computer Vision"
+    },
+    {
+      "arxiv_id": "2612.51000",
+      "raw_id": "http://arxiv.org/abs/2612.51000v1",
+      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+      "authors": [
+        "Haoran Luo",
+        "Yifan Zhu",
+        "Mohan Zhu",
+        "Kaiwen Xue",
+        "Fangyu Hao",
+        "Yu Feng",
+        "Luu Anh Tuan"
+      ],
+      "published_date": "2026-12-31T17:52:14Z",
+      "updated_date": "2026-12-31T17:52:14Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin of 9.5 points over the strongest. Our software and data are publicly available at https://github.com/LHRLAB/SuperMem.",
+      "url": "https://arxiv.org/abs/2612.51000v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51000v1",
+      "relevance_score": 0.654,
+      "processed_date": "2027-01-02",
+      "summary": "Addressing critical demands in Natural Language Processing, this research investigates long-term memory lets a frozen large language model (llm) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. Our software and data are publicly available at https://github.com/LHRLAB/SuperMem. Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video.",
+      "key_concepts": [
+        "Large Language Model",
+        "Agent Answer",
+        "Agent Memory",
+        "All-modal Ones",
+        "Answer Experience",
+        "Audio Video"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Natural Language Processing and existing computational workflows.",
+        "approach": "To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Agent Answer.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Natural Language Processing"
+    },
+    {
+      "arxiv_id": "2612.50983",
+      "raw_id": "http://arxiv.org/abs/2612.50983v1",
+      "title": "Continuum Robot Dynamics: Unifying Structures, Coriolis Factorizations, and Efficient Algorithms",
+      "authors": [
+        "Caleb Rucker",
+        "Samuel Tobin",
+        "Carter Hatch",
+        "Patrick Wensing"
+      ],
+      "published_date": "2026-12-31T17:42:47Z",
+      "updated_date": "2026-12-31T17:42:47Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "A prominent dynamic modeling paradigm for soft and continuum robots is based on parameterizing the Cosserat strain variables in terms of basis functions (known as the geometric variable-strain (GVS) approach). With the basis-function coefficients as generalized coordinates, this approach derives the dynamics by projecting the continuous Newton-Euler equations for a Cosserat rod into the generalized coordinate space. In this paper, we show that the same variable-strain dynamic model arises using only the Euler-Lagrange equation, and that the continuous Newton-Euler form is recovered by applying the adjoint method to calculate the Euler-Lagrange terms. In the process, we correct a published formula for the Jacobian time derivative and discuss methods for efficient integration of model terms, including continuum analogs of leading methods in rigid-body dynamics, facilitated again by the adjoint method. We further explore Coriolis factorizations for GVS models. We show that the main published form of the Coriolis matrix does not satisfy the passivity property, and we characterize the set of admissible factorizations which do. We then provide the unique Christoffel-consistent Coriolis matrix which has additional desirable properties in control and simulation. We illustrate the benefit of using the Christoffel-consistent Coriolis matrix in a passivity-based control example. This set of developments unifies and enhances the current understanding of continuum robot dynamics, makes simulating them more accessible and efficient, and paves the way for advanced control schemes.",
+      "url": "https://arxiv.org/abs/2612.50983v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50983v1",
+      "relevance_score": 0.649,
+      "processed_date": "2027-01-02",
+      "summary": "Addressing critical demands in Robotics, this research investigates a prominent dynamic modeling paradigm for soft and continuum robots is based on parameterizing the cosserat strain variables in terms of basis functions (known as the geometric variable-strain (gvs) approach). With the basis-function coefficients as generalized coordinates, this approach derives the dynamics by projecting the continuous Newton-Euler equations for a Cosserat rod into the generalized coordinate space. In this paper, we show that the same variable-strain dynamic model arises using only the Euler-Lagrange equation, and that the continuous Newton-Euler form is recovered by applying the adjoint method to calculate the Euler-Lagrange terms. This set of developments unifies and enhances the current understanding of continuum robot dynamics, makes simulating them more accessible and efficient, and paves the way for advanced control schemes.",
+      "key_concepts": [
+        "Additional Desirable",
+        "Admissible Factorizations",
+        "Advanced Control",
+        "Analogs Leading",
+        "Basis Functions",
+        "Christoffel-consistent Coriolis"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Robotics and existing computational workflows.",
+        "approach": "With the basis-function coefficients as generalized coordinates, this approach derives the dynamics by projecting the continuous Newton-Euler equations for a Cosserat rod into the generalized coordinate space.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Additional Desirable, Admissible Factorizations.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Robotics"
+    },
+    {
+      "arxiv_id": "2612.51123",
+      "raw_id": "http://arxiv.org/abs/2612.51123v1",
+      "title": "I-Init: IMU-Only Initialization for Learning Inertial Odometry",
+      "authors": [
+        "Weison Huang",
+        "Xiang Fei",
+        "Junyi Geng",
+        "Wenshan Wang",
+        "Sebastian Scherer",
+        "Yuheng Qiu"
+      ],
+      "published_date": "2026-12-31T18:42:38Z",
+      "updated_date": "2026-12-31T18:42:38Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "abstract": "State initialization in simultaneous localization and mapping (SLAM) typically relies on exteroceptive sensors or ground-truth states. However, exteroceptive sensors might fail under challenging conditions, such as aggressive motion, geometry degradation, and poor illumination. Inertial Measurement Units (IMU) are robust to environmental changes. This motivates a fundamental question: Can the state be initialized using only IMU? We present I-Init, an IMU-only method that initializes the gravity direction, velocity, and gyroscope bias during motion. I-Init leverages a unified Transformer-based Motion Network that predicts body-frame velocity and roll and pitch from IMU measurements. The same predictions serve both initialization and odometry. I-Init achieves comparable accuracy with visual-inertial methods. On EuRoC, I-Init achieves a higher initialization success rate, 95% versus VINS-Mono's 51%. It also attains a lower average gravity-direction error than VINS-Mono (1.45 degree versus 1.61 degree). On EuRoC, Blackbird, and TLIO, odometry initialized by I-Init stays within 0.07~m absolute trajectory error of ground-truth-initialized odometry.",
+      "url": "https://arxiv.org/abs/2612.51123v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51123v1",
+      "relevance_score": 0.641,
+      "processed_date": "2027-01-02",
+      "summary": "However, exteroceptive sensors might fail under challenging conditions, such as aggressive motion, geometry degradation, and poor illumination. We present I-Init, an IMU-only method that initializes the gravity direction, velocity, and gyroscope bias during motion. Inertial Measurement Units (IMU) are robust to environmental changes. On EuRoC, Blackbird, and TLIO, odometry initialized by I-Init stays within 0.07~m absolute trajectory error of ground-truth-initialized odometry. State initialization in simultaneous localization and mapping (SLAM) typically relies on exteroceptive sensors or ground-truth states. This motivates a fundamental question: Can the state be initialized using only IMU? I-Init leverages a unified Transformer-based Motion Network that predicts body-frame velocity and roll and pitch from IMU measurements.",
+      "key_concepts": [
+        "SLAM",
+        "Absolute Trajectory",
+        "Accuracy Visual-inertial",
+        "Achieves Comparable",
+        "Achieves Higher",
+        "Aggressive Motion"
+      ],
+      "insights": {
+        "problem": "However, exteroceptive sensors might fail under challenging conditions, such as aggressive motion, geometry degradation, and poor illumination.",
+        "approach": "We present I-Init, an IMU-only method that initializes the gravity direction, velocity, and gyroscope bias during motion.",
+        "key_innovation": "Formulates an integrated mechanism leveraging SLAM, Absolute Trajectory.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Autonomous robotic manipulation, sim-to-real transfer, and agile mobile navigation systems.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.51117",
+      "raw_id": "http://arxiv.org/abs/2612.51117v1",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "authors": [
+        "Zixiang Xu",
+        "Yuyang Peng",
+        "Chenxiao Yu",
+        "Jiate Li",
+        "Yue Zhao"
+      ],
+      "published_date": "2026-12-31T18:41:19Z",
+      "updated_date": "2026-12-31T18:41:19Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "abstract": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders while keeping the final graph, question, candidate answers, and input modality fixed. We measure the correct-answer margin, the advantage in log-likelihood of the correct answer over the strongest other candidate answer. From its change when updates are reversed, we subtract that for a matched control, a question of the same type about a property the updates leave unchanged. When the update histories result in the complete graph on four nodes, all seven models we tested violate final-state sufficiency because their margins depend on the update order. For Qwen3-VL-8B and Gemma-4-12B, the two models analyzed in detail, accuracy is perfect under both orders in four of the eight combinations of model, question type, and input modality. In three of the four, the correct-answer margin still depends on the order. For Gemma-4-12B, this dependence extends to larger graphs across four non-complete graph families. In an interpretability analysis of both models, activation patching replaces the hidden state at the final prompt token with that from the other history. It transfers 80 to 96 percent of the order effect from one history to the other. Evaluations of state tracking should therefore compare the correct-answer margin across orders that reach the same state, even when accuracy is perfect.",
+      "url": "https://arxiv.org/abs/2612.51117v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51117v1",
+      "relevance_score": 0.641,
+      "processed_date": "2027-01-02",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates state tracking asks a model to answer questions about the state that a sequence of updates produces. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. Evaluations of state tracking should therefore compare the correct-answer margin across orders that reach the same state, even when accuracy is perfect. State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal.",
+      "key_concepts": [
+        "Large Language Model",
+        "Final-state Sufficiency",
+        "State Tracking",
+        "Accuracy Perfect",
+        "Answer Change Updates",
+        "Correct Answer"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Large Language Model, Final-state Sufficiency.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.51113",
+      "raw_id": "http://arxiv.org/abs/2612.51113v1",
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "authors": [
+        "Ziyang Xu",
+        "Haitian Zhong",
+        "Hao Zhou",
+        "Hao Qin",
+        "Chenhan Jin",
+        "Shengze Xu",
+        "Tieyong Zeng"
+      ],
+      "published_date": "2026-12-31T18:39:34Z",
+      "updated_date": "2026-12-31T18:39:34Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clipping breaks it), exposing 150x/158x asymmetric noise KL blowups across two families. Second, we introduce sign-symmetric frozen-reference perturbation credit (instantiated with premise edits as Premise-Lift RLVR) via one frozen-reference pass on an unlabelled edit (zero CoT grading, rollouts, or extra weights). Across 44 runs on four 4B-8B models, Premise-Lift yields replicated Qwen3-8B gains (+6.4 pp vs. Dr.GRPO; beating GRPO and all controls) and strong Qwen3-4B gains vs. Dr.GRPO (+13.4 pp; directional vs. GRPO), with modest gains on Llama-3.1-8B/Qwen2.5-7B. Even meaning-preserving edits capture the bulk gain (+7.4 pp); semantic flips and frozen anchoring add directional gains.",
+      "url": "https://arxiv.org/abs/2612.51113v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51113v1",
+      "relevance_score": 0.641,
+      "processed_date": "2027-01-02",
+      "summary": "Addressing critical demands in Artificial Intelligence, this research investigates outcome-supervised reinforcement learning with verifiable rewards (rlvr) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (cot) grading risks obfuscation. Second, we introduce sign-symmetric frozen-reference perturbation credit (instantiated with premise edits as Premise-Lift RLVR) via one frozen-reference pass on an unlabelled edit (zero CoT grading, rollouts, or extra weights). First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clipping breaks it), exposing 150x/158x asymmetric noise KL blowups across two families. Even meaning-preserving edits capture the bulk gain (+7.4 pp); semantic flips and frozen anchoring add directional gains.",
+      "key_concepts": [
+        "Reinforcement Learning",
+        "Cot Grading",
+        "Add Directional",
+        "Advantage Neutrality",
+        "Anchoring Add",
+        "Asymmetric Noise"
+      ],
+      "insights": {
+        "problem": "Addresses foundational constraints in Artificial Intelligence and existing computational workflows.",
+        "approach": "Second, we introduce sign-symmetric frozen-reference perturbation credit (instantiated with premise edits as Premise-Lift RLVR) via one frozen-reference pass on an unlabelled edit (zero CoT grading, rollouts, or extra weights).",
+        "key_innovation": "Formulates an integrated mechanism leveraging Reinforcement Learning, Cot Grading.",
+        "results": "Not specified in the available abstract.",
+        "applications": "Next-generation large language model workflows, retrieval-augmented intelligence, and structured document parsing.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Artificial Intelligence"
+    },
+    {
+      "arxiv_id": "2612.51092",
+      "raw_id": "http://arxiv.org/abs/2612.51092v1",
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "authors": [
+        "Haozheng Du",
+        "Emily Lu",
+        "Hangfeng He"
+      ],
+      "published_date": "2026-12-31T18:31:18Z",
+      "updated_date": "2026-12-31T18:31:18Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights. A workflow graph represents executable steps, transitions, and policy rules. An error-fix graph records typed failures, validated repairs, and their contexts so the agent can assess whether a repair applies to a new task. We also introduce OrgWorld, two enterprise benchmarks (OrgWorld-AdOps and OrgWorld-Ledger) in which synthetic organizations execute common workflows under distinct policies. On both OrgWorld benchmarks, SERG outperforms the stronger of the plain and few-shot baselines by 4.2-15.0 percentage points across three LLM backbones. When local rules override standard procedures on OrgWorld-Ledger, SERG improves compliance over few-shot prompting. SERG also generalizes well to external benchmarks, improving task success on AppWorld Test-Challenge and full-task pass rates on SpreadsheetBench 2. As correction experience accumulates, SERG improves held-out performance across both OrgWorld benchmarks without updating model weights, providing evidence of continual learning.",
+      "url": "https://arxiv.org/abs/2612.51092v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51092v1",
+      "relevance_score": 0.641,
+      "processed_date": "2027-01-02",
+      "summary": "Agents deployed across organizations face a structured stability-plasticity problem. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights. On both OrgWorld benchmarks, SERG outperforms the stronger of the plain and few-shot baselines by 4.2-15.0 percentage points across three LLM backbones. As correction experience accumulates, SERG improves held-out performance across both OrgWorld benchmarks without updating model weights, providing evidence of continual learning. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another.",
+      "key_concepts": [
+        "Accumulates Serg",
+        "Adapt Agent",
+        "Agent Assess",
+        "Appworld Test-challenge",
+        "Backbones Local",
+        "Baselines Percentage"
+      ],
+      "insights": {
+        "problem": "Agents deployed across organizations face a structured stability-plasticity problem.",
+        "approach": "We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights.",
+        "key_innovation": "Formulates an integrated mechanism leveraging Accumulates Serg, Adapt Agent.",
+        "results": "On both OrgWorld benchmarks, SERG outperforms the stronger of the plain and few-shot baselines by 4.2-15.0 percentage points across three LLM backbones.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
+    },
+    {
+      "arxiv_id": "2612.51060",
+      "raw_id": "http://arxiv.org/abs/2612.51060v1",
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "authors": [
+        "Eyüpcan Çelik",
+        "Mehmet Kemal Güllü"
+      ],
+      "published_date": "2026-12-31T18:17:09Z",
+      "updated_date": "2026-12-31T18:17:09Z",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ],
+      "abstract": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-art adversarial training methods across multiple datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100), various deep learning architectures, diverse aggregation algorithms (FedAvg, FedProx), and varying client densities under both IID and non-IID settings. The experimental results demonstrate that ARM-FAT systematically outperforms or remains highly competitive with existing defense baselines against a wide spectrum of adversarial attacks. Ultimately, ARM-FAT presents a highly scalable and robust defense framework, ensuring the reliability of FL systems in real-world scenarios. The official implementation of ARM-FAT is available at https://github.com/Skyress1/ARM-FAT.",
+      "url": "https://arxiv.org/abs/2612.51060v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51060v1",
+      "relevance_score": 0.621,
+      "processed_date": "2027-01-02",
+      "summary": "However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). The experimental results demonstrate that ARM-FAT systematically outperforms or remains highly competitive with existing defense baselines against a wide spectrum of adversarial attacks. The official implementation of ARM-FAT is available at https://github.com/Skyress1/ARM-FAT. The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools.",
+      "key_concepts": [
+        "Adversarial Attacks",
+        "Aggregation Algorithms",
+        "Algorithm Proposed",
+        "Representation Loss",
+        "Susceptible Adversarial",
+        "Systematically Outperforms"
+      ],
+      "insights": {
+        "problem": "However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks.",
+        "approach": "However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks.",
+        "key_innovation": "To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT).",
+        "results": "The experimental results demonstrate that ARM-FAT systematically outperforms or remains highly competitive with existing defense baselines against a wide spectrum of adversarial attacks.",
+        "applications": "Autonomous agentic reasoning, multi-agent coordination, and decision-support platforms.",
+        "limitations": "Not specified in the available abstract."
+      },
+      "primary_topic": "Machine Learning"
     }
   ]
 }

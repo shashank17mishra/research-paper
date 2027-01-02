@@ -12,11 +12,11 @@
 
 ## Latest Report
 
-📅 **[01 January 2027 Report](reports/2027/01/01/report.md)** — *10 new breakthrough papers analyzed today.*
+📅 **[02 January 2027 Report](reports/2027/01/02/report.md)** — *10 new breakthrough papers analyzed today.*
 
-[Read Full Report →](reports/2027/01/01/report.md) | [Explore Interactive Dashboard →](site/index.html)
+[Read Full Report →](reports/2027/01/02/report.md) | [Explore Interactive Dashboard →](site/index.html)
 
-[![Daily Infographic](reports/2027/01/01/infographic.png)](reports/2027/01/01/infographic.png)
+[![Daily Infographic](reports/2027/01/02/infographic.png)](reports/2027/01/02/infographic.png)
 
 ---
 
@@ -26,8 +26,8 @@
 | :--- | :---: |
 | **Papers Analyzed Today** | `10` |
 | **Artificial Intelligence (AI)** | `5` |
-| **Machine Learning (ML)** | `5` |
-| **Robotics** | `4` |
+| **Machine Learning (ML)** | `8` |
+| **Robotics** | `2` |
 | **IoT & Edge AI** | `0` |
 
 ---
@@ -36,18 +36,18 @@
 
 | # | Paper Title | Topic | Relevance | Link |
 | :-: | :--- | :---: | :-: | :---: |
-| 1 | **Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior** | `Natural Language Processing` | `0.67` | [arXiv](https://arxiv.org/abs/2612.51184v1) |
-| 2 | **TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond D...** | `Robotics` | `0.67` | [arXiv](https://arxiv.org/abs/2612.51071v1) |
-| 3 | **Modeling Longitudinal Patient States with an EHR World Model** | `Machine Learning` | `0.67` | [arXiv](https://arxiv.org/abs/2612.51114v1) |
-| 4 | **Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual...** | `Artificial Intelligence` | `0.67` | [arXiv](https://arxiv.org/abs/2612.51130v1) |
-| 5 | **Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms** | `Robotics` | `0.69` | [arXiv](https://arxiv.org/abs/2612.51061v1) |
+| 1 | **ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Ad...** | `Machine Learning` | `0.62` | [arXiv](https://arxiv.org/abs/2612.51060v1) |
+| 2 | **Same Procedure, Different Rules: Continuous Error-Driven Adaptation Acro...** | `Machine Learning` | `0.64` | [arXiv](https://arxiv.org/abs/2612.51092v1) |
+| 3 | **Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and ...** | `Artificial Intelligence` | `0.64` | [arXiv](https://arxiv.org/abs/2612.51113v1) |
+| 4 | **Understanding State Tracking in Multimodal LLMs: A Study of Final-State ...** | `Artificial Intelligence` | `0.64` | [arXiv](https://arxiv.org/abs/2612.51117v1) |
+| 5 | **I-Init: IMU-Only Initialization for Learning Inertial Odometry** | `Machine Learning` | `0.64` | [arXiv](https://arxiv.org/abs/2612.51123v1) |
 
 ---
 
 ## Project Statistics
 
-- **Total Papers Analyzed**: `818`
-- **Total Operational Runs**: `94 days`
+- **Total Papers Analyzed**: `828`
+- **Total Operational Runs**: `95 days`
 - **Categories Tracked**: `15 categories`
 - **Primary Focus Areas**: Robotics, Machine Learning, Artificial Intelligence, Natural Language Processing
 
